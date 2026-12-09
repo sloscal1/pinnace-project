@@ -398,7 +398,9 @@ def features_index(features, teams_by_id):
 
 
 def blurb(md, n=160):
-    text = " ".join(p for p in content.paragraphs(md) if not p.startswith("#"))
+    """The start of an article as plain text: no headings or pictures, links and italics as their words."""
+    text = " ".join(p for p in content.paragraphs(md) if not p.startswith("#") and not IMAGE.match(p))
+    text = EMPHASIS.sub(r"\1", MD_LINK.sub(r"\1", text))
     return text if len(text) <= n else text[:n].rsplit(" ", 1)[0] + "…"
 
 
@@ -546,15 +548,28 @@ def link(url):
     return f'<a href="{href}">{url}</a>'
 
 
+# *Italics*: the stars must hug the words, so a stray marker ("Minnesota*, Winnipeg*", "(* place")
+# stays as written.
+EMPHASIS = re.compile(r"(?<![\w*])\*(?=[^\s*])([^*\n]*?[^\s*])\*(?![\w*])")
+MD_LINK = re.compile(r"\[([^\]\n^][^\]\n]*)\]\((https?://[^)\s]+)\)")
+
+
 def inline(text, notes=None, up="../"):
     """Escape a line of text, link web addresses and page cross-references, and turn [^key] into a
     footnote reference.
 
-    An address written as <https://...> is linked exactly; bare ones lose trailing punctuation."""
-    def plain(t):
+    *Words* are italic and [words](https://...) links them. An address written as <https://...> is linked exactly;
+    bare ones lose trailing punctuation."""
+    def bare(t):
         parts = re.split(r"<(https?://[^\s>]+)>", t)
         return "".join(link(esc(part)) if i % 2 else URL.sub(lambda m: link(m.group(0)), esc(part))
                        for i, part in enumerate(parts))
+
+    def plain(t):
+        parts = MD_LINK.split(t)  # text, words, address, text, ...
+        return EMPHASIS.sub(r"<em>\1</em>", "".join(bare(part) if i % 3 == 0 else
+                       f'<a href="{esc(parts[i + 1])}">{esc(part)}</a>' if i % 3 == 1 else ""
+                       for i, part in enumerate(parts)))
 
     out = "".join(seg[1] if isinstance(seg, tuple) else plain(seg) for seg in page_refs(text, up))
     if notes is not None:
@@ -562,8 +577,27 @@ def inline(text, notes=None, up="../"):
     return out
 
 
-def render_md(md, notes=None):
-    """Minimal Markdown: ### headings, - lists, paragraphs and [^key] footnotes (collected in `notes`)."""
+IMAGE = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)\)")
+
+
+def figures(block, up):
+    """A paragraph made only of ![caption](../img/file.jpg) lines: one picture, or several side by side.
+
+    Only the file name counts, so the path that previews correctly from content/features/ works."""
+    figs = []
+    for alt, path in IMAGE.findall(block):
+        name = path.rsplit("/", 1)[-1]
+        if not (content.CONTENT / "img" / name).exists():
+            print(f"  missing image: {path}")
+        cap = f"<figcaption>{esc(alt)}</figcaption>" if alt else ""
+        figs.append(f'<figure><img src="{up}img/{esc(name)}" alt="{esc(alt)}" loading="lazy">{cap}</figure>')
+    return figs[0].replace("<figure>", '<figure class="inline">', 1) if len(figs) == 1 \
+        else f'<div class="gallery">{"".join(figs)}</div>'
+
+
+def render_md(md, notes=None, up="../"):
+    """Minimal Markdown: ### headings, - lists, ![caption](file) pictures, paragraphs and [^key]
+    footnotes (collected in `notes`)."""
     md, defs = content.split_footnotes(md)
     if notes is not None:
         notes.defs.update(defs)
@@ -575,6 +609,8 @@ def render_md(md, notes=None):
         if block.startswith("#"):
             level = min(len(block) - len(block.lstrip("#")), 4)
             out.append(f"<h{level}>{esc(block.lstrip('#').strip())}</h{level}>")
+        elif all(IMAGE.fullmatch(l.strip()) for l in block.splitlines()):
+            out.append(figures(block, up))
         elif block.startswith("- "):
             out.append("<ul>" + "".join(f"<li>{inline(i, notes)}</li>" for i in content.bullets(block)) + "</ul>")
         else:
@@ -753,7 +789,7 @@ def copyright_page():
     """COPYRIGHT.md at the top of the repository, as a page of the site."""
     md = (ROOT / "COPYRIGHT.md").read_text()
     title = md.splitlines()[0].lstrip("# ").strip()
-    body = render_md("\n".join(md.splitlines()[1:]).replace("\n## ", "\n### "))
+    body = render_md("\n".join(md.splitlines()[1:]).replace("\n## ", "\n### "), up="")
     return page(title, f'<article class="feature-article"><h1>{esc(title)}</h1>{body}</article>')
 
 
@@ -776,7 +812,7 @@ def players_page(cards, sections_by_id):
 
 
 def redirect_page(target):
-    """Keeps the address of a card that was folded into another one working."""
+    """Keeps an old address working: a card folded into another one, or a retired feature."""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -942,6 +978,9 @@ def main():
                       [f for f in features if s["id"] in f["related"]]))
     for m in content.load_merged():
         (SITE / "players" / f"{m['old_id']}.html").write_text(redirect_page(f"{m['card']}.html"))
+    for f in features:  # retired articles forward to the one that replaced them
+        for old in f.get("replaces") or []:
+            (SITE / "features" / f"{old}.html").write_text(redirect_page(f"{f['id']}.html"))
     for c in cards:
         dupes = [o for o in by_number[c["number"]] if o is not c]
         (SITE / "players" / f"{c['id']}.html").write_text(

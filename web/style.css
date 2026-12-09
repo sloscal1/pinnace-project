@@ -155,6 +155,10 @@ h2.band { font-size: 1rem; text-transform: uppercase; letter-spacing: .08em; col
 .feature-article h3 { margin: 1.8rem 0 .4rem; }
 .gallery { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 1.5rem 0; }
 .gallery figure { margin: 0; }
+figure.inline { margin: 1.5rem 0; }
+figure.inline img { display: block; max-width: min(100%, 420px); height: auto; }
+.feature-article figure img { max-width: 100%; height: auto; }
+.feature-article figcaption { font: 14px var(--sans); color: var(--muted); margin-top: .35rem; }
 .collector { background: var(--card); border: 1px dashed var(--rule); border-radius: 6px; padding: .2rem 1rem; }
 
 /* sharing and history */
