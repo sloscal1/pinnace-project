@@ -126,6 +126,21 @@ def discussion(key, up):
 """
 
 
+def counter(robots):
+    """The GoatCounter visit counter, or "" when `goatcounter` is blank in content/site.md.
+
+    GoatCounter sets no cookies and keeps no personal data. Only the page's path is sent, without
+    the query string (?style=, ?giscus=); shared checklists live after the #, which is never sent.
+    Pages hidden from search engines (the maintainers page, the 404 page) aren't counted, and
+    GoatCounter itself ignores visits from localhost."""
+    code = (SETTINGS.get("goatcounter") or "").strip()
+    if not code or robots:
+        return ""
+    return ('<script>window.goatcounter = {path: function () { return location.pathname; }};</script>\n'
+            f'<script async data-goatcounter="https://{esc(code)}.goatcounter.com/count" '
+            'src="https://gc.zgo.at/count.js"></script>\n')
+
+
 def page(title, body, depth=0, active="", club=None, robots="", key=None, base=""):
     """A full page. `base` sets <base href>, for a page served at addresses other than its own (404.html)."""
     up = "../" * depth
@@ -167,7 +182,7 @@ Your checklist is saved in this browser only.</footer>
 <div class="floating no-print">{pager(key, up) if key else ""}{style_picker()}</div>
 <script src="{up}search-index.js?v={VERSION}"></script>
 <script src="{up}app.js?v={VERSION}"></script>
-</body>
+{counter(robots)}</body>
 </html>
 """
 
