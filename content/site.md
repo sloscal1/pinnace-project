@@ -27,5 +27,5 @@ giscus_category_id: DIC_kwDOVWVmfM4DKaXF
 # goatcounter: the site's code at https://www.goatcounter.com (the part before .goatcounter.com),
 # which counts visits without cookies or personal data. The stats are at
 # https://<code>.goatcounter.com. Leave it blank to stop counting.
-goatcounter:
+goatcounter: pinnacebios
 ---
