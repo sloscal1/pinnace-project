@@ -177,6 +177,8 @@ body.is-viewing .mine-only { display: none; }
 .viewing[hidden] { display: none; }
 .sync ol { color: var(--muted); font-size: 14px; padding-left: 1.3rem; }
 .sync ol li { display: list-item; margin: .35rem 0; padding: 0; border: 0; }
+.sync ol small { color: var(--muted); }
+.sync p strong { color: var(--ink); }
 .sync input { font: 14px var(--sans); padding: .3rem .5rem; border: 1px solid var(--rule);
   border-radius: 4px; background: var(--paper); color: var(--ink); max-width: 100%; }
 .sync [hidden] { display: none; }

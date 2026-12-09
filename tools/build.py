@@ -824,21 +824,28 @@ def checklist_page(cards, sections_by_id):
 </details>
 <details class="history sync no-print mine-only" id="sync"><summary id="sync-summary">Keep a copy on GitHub</summary>
   <div id="sync-off">
-    <p>Your checklist is kept in this browser. If you have a GitHub account, it can also keep a copy in a secret
-      gist of your own, so the same list appears on your other devices and browsers.</p>
+    <p>Your checklist is saved in this browser only. To see the same list on your phone, a tablet or another
+      computer, keep a copy on GitHub (a free GitHub account is needed).</p>
+    <p><strong>Connect each device separately.</strong> On every device and browser where you want your list,
+      including this one, open this page and follow these steps. Each one gets its own token.</p>
     <ol>
-      <li><a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Pinnace%20checklist" target="_blank" rel="noopener">Create a token on GitHub</a>
-        with only the <strong>gist</strong> box ticked.</li>
+      <li><label>Name this device: <input id="sync-device" type="text" maxlength="19" size="18"></label>
+        <br><small>This goes in the token's name, so you can tell your tokens apart on GitHub.</small></li>
+      <li><a id="sync-token-link" href="https://github.com/settings/personal-access-tokens/new?name=Pinnace%20collection&amp;expires_in=365&amp;gists=write" target="_blank" rel="noopener">Create a token on GitHub</a>.
+        The link fills in the name, a one-year expiry and the one permission needed (Gists).
+        Click <strong>Generate token</strong> at the bottom, then copy the token.</li>
       <li>Paste it here: <input id="sync-token" type="password" autocomplete="off" spellcheck="false" size="22">
         <button type="button" id="sync-connect">Connect</button></li>
-      <li>Do the same on each device you use. You can use the same token or make another one.</li>
     </ol>
+    <p>Your list appears as soon as the device connects. After a year the token expires, and this section will ask
+      you to repeat these steps on that device.</p>
     <p>The token stays in this browser and is only sent to GitHub. A secret gist isn't listed anywhere,
       but anyone who has its address can see which cards you have.</p>
   </div>
   <div id="sync-on" hidden>
     <p>Copying to <a id="sync-gist" target="_blank" rel="noopener">a gist</a> belonging to <strong id="sync-login"></strong>.
       Changes sync a moment after you make them.</p>
+    <p>To use this list on another device, open this page there and connect it with a token of its own.</p>
     <button type="button" id="sync-now">Sync now</button>
     <button type="button" id="sync-disconnect">Disconnect</button>
     <p>Disconnecting removes the token from this browser. The gist stays on GitHub until you delete it there.</p>

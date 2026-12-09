@@ -441,7 +441,7 @@
           cfg.gist = null; cfg.base = [];
           return findGist(1).then(function (id) { cfg.gist = id; again = true; });
         }
-        cfg.error = e.status === 401 ? "GitHub no longer accepts the token. Disconnect and connect again with a new one."
+        cfg.error = e.status === 401 ? "GitHub no longer accepts this device's token. It may have expired. Disconnect, then connect again with a new token."
           : "Could not sync with GitHub just now. Your checklist is safe in this browser and will sync later.";
       }).catch(function (e) {
         console.error(e);
@@ -472,7 +472,7 @@
           console.error(e);
           cfg = null;
           render(e.status === 401 ? "GitHub did not accept that token. Check it was copied in full."
-            : "That token could not reach your gists. Make sure the gist box was ticked when you created it.", true);
+            : "That token could not reach your gists. Make sure it has the Gists permission set to read and write.", true);
         });
     }
 
@@ -501,8 +501,36 @@
       $("sync-status").classList.toggle("is-error", message ? !!isError : !!(on && cfg.error));
     }
 
+    // A name for this device, for the token's name on GitHub ("Pinnace collection (Safari on iPhone)").
+    // GitHub allows 40 characters, which leaves 19 for the device.
+    function guessDevice() {
+      var ua = navigator.userAgent;
+      var os = /iPhone/.test(ua) ? "iPhone"
+        : /iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "iPad"
+        : /Android/.test(ua) ? "Android" : /CrOS/.test(ua) ? "Chromebook"
+        : /Mac/.test(ua) ? "Mac" : /Windows/.test(ua) ? "Windows" : /Linux/.test(ua) ? "Linux" : "";
+      var browser = /Edg/.test(ua) ? "Edge" : /Firefox|FxiOS/.test(ua) ? "Firefox"
+        : /Chrome|CriOS/.test(ua) ? "Chrome" : /Safari/.test(ua) ? "Safari" : "";
+      if (os === "Chromebook") browser = "";
+      return ([browser, os].filter(Boolean).join(" on ") || "My device").slice(0, 19);
+    }
+    function tokenLink() {
+      var device = $("sync-device").value.trim().slice(0, 19);
+      var name = "Pinnace collection" + (device ? " (" + device + ")" : "");
+      $("sync-token-link").href = "https://github.com/settings/personal-access-tokens/new?name=" +
+        encodeURIComponent(name) + "&description=" + encodeURIComponent("Keeps your checklist from " + location.host +
+        " in a secret gist.") + "&expires_in=365&gists=write";
+    }
+
     (function () {
       if (!$("sync")) return;
+      var device = $("sync-device");
+      try { device.value = localStorage.getItem(SYNC_KEY + ":device") || guessDevice(); } catch (e) { device.value = guessDevice(); }
+      device.addEventListener("input", function () {
+        try { localStorage.setItem(SYNC_KEY + ":device", device.value.trim()); } catch (e) {}
+        tokenLink();
+      });
+      tokenLink();
       $("sync-connect").addEventListener("click", function () {
         var t = $("sync-token").value.trim();
         if (!t) { render("Paste a token first.", true); return; }
