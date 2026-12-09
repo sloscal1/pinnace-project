@@ -398,7 +398,9 @@ def features_index(features, teams_by_id):
 
 
 def blurb(md, n=160):
-    text = " ".join(p for p in content.paragraphs(md) if not p.startswith("#"))
+    """The start of an article as plain text: no headings or pictures, links and italics as their words."""
+    text = " ".join(p for p in content.paragraphs(md) if not p.startswith("#") and not IMAGE.match(p))
+    text = EMPHASIS.sub(r"\1", MD_LINK.sub(r"\1", text))
     return text if len(text) <= n else text[:n].rsplit(" ", 1)[0] + "…"
 
 
@@ -546,6 +548,9 @@ def link(url):
     return f'<a href="{href}">{url}</a>'
 
 
+# *Italics*: the stars must hug the words, so a stray marker ("Minnesota*, Winnipeg*", "(* place")
+# stays as written.
+EMPHASIS = re.compile(r"(?<![\w*])\*(?=[^\s*])([^*\n]*?[^\s*])\*(?![\w*])")
 MD_LINK = re.compile(r"\[([^\]\n^][^\]\n]*)\]\((https?://[^)\s]+)\)")
 
 
@@ -553,7 +558,7 @@ def inline(text, notes=None, up="../"):
     """Escape a line of text, link web addresses and page cross-references, and turn [^key] into a
     footnote reference.
 
-    [Words](https://...) links the words. An address written as <https://...> is linked exactly;
+    *Words* are italic and [words](https://...) links them. An address written as <https://...> is linked exactly;
     bare ones lose trailing punctuation."""
     def bare(t):
         parts = re.split(r"<(https?://[^\s>]+)>", t)
@@ -562,9 +567,9 @@ def inline(text, notes=None, up="../"):
 
     def plain(t):
         parts = MD_LINK.split(t)  # text, words, address, text, ...
-        return "".join(bare(part) if i % 3 == 0 else
+        return EMPHASIS.sub(r"<em>\1</em>", "".join(bare(part) if i % 3 == 0 else
                        f'<a href="{esc(parts[i + 1])}">{esc(part)}</a>' if i % 3 == 1 else ""
-                       for i, part in enumerate(parts))
+                       for i, part in enumerate(parts)))
 
     out = "".join(seg[1] if isinstance(seg, tuple) else plain(seg) for seg in page_refs(text, up))
     if notes is not None:
