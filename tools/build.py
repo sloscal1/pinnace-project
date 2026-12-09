@@ -126,6 +126,33 @@ def discussion(key, up):
 """
 
 
+def counter(robots):
+    """The GoatCounter visit counter, or "" when `goatcounter` is blank in content/site.md.
+
+    GoatCounter sets no cookies and keeps no personal data. Only the page's path is sent, without
+    the query string (?style=, ?giscus=); shared checklists live after the #, which is never sent.
+    Pages hidden from search engines (the maintainers page, the 404 page) aren't counted, and
+    GoatCounter itself ignores visits from localhost."""
+    code = counter_code(robots)
+    if not code:
+        return ""
+    return ('<script>window.goatcounter = {path: function () { return location.pathname; }};</script>\n'
+            f'<script async data-goatcounter="https://{esc(code)}.goatcounter.com/count" '
+            'src="https://gc.zgo.at/count.js"></script>\n'
+            # The site's total for the footer. GoatCounter only answers once "Allow adding visitor
+            # counts on your website" is on in its settings; until then the footer shows nothing.
+            "<script>(function () { var el = document.getElementById('visits');\n"
+            f"  if (el && window.fetch) fetch('https://{esc(code)}.goatcounter.com/counter/TOTAL.json')\n"
+            "    .then(function (r) { return r.ok ? r.json() : null; })\n"
+            "    .then(function (d) { if (d && d.count) { el.textContent = ' · ' + d.count + ' visits'; el.hidden = false; } })\n"
+            "    .catch(function () {}); })();</script>\n")
+
+
+def counter_code(robots):
+    """The GoatCounter code from content/site.md, or "" on pages that aren't counted."""
+    return "" if robots else (SETTINGS.get("goatcounter") or "").strip()
+
+
 def page(title, body, depth=0, active="", club=None, robots="", key=None, base=""):
     """A full page. `base` sets <base href>, for a page served at addresses other than its own (404.html)."""
     up = "../" * depth
@@ -163,11 +190,11 @@ def page(title, body, depth=0, active="", club=None, robots="", key=None, base="
 {body}
 {discussion(key, up)}</main>
 <footer class="site"><a href="{up}copyright.html">© Copyright and sources</a> ·
-Your checklist is saved in this browser only.</footer>
+Your checklist is saved in this browser only.{'<span id="visits" hidden></span>' if counter_code(robots) else ""}</footer>
 <div class="floating no-print">{pager(key, up) if key else ""}{style_picker()}</div>
 <script src="{up}search-index.js?v={VERSION}"></script>
 <script src="{up}app.js?v={VERSION}"></script>
-</body>
+{counter(robots)}</body>
 </html>
 """
 
