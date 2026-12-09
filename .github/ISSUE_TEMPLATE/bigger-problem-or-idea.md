@@ -8,7 +8,7 @@ labels: ""
 **What's the problem or idea?**
 
 
-**Where?** (links to the pages, e.g. https://sloscal1.github.io/pinnace-project/players/0929-martin.html)
+**Where?** (links to the pages, e.g. https://www.pinnacebios.co.uk/players/0929-martin.html)
 
 
 **How many pages does it affect?** (one, a team, all cards, the whole site...)

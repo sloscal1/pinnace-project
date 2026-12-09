@@ -5,7 +5,7 @@ A static website of the Pinnace football card biographies, built from Markdown f
 ## Maintaining the site: start here
 
 No programming or GitHub experience is needed. Everything below happens in a web browser, on a
-computer (a phone works, but is fiddly). The site is at https://sloscal1.github.io/pinnace-project/
+computer (a phone works, but is fiddly). The site is at https://www.pinnacebios.co.uk/
 and the files behind it are at https://github.com/sloscal1/pinnace-project.
 
 ### 1. Get set up (once)
@@ -19,7 +19,7 @@ and the files behind it are at https://github.com/sloscal1/pinnace-project.
 
 ### 2. Find something to do
 
-Open the maintainers page: https://sloscal1.github.io/pinnace-project/maintainers.html (it is not
+Open the maintainers page: https://www.pinnacebios.co.uk/maintainers.html (it is not
 linked from the rest of the site; bookmark it). The checklist at the top lists what still needs
 checking or fixing, with progress. Each item names:
 
