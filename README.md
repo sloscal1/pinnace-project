@@ -209,6 +209,10 @@ the site's GoatCounter code; the stats are then at `https://<code>.goatcounter.c
 page's path is sent (no query string, and shared checklists never leave the browser). The
 maintainers and 404 pages aren't counted. Leave the setting blank to stop counting.
 
+The footer shows the site's total ("· 1,234 visits") when "Allow adding visitor counts on your
+website" is on in GoatCounter's site settings; with it off, the footer shows no count. GoatCounter
+caches the total for up to four hours.
+
 ## Copyright
 
 `COPYRIGHT.md` is the copyright statement; the site shows it as `copyright.html`, linked from every
