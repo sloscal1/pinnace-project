@@ -10,7 +10,7 @@ team: lincoln-city
 position: Inside Forward
 height: 5'8½"
 born: 8th April 1900 Perkinsville, Co Durham, England
-died: 8th January 1905, Grantham, Lincolnshire, England
+died: 8th January 1965, Grantham, Lincolnshire, England
 image: card-2420-pringle.jpg
 source_page: 471
 see_page: 
