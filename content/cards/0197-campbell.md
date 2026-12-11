@@ -29,9 +29,11 @@ see_page:
 | 1925-1929 | Leicester C | 79 | 0 |  |
 | 1929-1931 | New Brighton | 55 | 0 |  |
 
-## Biography
+## Representative
 
-Scotland 8 full caps 1920-1922, 1 wartime appearance and 1 Scottish XI appearance 1921.
+- Scotland 8 full caps 1920-1922, 1 wartime appearance and 1 Scottish XI appearance 1921.
+
+## Biography
 
 Born in Cambuslang, Lanarkshire, Scotland, Campbell played for local Junior-grade teams Rutherglen Glencairn and Cambuslang Rangers in his early years; he won the Glasgow Junior League with the latter and twice represented Scotland at that level.
 

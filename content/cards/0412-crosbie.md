@@ -26,13 +26,17 @@ see_page:
 | 1932-1933 | Chesterfield | 3 | 0 |  |
 | 1933 | Stourbridge (Player Manager) |  |  |  |
 
+## Representative
+
+- Scotland 1920-1922 two appearances v Wales1920 and England 1922. Victory International v Ireland 1919
+
 ## Honours
 
 - Birmingham: Football League Second Division champions: 1920/21. FA Cup runners-up: 1930/31
 
 ## Biography
 
-Scotland 1920-1922 two appearances v Wales1920 and England 1922. Victory International v Ireland 1919 As a youth Crosbie played for several clubs in his local Ayrshire area, including the Glenbuck Cherrypickers club which produced many Scottish footballers.
+As a youth Crosbie played for several clubs in his local Ayrshire area, including the Glenbuck Cherrypickers club which produced many Scottish footballers.
 
 In July 1913, Crosbie signed for Ayr United. When the First World War put a temporary halt to his football career, he volunteered for the Lanarkshire Yeomanry. Ayr's board of directors agreed to keep him on half pay for the duration of his military service. After the war Crosbie returned to play for Ayr United (his brother William (no details) also played for the club for two seasons). He won his first full cap for Scotland in 1920 against Wales at Ninian Park, Cardiff. In May of that year he signed for Birmingham for a club record fee of £3,700 (£140,000+ now) for which he received £650 (£24,000+ now).
 

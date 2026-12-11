@@ -25,9 +25,11 @@ see_page:
 | 1924-1932 | Leeds Utd | 226 | 93 |  |
 | 1932-1934 | Hull City | 85 | 50 |  |
 
-## Biography
+## Representative
 
-England, one appearance 13th April 1929 v Scotland, Hampden Park, 1-0 defeat.
+- England, one appearance 13th April 1929 v Scotland, Hampden Park, 1-0 defeat.
+
+## Biography
 
 Known as Russell, a powerfully inside-left, who scored a hat-trick on his league debut for Barnsley and managed two hat-tricks while he was with Leeds. He became a regular at Elland Road and was a popular figure with the fans in his six years with the club (1925/31). He picked up his only cap in 1929 in England's 0–1 defeat by the Scots in Glasgow in a match decided just two minutes from time by a goal scored direct from a corner. Wainscoat left Leeds for Hull in 1931 and helped them to the Division 3 North title two years later.
 

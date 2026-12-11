@@ -23,9 +23,11 @@ see_page:
 |  | Maryhill (Glasgow) |  |  |  |
 | 1919-1936 | G. Rangers | 490 | 42 |  |
 
-## Biography
+## Representative
 
-Scotland 1922-1933, 15 appearances, 3 goals. 1921-1932 Scottish League XI 6 appearances, 0 goals.
+- Scotland 1922-1933, 15 appearances, 3 goals. 1921-1932 Scottish League XI 6 appearances, 0 goals.
+
+## Biography
 
 Born in Govan, Glasgow, Meiklejohn joined Rangers from junior club Maryhill in 1919 and spent the rest of his playing days with the Ibrox club.
 

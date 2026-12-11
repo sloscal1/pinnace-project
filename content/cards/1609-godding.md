@@ -24,8 +24,12 @@ see_page:
 | 1921-1926 | Wrexham |  |  |  |
 | 1926-1928 | Llandudno Town, Oak Alyn Rovers |  |  |  |
 
+## Representative
+
+- Wales, 1923 two appearances. He played his first match on 17 March 1923 against Scotland and his last match on 14 April 1923 against Ireland.
+
 ## Biography
 
-Wales, 1923 two appearances. He played his first match on 17 March 1923 against Scotland and his last match on 14 April 1923 against Ireland.
+
 
 ## Collector notes

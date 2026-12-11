@@ -27,13 +27,15 @@ see_page:
 | 1928 | Ashton National |  |  |  |
 | 1928-1929 | Wrexham | 26 | 0 |  |
 
+## Representative
+
+- England 8 appearances1922-1926 the first 21st October 1922 v Ireland at The Hawthorns West Bromwich 1-0 win the last 14th April 1926 v Scotland 1-0 defeat Hamden Park Glasgow.
+
 ## Honours
 
 - Huddersfield Town : First Division (3): 1923–24, 1924–25, 1925–26
 
 ## Biography
-
-England 8 appearances1922-1926 the first 21st October 1922 v Ireland at The Hawthorns West Bromwich 1-0 win the last 14th April 1926 v Scotland 1-0 defeat Hamden Park Glasgow.
 
 Liverpool born goalkeeper Edward Hallows "Ted" Taylor started his football career with Marlborough Old Boys (Liverpool) in 1910 and Liverpool Balmoral in 1911. He also represented Lancashire and County Palatine before joining First Division Oldham Athletic in February 1912, making his Football League debut against Manchester United in April 1913. Initially he was the understudy to Howard Matthews over the three seasons before World War One, making only 10 appearances. He played as a wartime guest for Liverpool and Fulham before resuming with Oldham Athletic after the War, but didn't dislodge Matthews as first choice until 1921.
 

@@ -25,6 +25,12 @@ see_page:
 | 1908 | Leyton | 0 | 0 |  |
 | 1910-1928 | Liverpool | 370 | 0 |  |
 
+## Representative
+
+- England: (1920–1923) 5 caps (Ephraim also captained his country, the first Liverpool player to do so)
+- 10th April 1920 Hillsborough, Sheffield v Scotland 5-4 win Home International Tournament 21st May 1921 Brussels, v Belgium , a friendly, 2-0 win (captain)
+- 5th March 1923 Ninian Park Cardiff v Wales 2-2 draw Home International Tournament 19th March Highbury London v Belgium 6-1 win, a friendly 14th April 1923 Hampden Park, Glasgow, v Scotland 2-2 draw Home International Tournament
+
 ## Honours
 
 - Liverpool: 2 Football League Championship medals (1921–22, 1922–23 ), (he played his last game as a 40-year-old)
@@ -38,12 +44,6 @@ Longworth went on to appear 371 times in a Red shirt scoring five goals for the 
 During his time at Anfield Longworth won back to back league titles in 1921-22 and 1922–23 and appeared in the 1-0 1914 FA Cup Final defeat to Burnley in front of the reigning King George V.
 
 Longworth's final game came 17½ years after his first appearance for the club, it came in a 2–0 defeat at St Andrews against Birmingham on 21 April 1928. After retiring in 1928 Longworth stayed on at Liverpool in a coaching role. Ephraim died in 1968 forever a Liverpool legend. In 2006 despite having been retired for almost 80 years, Longworth was voted in at 72nd place following a survey on Liverpool's website entitled '100 Players which Shook the Kop'.
-
-England: (1920–1923) 5 caps (Ephraim also captained his country, the first Liverpool player to do so)
-
-10th April 1920 Hillsborough, Sheffield v Scotland 5-4 win Home International Tournament 21st May 1921 Brussels, v Belgium , a friendly, 2-0 win (captain)
-
-5th March 1923 Ninian Park Cardiff v Wales 2-2 draw Home International Tournament 19th March Highbury London v Belgium 6-1 win, a friendly 14th April 1923 Hampden Park, Glasgow, v Scotland 2-2 draw Home International Tournament
 
 ## Sources
 

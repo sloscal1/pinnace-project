@@ -28,9 +28,11 @@ see_page:
 | 1929-1930 | Exeter City | 37 | 0 |  |
 | 1930-1932 | Torquay Utd, Worcester City |  |  |  |
 
-## Biography
+## Representative
 
-England 1 appearance, a friendly, v France a 4-1 win in Paris, 10th May 1923
+- England 1 appearance, a friendly, v France a 4-1 win in Paris, 10th May 1923
+
+## Biography
 
 Jack Alderson began his footballing career as a junior with his local side Crook Juniors, beginning his senior career with Crook Town. He moved to Shildon Athletic before joining Football League side Middlesbrough.
 

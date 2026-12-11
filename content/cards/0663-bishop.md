@@ -26,10 +26,13 @@ see_page:
 | 1926-1928 | Leicester C | 53 | 7 |  |
 | 1928-1933 | Chelsea | 109 | 6 |  |
 
+## Representative
+
+- England 4 appearances 1 goal. The first v 2nd April 1927 v Scotland, Hampden Park, Glasgow, 2-1 win in the British Home Championship. The last 3 games, all friendlies, final game, 26th May 1927 v France, in Paris a 6-0 win.
+- His single goal came in Luxembourg on the 21st May 1927, against the hosts, a 5-2 win.
+
 ## Biography
 
-England 4 appearances 1 goal. The first v 2nd April 1927 v Scotland, Hampden Park, Glasgow, 2-1 win in the British Home Championship. The last 3 games, all friendlies, final game, 26th May 1927 v France, in Paris a 6-0 win.
 
-His single goal came in Luxembourg on the 21st May 1927, against the hosts, a 5-2 win.
 
 ## Collector notes

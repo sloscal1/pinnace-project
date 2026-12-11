@@ -22,13 +22,15 @@ see_page:
 |---|---|---|---|---|
 | 1905-1921 | Bristol City | 403 | 17 |  |
 
+## Representative
+
+- England 26 apps 2 goals first v Ireland 16th February 1907 Home Championship 1-0 win at Goodison Park Liverpool. Last v Wales 16th March 1914 Home Championship 2-0 win at Ninian Park, Cardiff, Wales.
+
 ## Honours
 
 - Bristol City Football League Second Division: 1905–06, Football League First Division runner-up: 1906–07, FA Cup runner-up: 1909.
 
 ## Biography
-
-England 26 apps 2 goals first v Ireland 16th February 1907 Home Championship 1-0 win at Goodison Park Liverpool. Last v Wales 16th March 1914 Home Championship 2-0 win at Ninian Park, Cardiff, Wales.
 
 Wedlock also known as "Fatty" or the "India Rubber Man", was a footballer who played for Bristol City from 1905 until his retirement in 1921. Between 1901 and 1905 he played for Aberdare. He was a centre-half whose his short and stout stature belied his natural talent. He won 26 England caps between 1907 and 1914, his only rival for the centre-half position being Charlie Roberts 1883-1939 of Manchester United, his opposite number in the 1909 FA Cup Final.
 

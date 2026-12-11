@@ -25,9 +25,11 @@ see_page:
 | 1920-1922 | Bradford City | 53 | 53 |  |
 | 1922 | Oldham Ath | 16 | 4 |  |
 
-## Biography
+## Representative
 
-England 1 app v Scotland 2nd April 1910, 2-0 defeat, Home Championship at Hampden Park, Glasgow, Scotland.
+- England 1 app v Scotland 2nd April 1910, 2-0 defeat, Home Championship at Hampden Park, Glasgow, Scotland.
+
+## Biography
 
 Born in Golborne, Lancashire, England, Hibbert started playing at school before beginning his amateur career first at Newton le Willows then Bryn Central. On 3 May 1906, he turned professional with First Division club Bury In 1911, he signed with Newcastle United for a then record fee. He played 139 league games scoring 46 goals either side of the First World War — during which time he guested for both Sheffield Wednesday and Leeds City. He also played four games as a guest for Burnley in the 1916/17 season. In 1920 he signed for Bradford City where he was the club's top goal-scorer in its final two seasons in Division One. When he left City after it was relegated, he had scored 26 goals in 53 games. He then signed for Oldham Athletic.
 

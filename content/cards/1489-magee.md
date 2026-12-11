@@ -25,13 +25,15 @@ see_page:
 | 1934-1935 | Crystal P | 0 | 0 |  |
 | 1935 | Runcorn |  |  |  |
 
+## Representative
+
+- England 1923-1925 five appearances the first v Wales2-2 draw Ninian Park, Cardiff, 5th March 1923 and his last May 21st 1925 v France, a friendly in Paris, 3-2 win.
+
 ## Honours
 
 - West Bromwich Albion : First Division winners: 1919/20. First Division runners-up: 1924/25. FA Cup winners: 1931.
 
 ## Biography
-
-England 1923-1925 five appearances the first v Wales2-2 draw Ninian Park, Cardiff, 5th March 1923 and his last May 21st 1925 v France, a friendly in Paris, 3-2 win.
 
 Born in Widnes, the first child of James and Agnes Magee, Tommy Magee attended St Mary's School. After playing rugby league for Appleton Hornets and St Helens Recs, he switched to football, playing for Widnes Athletic as an amateur during 1914/1915. He signed a contract with West Bromwich Albion while in the trenches of the First World War in 1918 and scored in his first match, helping Albion to a 3–1 victory against Derby County in the Midland Victory League in April 1919. Following the end of the First World War, The Football League resumed for the 1919/20 season, and Magee made his league début on the opening day of the campaign, against Oldham Athletic. In the following match, away at Newcastle United, he scored his first goal for the club. Albion went on to win the First Division that season, the only time in the club's history that they have been champions of England. Magee made a significant contribution, appearing in 24 out of 42 league games and scoring seven goals.
 

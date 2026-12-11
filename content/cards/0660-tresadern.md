@@ -25,13 +25,15 @@ see_page:
 | 1924-1925 | Burnley | 23 | 0 |  |
 | 1925-1927 | Northampton T | 41 | 1 |  |
 
+## Representative
+
+- England 1923, two appearances the first, Home Championship v Scotland 14th April 1923, 2-2 draw, Hampden Park, Glasgow. The last, v Sweden, a friendley, 21st May 1923, 4-2 win in Stockholm.
+
 ## Honours
 
 - West Han United : F.A, Cup runners up 1923. Division Two runners up (Promotion) 1923
 
 ## Biography
-
-England 1923, two appearances the first, Home Championship v Scotland 14th April 1923, 2-2 draw, Hampden Park, Glasgow. The last, v Sweden, a friendley, 21st May 1923, 4-2 win in Stockholm.
 
 Leytonstone, Essex born Jack Tresadern, a left-half, began his career with non-league Wanstead in 1912, moving on to Barking Town before joining Southern League club West Ham United in July 1913. He also represented Essex during his amateur days. He made his Southern League debut at Watford in a 6-0 defeat in April 1914 but made only 6 appearances before the interruption of the First World War, during which he continued to play for West Ham, scoring once in 20 wartime appearances, while serving with The Royal Garrison Artillery. After the War he was part of the West Ham side elected to the Football League in 1919 and made his Football League debut at Lincoln City in September 1919, soon becoming a regular in The Hammers' first eleven.
 

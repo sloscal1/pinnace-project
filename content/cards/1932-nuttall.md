@@ -23,9 +23,11 @@ see_page:
 | 1921-1932 | Bolton Wand | 326 | 6 |  |
 | 1932-1933 | Rochdale | 36 | 0 | Wing Half 5' 9" |
 
-## Biography
+## Representative
 
-England 3 apps 0 goals, first v Ireland 22nd October 1927 Home Championship a 2-0 win Windsor Park Belfast. Last app v Scotland Home Championship a 1-0 defeat Hampden Park, Glasgow, Scotland
+- England 3 apps 0 goals, first v Ireland 22nd October 1927 Home Championship a 2-0 win Windsor Park Belfast. Last app v Scotland Home Championship a 1-0 defeat Hampden Park, Glasgow, Scotland
+
+## Biography
 
 Nuttall was born in Bolton on 9th November 1897. Close to Burnden Park his father a trainer at Bolton Wanderers. He played football for Fleetwood and Atherton before Charles Foweraker signed him for Bolton Wanderers in 1921.
 

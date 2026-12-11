@@ -28,11 +28,9 @@ see_page:
 
 ## Representative
 
-- 1920-1928 England 14 apps 8 goals the first v Scotland, 10th April 1920, 5-4 win, Kelly scoring twice Home Championship at Hillsborough Sheffield.
+- 1920-1928 England 14 apps 8 goals the first v Scotland, 10th April 1920, 5-4 win, Kelly scoring twice Home Championship at Hillsborough Sheffield. His final game v Scotland 31st March 1928 a 5-1 defeat Kelly scoring the consolation goal at Wembley, London.
 
 ## Biography
-
-His final game v Scotland 31st March 1928 a 5-1 defeat Kelly scoring the consolation goal at Wembley, London.
 
 Robert Kelly was born in Ashton-in-Makerfield on 16th November, 1893. Kelly became a miner after leaving school. He also played football for local club, Ashton Central, before joining Earlstown Rovers in the Liverpool County League. He also briefly played for St Helens Town.
 

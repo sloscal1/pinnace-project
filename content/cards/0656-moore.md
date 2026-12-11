@@ -24,15 +24,16 @@ see_page:
 | 1913-1922 | Sunderland | 47 | 11 |  |
 | 1922-1929 | West Ham U | 202 | 48 |  |
 
+## Representative
+
+- England 1 appearance 2 goals, 24th May 1923, a friendly v Sweden in Stockholme, 3-1 win.
+- England (Amateur) 3 appearances, 4 goals
+
 ## Honours
 
 - West Ham United : Div 2 Winners 1922/23. FA Cup winner 1923
 
 ## Biography
-
-England 1 appearance 2 goals, 24th May 1923, a friendly v Sweden in Stockholme, 3-1 win.
-
-England (Amateur) 3 appearances, 4 goals
 
 Moore was born in Newcastle upon Tyne and played for Sunderland, where he partnered Henry Martin (1891-1974), (See page 637), on the left, having previously played for Seaton Delaval.
 

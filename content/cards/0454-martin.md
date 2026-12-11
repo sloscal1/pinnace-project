@@ -25,15 +25,16 @@ see_page:
 | 1922-1925 | Nottingham F | 113 | 13 |  |
 | 1925-1931 | Rochdale | 100 | 21 |  |
 
+## Representative
+
+- England two appearance the first 14th February 1914 v Ireland Ayresome Park Middelesbrough 3-0 defeat Home International Championship.
+- Following WW1 he appeared in 2 Victory Cup matches, firstly, 26th April 1919 v Scotland, 2-2 draw. The second, 3rd May 1919, Hampden Park Glasgow, v Scotland, 4-3 win.
+
 ## Honours
 
 - Sunderland : Football League Champions 1913. FACup finalists 1913.
 
 ## Biography
-
-England two appearance the first 14th February 1914 v Ireland Ayresome Park Middelesbrough 3-0 defeat Home International Championship.
-
-Following WW1 he appeared in 2 Victory Cup matches, firstly, 26th April 1919 v Scotland, 2-2 draw. The second, 3rd May 1919, Hampden Park Glasgow, v Scotland, 4-3 win.
 
 Selston, Nottinghamshire born outside left Harry Martin played his youth football with Selston in 1909, and then Sutton Junction in 1909. He joined First Division Sunderland as a professional in January 1912 after impressing in an FA Cup tie against Swindon Town and made his Football League debut against Liverpool at Anfield on 5th April 1912 when he scored in a 2-1 defeat. The following day he was on the scoresheet again in a 4-0 victory over Everton, the other three goals being scored by George Holley (1885-1942).
 

@@ -27,9 +27,11 @@ see_page:
 | 1930-1931 | Southend Utd | 16 | 4 |  |
 | 1931 | Shildon |  |  |  |
 
-## Biography
+## Representative
 
-England 2 appearances first v Ireland 21st October 1922 2-0 win Home International Tournament at The Hawthorns, West Bromwich, the second v Wales 5th March 1923 2-2 draw Home International Tournament Ninian Park, Cardiff, Wales.
+- England 2 appearances first v Ireland 21st October 1922 2-0 win Home International Tournament at The Hawthorns, West Bromwich, the second v Wales 5th March 1923 2-2 draw Home International Tournament Ninian Park, Cardiff, Wales.
+
+## Biography
 
 Williams was a member of the successful 1926-27 Middlesbrough side, which won the second division championship.
 

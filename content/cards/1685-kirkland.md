@@ -24,12 +24,16 @@ see_page:
 | 1921-1923 | Bradford PA | 28 | 6 |  |
 | 1924 | Shamrock Rovers |  |  |  |
 
+## Representative
+
+- Ireland one appearance v Italy 1927.
+
 ## Honours
 
 - Shamrock Rovers : League of Ireland: 1924/25, 1926/27. FAI Cup: 1925. League of Ireland Shield: 1924/25, 1926/27. Leinster Senior Cup: 1927
 
 ## Biography
 
-Ireland one appearance v Italy 1927.
+
 
 ## Collector notes

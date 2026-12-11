@@ -27,9 +27,11 @@ see_page:
 | 1926-1927 |  | 19 | 1 |  |
 | 1927-1930 | Willowfield & Dundela |  |  |  |
 
-## Biography
+## Representative
 
-Ireland 11 apps one goal between 1913 and 1923
+- Ireland 11 apps one goal between 1913 and 1923
+
+## Biography
 
 A talented right half, Billy Emerson sprang from the Owen O'Cork club on east Belfast's Beersbridge Road, a little club that reared many young players for its big league neighbours Glentoran.
 

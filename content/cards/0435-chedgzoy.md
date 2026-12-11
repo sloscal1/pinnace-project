@@ -24,11 +24,13 @@ see_page:
 | 1910-1926 | Everton | 300 | 39 |  |
 | 1926-1930 | New Bedford Whalers |  |  |  |
 
+## Representative
+
+- England 8 apps 0 goals 1920-1924 first v Wales 15th March 1920 2-1 defeat home championship Highbury, London his last v Ireland 22nd October 1924 3-1 win Home Championship, Goodison Park, Liverpool.
+
 ## Biography
 
 Montreal Carsteel
-
-England 8 apps 0 goals 1920-1924 first v Wales 15th March 1920 2-1 defeat home championship Highbury, London his last v Ireland 22nd October 1924 3-1 win Home Championship, Goodison Park, Liverpool.
 
 Born in Ellesmere Port, England, Chedgzoy began his professional career with Everton F.C. in 1910, joining the club from amateur side Burnell's Ironworks. He spent sixteen seasons with the Blues, predominantly was a right wing forward. Everton were runners up in the then top division, Division 1, in the 1911–12 season; and won the championship 1914–15. In total, Chedgzoy made 300 appearances (279 in the league) for Everton. He scored thirty-six goals, with thirty-three coming in league games. Chedgzoy also guested for West Ham United during World War One, making 28 appearances and scoring 14 goals.
 

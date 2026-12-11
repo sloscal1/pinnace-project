@@ -22,13 +22,15 @@ see_page:
 |---|---|---|---|---|
 | 1912-1930 | Bolton Wanderers | 267 | 2 |  |
 
+## Representative
+
+- Wales : 1914-1928 11 apps 0 goals
+
 ## Honours
 
 - : Bolton Wanderers FA Cup: Winner 1923,1926.
 
 ## Biography
-
-Wales : 1914-1928 11 apps 0 goals
 
 Jennings was a Corporal in the RAF during WW1 he later managed Cardiff City 1937-1939
 

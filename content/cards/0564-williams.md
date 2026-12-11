@@ -29,6 +29,10 @@ see_page:
 | 1931 | Merthyr T (no stats) |  |  |  |
 | 1932 | Glenavon |  |  |  |
 
+## Representative
+
+- First appearance 12th February 1921 v Scotland a 2-1 defeat at Aberdeen and the last on the 17th November 1928 at Swansea v England a 3-2 defeat, he scored one goal for Wales v Ireland on the 9th April 1927 at Wrexham in a 2-2 draw. All games were in the British Home International Tournament.
+
 ## Honours
 
 - The Wednesday: Division Two winners 1925-26 season
@@ -46,7 +50,5 @@ He reached his peak in 1925-26 season when he helped Wednesday win the Division 
 In his following season he lost his place and subsequently transferred to Manchester United.
 
 He gained the first 4 of his eight Welsh caps whilst at Wednesday, the remaining four, at United.
-
-First appearance 12th February 1921 v Scotland a 2-1 defeat at Aberdeen and the last on the 17th November 1928 at Swansea v England a 3-2 defeat, he scored one goal for Wales v Ireland on the 9th April 1927 at Wrexham in a 2-2 draw. All games were in the British Home International Tournament.
 
 ## Collector notes

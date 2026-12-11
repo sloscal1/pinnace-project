@@ -25,8 +25,12 @@ see_page:
 | 1924-1925 | Coventry C | 24 | 8 |  |
 | 1925 | Oakengates Town |  |  |  |
 
+## Representative
+
+- England, two appearances, no goals, the first v Scotland 5-4 win, Hillsborough Sheffield, 10th April 1920 and the last v Ireland 2-0 win Roker Park Sunderland, on 23rd October 1920, both British Home Championship.
+
 ## Biography
 
-England, two appearances, no goals, the first v Scotland 5-4 win, Hillsborough Sheffield, 10th April 1920 and the last v Ireland 2-0 win Roker Park Sunderland, on 23rd October 1920, both British Home Championship.
+
 
 ## Collector notes

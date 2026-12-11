@@ -25,11 +25,14 @@ see_page:
 | 1912-1921 | Aston Villa | 74 | 4 |  |
 | 1921-1924 | Fulham | 64 | 0 |  |
 
+## Representative
+
+- England 1910 to 1920 6 apps 1 goal, First cap v Ireland February 12th 1-1 draw Solitude Stadium, Belfast Ireland.
+- Last cap v Ireland October 23rd 1920 2-0 win Home Championship Roker Park Sunderland
+
 ## Biography
 
-England 1910 to 1920 6 apps 1 goal, First cap v Ireland February 12th 1-1 draw Solitude Stadium, Belfast Ireland.
-
-Last cap v Ireland October 23rd 1920 2-0 win Home Championship Roker Park Sunderland Managed Fulham 1924 to 1926
+Managed Fulham 1924 to 1926
 
 Ducat also excelled as a cricketer playing for Surrey and England, alongside Jack Hobbs, Tom Hayward, and Ernest Hayes.
 

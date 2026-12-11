@@ -25,9 +25,13 @@ see_page:
 | 1917-1934 | G. Rangers | 625 | 126 |  |
 | 1934-1935 | Raith R | 5 | 1 |  |
 
+## Representative
+
+- Scotland, 1921 to 1932 8 appearances, 1 goal. 1919-1933 Scottish League XI 12 appearances, 1 goal
+
 ## Biography
 
-Scotland, 1921 to 1932 8 appearances, 1 goal. 1919-1933 Scottish League XI 12 appearances, 1 goal Initially employed as a miner in Fife, Archibald became a full professional when he joined Rangers at the age of 19 from Raith Rovers in 1917. He made his debut in a 2–0 defeat to Old Firm rivals Celtic in the Glasgow Merchants Charity Cup final in May 1917. The following season he was an ever-present as Rangers won the League title for the first time in five seasons.
+Initially employed as a miner in Fife, Archibald became a full professional when he joined Rangers at the age of 19 from Raith Rovers in 1917. He made his debut in a 2–0 defeat to Old Firm rivals Celtic in the Glasgow Merchants Charity Cup final in May 1917. The following season he was an ever-present as Rangers won the League title for the first time in five seasons.
 
 Archibald went on to win thirteen league titles in his seventeen seasons with the Glasgow club. He also won three Scottish Cup medals, the first of which in 1928 was Rangers' first in 25 years and Archibald scored twice in the final as Rangers defeated Celtic 4–0 at Hampden. His final appearance was in a 1–1 draw away to Queen's Park on 30 April 1934. He made 625 appearances for Rangers in all competitions.
 

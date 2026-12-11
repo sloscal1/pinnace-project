@@ -22,11 +22,13 @@ see_page:
 |---|---|---|---|---|
 | 1919-1934 | Clapton x3, West Ham, Brentford,Bristol Rovers, Southampton, Leyton and Catford |  |  |  |
 
+## Representative
+
+- England 2 apps 3 goals first v France a friendly in Paris 17th may 1924 the last v France in Paris, a friendly, 21st may 1925 scoring in both games. Gibbins also made 12 appearances for England amateur side, between 1924 and 1925.
+
 ## Biography
 
 Wanderers 190 apps 82 league and cup goals
-
-England 2 apps 3 goals first v France a friendly in Paris 17th may 1924 the last v France in Paris, a friendly, 21st may 1925 scoring in both games. Gibbins also made 12 appearances for England amateur side, between 1924 and 1925.
 
 Born in Forest Gate, Gibbins joined West Ham United in 1923 and made his debut as an amateur on 26 December 1923 against Aston Villa, creating the only goal of the game for Billy Moore. He decided not to play permanently for the club until the 1927–28 season. He became the first unpaid West Ham player to top the club's scoring charts in 1930–31, with 18 league goals.
 

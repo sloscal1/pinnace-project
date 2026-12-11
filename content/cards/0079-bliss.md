@@ -25,8 +25,12 @@ see_page:
 | 1922-1925 | Clapton Orient | 71 | 21 |  |
 | 1925-1926 | Bournemouth & Bos | 6 | 0 |  |
 
+## Representative
+
+- England 1 appearance v Scotland on 9 April 1921 a 3-0 defeat at Hampden Park, Glasgow, in the Home International Tournament
+
 ## Biography
 
-England 1 appearance v Scotland on 9 April 1921 a 3-0 defeat at Hampden Park, Glasgow, in the Home International Tournament
+
 
 ## Collector notes

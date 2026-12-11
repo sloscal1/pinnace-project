@@ -28,6 +28,10 @@ see_page:
 | 1933-1934 | Watford | 9 | 1 |  |
 | 1934-1935 | Stafford Rangers, Oakengates T |  |  |  |
 
+## Representative
+
+- England : 2 appearances no goals the first 4th April 1925 v Scotland, Hampden Park a 2-0 defeat and the second, 17th April 1926 v Scotland a 1-0 defeat, Old Trafford Manchester..
+
 ## Honours
 
 - Southampton : Football League Third Division South: 1921–22
@@ -53,7 +57,5 @@ In July 1929 he moved to Middlesbrough for £150 ( £7,000+ now) where he was sw
 He then moved back to his native Shropshire, spending one season with Stafford Rangers winding up his career with two years at Oakengates Town in the Birmingham & District League.
 
 After his playing career came to an end, he coached the Ford Motor Works team at Dagenham Tottenham Hotspur FA Charity Shield runner up 1925 V The Professionals.
-
-England : 2 appearances no goals the first 4th April 1925 v Scotland, Hampden Park a 2-0 defeat and the second, 17th April 1926 v Scotland a 1-0 defeat, Old Trafford Manchester..
 
 ## Collector notes

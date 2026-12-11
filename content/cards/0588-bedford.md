@@ -28,8 +28,12 @@ see_page:
 | 1932-1933 | Bradford PA | 33 | 15 |  |
 | 1933-1934 | Chesterfield | 25 | 12 |  |
 
+## Representative
+
+- England 2 apps 1 goal 1923-1924 first appearance, a friendly v Sweden 21st May 1923 4-2 win in Stockholm his last v Ireland a 3-1 win in the Home Championship at Goodison Park, Liverpool, where he scored his goal.
+
 ## Biography
 
-England 2 apps 1 goal 1923-1924 first appearance, a friendly v Sweden 21st May 1923 4-2 win in Stockholm his last v Ireland a 3-1 win in the Home Championship at Goodison Park, Liverpool, where he scored his goal.
+
 
 ## Collector notes
