@@ -25,13 +25,13 @@ see_page:
 | 1912-1921 | Aston Villa | 159 | 0 |  |
 | 1921-1925 | Nottm. Forest | 102 | 0 |  |
 
+## Representative
+
+- England 1907 to 1920 21 apps 0 goals. All whilst with Aston Villa or Liverpool
+- First Cap Feb 16th 1907 Ireland 1-0 win at Goodison Park, Liverpool.
+- Final cap April 10th 1920 v Scotland 5-4 win Hillsborough Sheffield.
+
 ## Biography
-
-England 1907 to 1920 21 apps 0 goals. All whilst with Aston Villa or Liverpool
-
-First Cap Feb 16th 1907 Ireland 1-0 win at Goodison Park, Liverpool.
-
-Final cap April 10th 1920 v Scotland 5-4 win Hillsborough Sheffield.
 
 Hardy is some what a footballing legend, he was a relative of Stan Hardy Nottingham Forest manager 1930/31 season.
 

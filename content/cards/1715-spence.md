@@ -25,6 +25,11 @@ see_page:
 | 1933-1935 | Bradford C | 79 | 32 | (includes 3 unspecified apps and 1 goal) |
 | 1935-1938 | Chesterfield | 68 | 19 |  |
 
+## Representative
+
+- England : 2 Appearances, the first v Belgium 24th May 1926, a friendley, in Antwerp, a 5-3 win.
+- The 2nd v Ireland 20th October 1926, at Anfield Liverpool, a 3-3 draw, Spence scoring the second goal, in the British Home Championship game.
+
 ## Honours
 
 - Manchester United : Football League Second Division promotion: 1924–25. Chesterfield : Football League Third Division North: 1935–36
@@ -50,9 +55,5 @@ When the Second World War ended in 1945, newly appointed manager Matt Busby brou
 Despite his success at club level player, he was capped only twice by England, his chances of regular international recognition not helped by the fact that he spent several seasons playing outside the top flight.
 
 His son, also named Joe, was on the books of Chesterfield, but didn't make an appearance for them before joining York City in 1950.
-
-England : 2 Appearances, the first v Belgium 24th May 1926, a friendley, in Antwerp, a 5-3 win.
-
-The 2nd v Ireland 20th October 1926, at Anfield Liverpool, a 3-3 draw, Spence scoring the second goal, in the British Home Championship game.
 
 ## Collector notes

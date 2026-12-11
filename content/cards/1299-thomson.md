@@ -23,8 +23,12 @@ see_page:
 |  | Fairfield Juniors |  |  |  |
 | 1913-1927 | Dundee | 350 | 15 |  |
 
+## Representative
+
+- Scotland, one appearance v Wales 1920
+
 ## Biography
 
-Scotland, one appearance v Wales 1920
+
 
 ## Collector notes

@@ -25,9 +25,11 @@ see_page:
 | 1926-1929 | Birmingham C | 50 | 0 |  |
 | 1929 | Worcester City |  |  |  |
 
-## Biography
+## Representative
 
-England 1919-1922 two appearances the first, v Ireland 25th October 1919, 1-1 draw at Windsor Park Belfast, his last, v Wales 12th March 1922, 1-0 win at Anfield, Liverpool. Both games in the British Home Championship.
+- England 1919-1922 two appearances the first, v Ireland 25th October 1919, 1-1 draw at Windsor Park Belfast, his last, v Wales 12th March 1922, 1-0 win at Anfield, Liverpool. Both games in the British Home Championship.
+
+## Biography
 
 Smith was born in Darby End in the Netherton area of Dudley, Worcestershire (now West Midlands). He played local football before turning professional with West Bromwich Albion in May 1910, and made his debut four months later in a Division Two match against Bolton Wanderers. He was part of the Albion team that won promotion from the Second Division in the 1910/11 season. During the First World War he made guest appearances for Everton and Notts County. When competitive football resumed after the war, he was selected for England for the first time, in a 1–1 draw with Ireland in October 1919; he made one further appearance for England in 1922. Smith contributed to West Bromwich Albion winning the First Division in the 1919/20 season, and went on to play 465 league and cup matches for the club.
 

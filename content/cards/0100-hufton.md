@@ -25,11 +25,12 @@ see_page:
 | 1919-1932 | West Ham U | 402 | 0 |  |
 | 1932-1933 | Watford | 2 | 0 |  |
 
+## Representative
+
+- England 1923-1929, six appearances the first November 1st 1923 v Belgium, 2-2 draw, a friendly fixture in Antwerp, Belgium.
+- His last v Spain May 15th 1929, 4-3 defeat, a friendly fixture, in Madrid Spain.
+
 ## Biography
-
-England 1923-1929, six appearances the first November 1st 1923 v Belgium, 2-2 draw, a friendly fixture in Antwerp, Belgium.
-
-His last v Spain May 15th 1929, 4-3 defeat, a friendly fixture, in Madrid Spain.
 
 He began his playing career at Atlas & Norfolk Works in Sheffield, before becoming a Sheffield United player for a fee of £20 (£1,900+ now). He was generally regarded as understudy to Harold Gough (1890-1970), which limited his appearances during his time at Bramall Lane.
 

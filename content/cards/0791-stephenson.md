@@ -26,11 +26,12 @@ see_page:
 | 1933-1934 | Preston N End | 25 | 16 |  |
 | 1934-1936 | Charlton Ath | 50 | 12 |  |
 
+## Representative
+
+- England 1928 to 1931 3 apps 2 goals first 17th march 1928 a friendly v France, in Paris, 5-1 win Stephenson scoring 2.
+- Final appearance, March 14th a friendly v France in Paris, 5-2 defeat.
+
 ## Biography
-
-England 1928 to 1931 3 apps 2 goals first 17th march 1928 a friendly v France, in Paris, 5-1 win Stephenson scoring 2.
-
-Final appearance, March 14th a friendly v France in Paris, 5-2 defeat.
 
 Stephenson unlike his brother Clem Stephenson never really commanded a regular place at Villa, but having said that he did score 22 in 92 appearances and play twice more for England than Clem, before moving on to the clubs mentioned.
 

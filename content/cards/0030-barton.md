@@ -23,11 +23,14 @@ see_page:
 | 1914-1929 | Birminghamm | 331 | 13 |  |
 | 1929-1933 | Stourbridge |  |  |  |
 
+## Representative
+
+- England 1921-1924, 7 apps the first v Belgium a friendly 21st May 1921 2-0 win in Belgium
+- His last v Ireland, Home Championship, 22nd October 1924, 3-1 win at Goodison Park Liverpool
+
 ## Biography
 
-England 1921-1924, 7 apps the first v Belgium a friendly 21st May 1921 2-0 win in Belgium
-
-His last v Ireland, Home Championship, 22nd October 1924, 3-1 win at Goodison Park Liverpool Percy Barton played as a left half. He played for Birmingham both before and after the First World War, making 349 appearances in all competitions, and was a member of the team that won the Second Division title in 1920–21.
+Percy Barton played as a left half. He played for Birmingham both before and after the First World War, making 349 appearances in all competitions, and was a member of the team that won the Second Division title in 1920–21.
 
 Barton was born in Edmonton, London where he attended Montague Road School. He worked as a butcher's boy on leaving school, and played football for a local team, Sultan F.C. One of his Sultan teammates, Richard Gibson, had gone on to play professionally for Birmingham, and Gibson recommended Barton to the club. Barton signed for Birmingham in January 1914 at the age of 18, went straight into the first team, and missed only two league games in a season and a half before the Football League was suspended for the duration of the war.
 

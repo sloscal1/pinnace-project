@@ -23,15 +23,16 @@ see_page:
 | 1913-1920 | Queens Park | 218 | 46 |  |
 | 1920-1933 | G. Rangers |  |  |  |
 
+## Representative
+
+- Scotland 1920-1933 35 apps 5 goals (Includes Wartime 4 apps I goal)
+- Scottish League XI 1919-1931 18 apps 1 goal ( Includes Wartime 3 apps 0 goals)
+
 ## Honours
 
 - Scottish League: (9) 1920/21, 1922/23, 1923/24, 1924/25, 1926/27, 1927/28, 1928/29, 1929/30, 1930/31. 1927/28, 1929/30, 1931/32. Glasgow Cup: (5) 1922/23, 1923/24, 1924/25, 1929/30, 1931/32
 
 ## Biography
-
-Scotland 1920-1933 35 apps 5 goals (Includes Wartime 4 apps I goal)
-
-Scottish League XI 1919-1931 18 apps 1 goal ( Includes Wartime 3 apps 0 goals)
 
 Morton was born in the Jordanhill district of Glasgow. He grew up in Airdrie, where his family relocated due to his father's work. After leaving Airdrie Academy he had an unsuccessful trial with Airdrieonians. Consequently, he entered studies to become a mining engineer while playing with Queen's Park, the famous amateur club. Once fully qualified in 1920 he turned professional, becoming Bill Struth's first signing as manager of Rangers, but only on the proviso that he could maintain his position as a mining engineer.
 

@@ -26,12 +26,16 @@ see_page:
 | 1924-1925 | Southend U | 12 | 2 |  |
 | 1925-1926 | Kidderminster Harriers |  |  |  |
 
+## Representative
+
+- England 1919 0ne appearance v Wales 11th October 1919 2-1 defeat Ninian Park Wales. This match was a post WW1 Victory International. These 4 internationals were unofficial England games to celebrate the war victory. |t would be Brooks' only appearance in an England shirt.
+
 ## Honours
 
 - Wolverhampton Wanderers : FA Cup runner-up: 1921.
 
 ## Biography
 
-England 1919 0ne appearance v Wales 11th October 1919 2-1 defeat Ninian Park Wales. This match was a post WW1 Victory International. These 4 internationals were unofficial England games to celebrate the war victory. |t would be Brooks' only appearance in an England shirt.
+
 
 ## Collector notes

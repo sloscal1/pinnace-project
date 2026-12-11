@@ -24,6 +24,10 @@ see_page:
 | 1921-1937 | West Ham U | 548 | 166 |  |
 | 1938-1939 | Aldershot | 2 | 1 |  |
 
+## Representative
+
+- 1926-1929 England, 6 appearances the first 17th April 1926 v Scotland 1-0 defeat Old Trafford Manchester. His last 20th November 1929 v Wales 6-0 win at Stamford Bridge, London, all matches in the British Home Championship.
+
 ## Honours
 
 - West Ham United : FA Cup runners up 1922/23.
@@ -31,8 +35,6 @@ see_page:
 ## Biography
 
 .
-
-1926-1929 England, 6 appearances the first 17th April 1926 v Scotland 1-0 defeat Old Trafford Manchester. His last 20th November 1929 v Wales 6-0 win at Stamford Bridge, London, all matches in the British Home Championship.
 
 Jimmy Ruffell was an English footballer who played as an outside-left. He made over 500 appearances in the Football League for West Ham United, and ended his career with a short spell at Aldershot.
 

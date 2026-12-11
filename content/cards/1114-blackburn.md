@@ -26,13 +26,15 @@ see_page:
 | 1931-1932 | Mansfield T | 14 | 0 |  |
 | 1932 | Cheltenham Town |  |  |  |
 
+## Representative
+
+- England - One appearance, 17th May 1924, v France, a 3-1 friendley win, in Paris.
+
 ## Honours
 
 - Aston Villa : FA Cup: runner-up 1924. Cardiff City : FA Charity Shield - 1927 Welsh Cup: - 1927, 1930; runner-up 1929
 
 ## Biography
-
-England - One appearance, 17th May 1924, v France, a 3-1 friendley win, in Paris.
 
 Much debate relating to Blackburn's statistical history, exists on the internet, and in books, written by eminent authors and amateur stataticians. What is certain is the year of his death,1957.The actual place and date varies from 3rd July1957 in Cheltenham to the 3rd August 1957, in Handsworth, Birmingham. Following his playing days, Blackburn did have stints coaching at Cheltenham from 1932, trainer/coach at Moor Green in 1934 and, similarly, Birmingham City 1937 to 1946.
 

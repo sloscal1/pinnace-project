@@ -26,9 +26,13 @@ see_page:
 | 1922-1923 | Port Vale | 22 | 2 |  |
 | 1923-1924 | Wrexham | 31 | 0 |  |
 
+## Representative
+
+- England representative team 2 appearances (no details)
+
 ## Biography
 
-England representative team 2 appearances (no details) Honours: Wolverhampton Wanderers 1908 FA Cup winner.
+Honours: Wolverhampton Wanderers 1908 FA Cup winner.
 
 Harrison played for Hough United, Crewe South End, Willaston White Star and Crewe Alexandra, before signing for fellow Second Division side Wolverhampton Wanderers for a £400 (£39,000+ now) fee in summer 1907. His first season with the club ended in FA Cup glory, as they won the trophy after defeating Newcastle United 3–1 in the final, with Harrison scoring a fine individual goal.[^3] He remained at Molineux for nine full seasons, and 345 games in total.
 

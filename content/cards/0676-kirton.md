@@ -16,6 +16,10 @@ source_page: 9
 see_page: 
 ---
 
+## Representative
+
+- England 1 app 1 goal Home Internation fixture v Ireland October 1921 at Windsor Park Belfast.
+
 ## Biography
 
 Pandon Temperance
@@ -25,8 +29,6 @@ Leeds City 1919 to 1920 1 app 0 goals
 Aston Villa 1919 to 1927 261 apps 59 goals
 
 Coventry C 1927 16 apps goals
-
-England 1 app 1 goal Home Internation fixture v Ireland October 1921 at Windsor Park Belfast.
 
 Kirton was an avid member of the Temporance Society and as such started his career with Pandon Temperance a Newcastle & District League team before being Spotted by Leeds City joining them in 1919.
 

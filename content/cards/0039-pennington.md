@@ -25,15 +25,16 @@ see_page:
 | 1902-1903 | Dudley Town |  |  |  |
 | 1903-1922 | West Bromwich A | 505 | 0 |  |
 
+## Representative
+
+- England 1907-1920 twenty five appearances no goals. The first v Wales, 1-1 draw, 18th May 1907 Craven Cottage, London.
+- The last v Scotland , 10th April 1920, Hillsborough, Sheffield , 5-4 win, all appearances in the British Home Championship.
+
 ## Honours
 
 - West Bromwich Albion : Football League First Division: 1919/20. Football League Second Division: 1901/02, 1910/11
 
 ## Biography
-
-England 1907-1920 twenty five appearances no goals. The first v Wales, 1-1 draw, 18th May 1907 Craven Cottage, London.
-
-The last v Scotland , 10th April 1920, Hillsborough, Sheffield , 5-4 win, all appearances in the British Home Championship.
 
 Born in West Bromwich, Pennington was a left-back for West Bromwich Albion for 19 years, from March 1903 (aged 19) to May 1922 (aged 38). Although his career was interrupted by World War I, Pennington made 505 league cup and additional appearances for the club, captaining them to the league title in 1919/1920. He had also been a part of the team promoted from the Second Division in 1911 and had received an FA Cup runners-up medal in 1912.
 

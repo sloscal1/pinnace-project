@@ -26,10 +26,12 @@ see_page:
 | 1925-1926 | Wigan Borough | 16 | 1 |  |
 | 1926-1931 | Coleraine, Rossville Hall |  |  |  |
 
+## Representative
+
+- Northern Ireland, 1 appearance, v England 21st October 1922 at The Hawthorns West Bromwich, a 2-0 defeat in the British Home Championship.
+
 ## Biography
 
 Honors : Nottingham Forest : Division Two Champions 1921-1922
-
-Northern Ireland, 1 appearance, v England 21st October 1922 at The Hawthorns West Bromwich, a 2-0 defeat in the British Home Championship.
 
 ## Collector notes

@@ -16,6 +16,12 @@ source_page: 7
 see_page: 
 ---
 
+## Representative
+
+- England 1920-1932 18 apps 9 goals.
+- First app v Ireland October 23rd 1920 2-0 win Roker park Sunderland
+- Last app v Austria friendly Dec 7th 1932 4-3 win Stamford Bridge London.
+
 ## Honours
 
 - Div one champions, 1930/31, 1932/33 FA cup winner 1920, runner up 1924
@@ -23,12 +29,6 @@ see_page:
 ## Biography
 
 Aston Villa 1919-1933 478 apps 214 goals
-
-England 1920-1932 18 apps 9 goals.
-
-First app v Ireland October 23rd 1920 2-0 win Roker park Sunderland
-
-Last app v Austria friendly Dec 7th 1932 4-3 win Stamford Bridge London.
 
 Teams managed 1933-37 Sheffield Wednesday 1938 Chelmsford City 1939-60 Nottingham Forest As a manager : Sheffield Wednesday. FA cup winner 1935, FA charity shield 1935.
 

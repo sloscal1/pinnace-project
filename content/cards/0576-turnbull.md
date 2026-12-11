@@ -25,8 +25,12 @@ see_page:
 | 1925-1932 | Leeds U | 215 | 46 |  |
 | 1932-1933 | Rhyl Athletic, Smiths Dock (Middlesbrough) |  |  |  |
 
+## Representative
+
+- England 1919, one appearance v Ireland, 25th October 1919, 1-1 draw at Windsor Park, Belfast Ireland. British Home Championship.
+
 ## Biography
 
-England 1919, one appearance v Ireland, 25th October 1919, 1-1 draw at Windsor Park, Belfast Ireland. British Home Championship.
+
 
 ## Collector notes

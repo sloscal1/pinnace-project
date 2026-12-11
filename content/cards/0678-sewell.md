@@ -26,13 +26,15 @@ see_page:
 | 1919-1927 | Blackburn Rovers | 248 | 0 | First entry: 1920-1927 |
 | 1927 | Gainsborough Trinity |  |  |  |
 
+## Representative
+
+- England one appearance v Wales 3rd March 1924 a 2-1 defeat at Ewood Park, Blackburn, in the Home Championship.
+
 ## Honours
 
 - Burnley : FA Cup winners: 1914. Gainsborough Trinity : 1927/28 Midland League winner
 
 ## Biography
-
-England one appearance v Wales 3rd March 1924 a 2-1 defeat at Ewood Park, Blackburn, in the Home Championship.
 
 Sewell was born in Middlesbrough. He began his football career with Gainsborough Trinity of the Football League Second Division, but did not appear for the first team, and spent the 1910/11 season with North-Eastern League club Wingate Albion. In the summer of 1911 he returned to Gainsborough Trinity on professional terms, and immediately became a regular member of their first team in what proved to be the club's final season in the Football League, missing only one of the 38 League matches.
 

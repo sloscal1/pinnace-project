@@ -33,9 +33,11 @@ see_page:
 | 1919-1922 | Bradford PA | 92 | 55 |  |
 | 1922-1932 | Dundee, Forfar Ath, Dykehead |  |  |  |
 
-## Biography
+## Representative
 
-Scotland 2 appearances 1912 full squad v England, 1918 wartime International Home Scots v Anglo Scots.
+- Scotland 2 appearances 1912 full squad v England, 1918 wartime International Home Scots v Anglo Scots.
+
+## Biography
 
 He was the elder brother of footballer George McLean 1898-1970 who was also a forward. They were teammates at Bradford for one season (1921–22).
 

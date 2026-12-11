@@ -23,13 +23,15 @@ see_page:
 | 1920-1935 | Birmingham | 445 | 267 |  |
 | 1935-1936 | Bristol City | 5 | 1 |  |
 
+## Representative
+
+- England 1923-1930 first game v Ireland 20th October 1923 2-1 defeat Windsor Park Belfast Home Championship. His final game v Wales a 4-0 win Bradford scoring Home Championship Racecourse Ground Wrexham Wales.
+
 ## Honours
 
 - Birmingham: FA Cup finalist: 1930–31
 
 ## Biography
-
-England 1923-1930 first game v Ireland 20th October 1923 2-1 defeat Windsor Park Belfast Home Championship. His final game v Wales a 4-0 win Bradford scoring Home Championship Racecourse Ground Wrexham Wales.
 
 Leicestershire born centre forward or inside left Joe Bradford began his football career after the end of the First World War with Coalville Town and Leicester Senior League club Peggs Green Victoria before joining Birmingham in February 1920 for a £125 transfer fee after trials at Derby County and Aston Villa. He made his Football League debut at West Ham United on Christmas Day 1920, scoring in a 1-1 draw at Upton Park. Bradford made 445 appearances for Birmingham City in all competitions over the next fifteen seasons, scoring 267 goals. He is Birmingham's all-time leading goalscorer and remains a legendary name in the history of Birmingham City.
 

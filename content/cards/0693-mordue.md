@@ -28,9 +28,11 @@ see_page:
 | 1922-1924 | Durham C | 7 | 1 |  |
 | 1924 | Ryhope Colliery |  |  |  |
 
-## Biography
+## Representative
 
-England 1912-1913 first appearance 10th February 1912 v Ireland at Dalymount Park Dublin, 6-1 win the second 15th February 1913 v Ireland at Windsor Park Belfast, 2-1 defeat, both games in the British Home Championship.
+- England 1912-1913 first appearance 10th February 1912 v Ireland at Dalymount Park Dublin, 6-1 win the second 15th February 1913 v Ireland at Windsor Park Belfast, 2-1 defeat, both games in the British Home Championship.
+
+## Biography
 
 Mordue was born in Edmondsley, County Durham, the fifth son of Thomas Mordue, . As a youth he played for various local village teams and was spotted by Barnsley whilst playing for Spennymoor United. He joined the Oakwell club in October 1906, and played 25 Second Division games with 12 goals. In April the following year he moved to London when he was sold to Woolwich Arsenal for £450 (£44,000+ now), where he linked up with his brother-in-law, goalkeeper Jimmy Ashcroft.(1878-1943)
 

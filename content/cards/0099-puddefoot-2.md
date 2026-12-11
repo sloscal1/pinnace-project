@@ -29,15 +29,16 @@ see_page:
 | 1931-1933 | West Ham U | 22 | 3 |  |
 | 1933 | Fenerbahçe |  |  |  |
 
+## Representative
+
+- England 1925-1926 two appearances the first October 24th 1925 v Ireland 0-0 draw Windsor Park, Belfast, his second and the last, April 17th, 1926, v Scotland 1-0 defeat, Old Trafford, Manchester. Both games in the British Home Championship.
+- He also made three unaccredited International appearances for England in the Victory series, that followed the end of WW1.
+
 ## Honours
 
 - Blackburn Rovers FA Cup winner 1928.
 
 ## Biography
-
-England 1925-1926 two appearances the first October 24th 1925 v Ireland 0-0 draw Windsor Park, Belfast, his second and the last, April 17th, 1926, v Scotland 1-0 defeat, Old Trafford, Manchester. Both games in the British Home Championship.
-
-He also made three unaccredited International appearances for England in the Victory series, that followed the end of WW1.
 
 Limehouse, London born inside right Sydney Puddefoot began his football career with junior clubs Condor Athletic in 1910 and Limehouse Town in 1911 signed for Southern League West Ham United as a 16 year old in 1912, making his debut in March 1913 against Norwich City at Upton Park. He became a West Ham superstar, scoring 35 goals in 61 appearances for them prior to the First World War, playing for them in wartime football when he scored 100 goals in 114 appearances, and his feats were recognised when he played in two England Victory (unofficial) internationals scoring twice in a 4-3 victory over Scotland at Hampden Park in May 1919 and again against Wales in a 2-1 defeat at Ninian Park that October.
 

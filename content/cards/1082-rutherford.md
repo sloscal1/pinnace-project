@@ -26,15 +26,16 @@ see_page:
 | 1926-1927 | Clapton Orient | 9 | 0 |  |
 |  | Stoke City | 0 | 0 |  |
 
+## Representative
+
+- England 11 apps 3 goals the first, 9th april 1904, v Scotland in Glasgow, Home Championship, 1-0 win.
+- His last on the 13th june 1908 v Bohemia 4-0 win in Prague, a friendly fixture.
+
 ## Honours
 
 - Newcastle United : First Division: 1904/05, 1906/07, 1908/09. FA Cup: 1910. FA Charity Shield: 1909
 
 ## Biography
-
-England 11 apps 3 goals the first, 9th april 1904, v Scotland in Glasgow, Home Championship, 1-0 win.
-
-His last on the 13th june 1908 v Bohemia 4-0 win in Prague, a friendly fixture.
 
 Born in Percy Main, North Shields, Northumberland, Rutherford was known for his longevity; he played nearly 600 Football League and FA Cup matches, despite four seasons of football being cancelled due to World War I. He started his career at Newcastle United, making his debut in 1902 against West Bromwich Albion, scoring twice. Nicknamed "the Newcastle flyer", he spent ten seasons at the "Magpies", as an outside right renowned for his pace and close control. Newcastle were a dominant force at the time with Rutherford picking up three First Division medals, and played in five FA Cup finals. Although Newcastle only won the 1910 final against Barnsley, by 2–1 in a replay. Rutherford himself scored the equaliser in the first match, in the very last minute of normal time for a 1–1 draw.
 

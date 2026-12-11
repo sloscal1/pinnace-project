@@ -25,12 +25,16 @@ see_page:
 | 1919-1924 | Everton | 95 | 0 |  |
 | 1924-1925 | Brighton & Hove | 16 | 0 |  |
 
+## Representative
+
+- England, 1 appearance 23rd October 1920 v Ireland, 2-0 win at Roker Park Sunderland in the Home Championship.
+
 ## Honours
 
 - Barnsley, FA Cup: winners 1912; runners-up 1910
 
 ## Biography
 
-England, 1 appearance 23rd October 1920 v Ireland, 2-0 win at Roker Park Sunderland in the Home Championship.
+
 
 ## Collector notes

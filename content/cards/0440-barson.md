@@ -28,9 +28,11 @@ see_page:
 | 1930-1931 | Wigan Borough | 19 | 0 |  |
 | 1932-1935 | Rhyl Athletic Possibly a player but managed Rhyl during this period |  |  |  |
 
-## Biography
+## Representative
 
-England 1 app v Wales March 15th 1920 2-1 defeat at Highbury London.
+- England 1 app v Wales March 15th 1920 2-1 defeat at Highbury London.
+
+## Biography
 
 Born in Sheffield one of six sons, Barson, working as a steel hoop maker, played his early football for amateur sides like Albion FC and Cammell Laird's before joining Barnsley in 1911
 

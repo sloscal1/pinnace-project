@@ -26,9 +26,11 @@ see_page:
 | 1921 | Wrexham | 7 | 2 |  |
 | 1921 | Aberdare Athletic | 18 | 0 |  |
 
-## Biography
+## Representative
 
-Wales 20 apps 6 goals ( Jones is sporting one of his caps in the image)
+- Wales 20 apps 6 goals ( Jones is sporting one of his caps in the image)
+
+## Biography
 
 Jones was born in Chirk, Denbighshire and was the son of Elizabeth Jones (1864) and grandson of Lot Jones (1831), a coal miner and labourer. He was treated as a son of his grandfather, known as Lot, and it seems logical the Jones's would later become known by the same nickname. His biological uncle was the footballer, Di Jones, see card 2137 featured on page 36. As a youth he worked as a pit miner and was one of several footballers to emerge from the area around the start of the 20th century, along with Billy Meredith see card 62 (Manchester City and George Wynn (not featured in collection). He signed for Manchester City in January 1903 from Rushton Druids, but did not establish himself immediately. He made only a single appearance in his first full season, scoring a goal in a 2–1 defeat to West Bromwich Albion in April 1904, and by the time he received his next opportunity he had been at the club for two years. From January 1905 until the end of the 1905/06 season Jones played in around half of his club's matches.
 

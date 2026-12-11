@@ -25,9 +25,11 @@ see_page:
 | 1926-1933 | Middlesbrough | 239 | 101 |  |
 | 1933-1935 | Luton T | 34 | 8 |  |
 
-## Biography
+## Representative
 
-England 1927 1 appearance, British Home Championship, 12th February 1927, 3-3 draw, v Wales at the Racecourse Ground , Wrexham.
+- England 1927 1 appearance, British Home Championship, 12th February 1927, 3-3 draw, v Wales at the Racecourse Ground , Wrexham.
+
+## Biography
 
 Willie Pease was born on 30 September 1899 in Leeds. His birth name has been mis-reported as William Harold Pease. He was the second of five children.
 

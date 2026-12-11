@@ -27,9 +27,11 @@ see_page:
 | 1931-1933 | Clapton O | 55 | 0 |  |
 | 1933 | Sleipner (Sweden) |  |  |  |
 
-## Biography
+## Representative
 
-England 3 apps first v France, Paris, 9th May 1929, 4-1 win. His last may 15th 1929 Spain 4-3 defeat in Madrid. All matches were friendlies.in a summer tour of Europe, taking in games in France Belgium and Spain.
+- England 3 apps first v France, Paris, 9th May 1929, 4-1 win. His last may 15th 1929 Spain 4-3 defeat in Madrid. All matches were friendlies.in a summer tour of Europe, taking in games in France Belgium and Spain.
+
+## Biography
 
 He coached in Sweden and latterly coached at Wrexham.
 

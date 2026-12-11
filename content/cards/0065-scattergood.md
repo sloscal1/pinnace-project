@@ -24,9 +24,11 @@ see_page:
 | 1907-1915 | Derby County | 181 | 3 |  |
 | 1915-1925 | Bradford Park Avenue | 268 | 5 |  |
 
-## Biography
+## Representative
 
-England 1 app 0 goals v Wales 17th March 1913 4-3 win Home Championship at Ashton Gate, Bristol, England.
+- England 1 app 0 goals v Wales 17th March 1913 4-3 win Home Championship at Ashton Gate, Bristol, England.
+
+## Biography
 
 Scattergood was one of a long string of early Derby County keepers who were local lads.
 
