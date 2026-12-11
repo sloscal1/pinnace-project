@@ -27,15 +27,13 @@ see_page:
 
 ## Representative
 
-- 1920-1923 England, 6 appearance the first v Wales 13th March 1920, 2-1 defeat Highbury, London.
+- 1920-1923 England, 6 appearance the first v Wales 13th March 1920, 2-1 defeat Highbury, London, the last v Wales 5th March 1923, 2-2 draw at Ninian Park Cardiff. Both games in the Home International Championship.
 
 ## Honours
 
 - Tottenham Hotspur : Football League Second Division : 1919/20. FA Cup: 1920/21
 
 ## Biography
-
-the last v Wales 5th March 1923, 2-2 draw at Ninian Park Cardiff. Both games in the Home International Championship.
 
 Grimsdell started his career at St Albans City and Watford but transferred as a schoolboy player to Tottenham Hotspur at the age of 18 in April 1912, for a fee of £500 ( £47,000+ now). He played his first game that year. His career was interrupted by the First World War, in which he served as a trooper in the 1st Regiment of Life Guards and a lance corporal Guards Machine Gun Regiment. On his return in 1919, he captained Tottenham and scored 14 goals in the 1919/20 season, and led the team to win the Second Division that year. In the following season he captained the side, which won the FA Cup in 1921.
 
