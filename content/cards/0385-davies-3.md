@@ -14,12 +14,7 @@ died: 17th January 1972, Birmingham, Warwickshire, England
 image: card-0385-davies-3.jpg
 source_page: 930
 see_page: 306
+same_player: 0385-davies
 ---
-
-## Biography
-
-See page 306 for bio on this card character.
-
-Included in the Everton section
 
 ## Collector notes

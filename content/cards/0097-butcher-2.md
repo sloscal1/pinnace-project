@@ -14,12 +14,7 @@ died: 11th January 1970
 image: card-0097-butcher-2.jpg
 source_page: 936
 see_page: 489
+same_player: 0097-butcher
 ---
-
-## Biography
-
-See page 489 for bio of this card character.
-
-Included in the Luton Town section.
 
 ## Collector notes

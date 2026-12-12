@@ -14,10 +14,7 @@ died: 1st March 1962 Samlesbury, Lancashire, England
 image: card-0421-pagnam-2.jpg
 source_page: 187a
 see_page: 52
+same_player: 0421-pagnam
 ---
-
-## Biography
-
-Included in the Arsenal section.
 
 ## Collector notes

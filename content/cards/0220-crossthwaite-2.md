@@ -14,12 +14,7 @@ died: November 1939, Stockport, Cheshire, England
 image: card-0220-crossthwaite-2.jpg
 source_page: 857
 see_page: 848
+same_player: 0220-crossthwaite
 ---
-
-## Biography
-
-See page 848 for full profile.
-
-This player included in the Stockport County section.
 
 ## Collector notes

@@ -14,10 +14,7 @@ died: 1970
 image: card-0060-mcilvenny-2.jpg
 source_page: 113a
 see_page: 90
+same_player: 0060-mcilvenny
 ---
-
-## Biography
-
-Included in the Blackpool section.
 
 ## Collector notes

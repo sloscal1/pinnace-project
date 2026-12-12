@@ -14,12 +14,7 @@ died:
 image: card-0670-sapsford-2.jpg
 source_page: 703
 see_page: 542
+same_player: 0670-sapsford
 ---
-
-## Biography
-
-See Page 542. This player card included in Manchester
-
-United section.
 
 ## Collector notes

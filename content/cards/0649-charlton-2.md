@@ -14,10 +14,7 @@ died: 1971, South Norwood, London, England
 image: card-0649-charlton-2.jpg
 source_page: 758
 see_page: 649
+same_player: 0649-charlton
 ---
-
-## Biography
-
-See page 649. Full bio for the player featured, included in the Oldham Athletic team set.
 
 ## Collector notes

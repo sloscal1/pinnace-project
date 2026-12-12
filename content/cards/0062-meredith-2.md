@@ -14,12 +14,7 @@ died:
 image: card-0062-meredith-2.jpg
 source_page: 537
 see_page: 522
+same_player: 0062-meredith
 ---
-
-## Biography
-
-See page 522 to 525 Manchester City card set
-
-For Meredith biography
 
 ## Collector notes

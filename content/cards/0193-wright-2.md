@@ -14,10 +14,7 @@ died:
 image: card-0193-wright-2.jpg
 source_page: 356
 see_page: 20
+same_player: 0193-wright
 ---
-
-## Biography
-
-Part of the Aberdeen set of cards.
 
 ## Collector notes

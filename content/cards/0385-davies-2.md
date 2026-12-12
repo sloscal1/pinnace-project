@@ -14,12 +14,7 @@ died:
 image: card-0385-davies-2.jpg
 source_page: 703
 see_page: 306
+same_player: 0385-davies
 ---
-
-## Biography
-
-See Page 306. This player card included in the Everton
-
-Section.
 
 ## Collector notes

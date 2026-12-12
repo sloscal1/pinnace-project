@@ -14,12 +14,7 @@ died: 1966
 image: card-0103-woodcock-2.jpg
 source_page: 847
 see_page: 620
+same_player: 0103-woodcock
 ---
-
-## Biography
-
-See Page 620 for full bio.
-
-Included in the Manchester City section.
 
 ## Collector notes

@@ -14,12 +14,7 @@ died: 9th July 1951
 image: card-0668-goodwin-2.jpg
 source_page: 827
 see_page: 541
+same_player: 0668-goodwin
 ---
-
-## Biography
-
-See Page 541 for full bio.
-
-Included in the Manchester United section
 
 ## Collector notes

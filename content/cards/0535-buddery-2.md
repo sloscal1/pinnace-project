@@ -14,12 +14,7 @@ died: 22nd August 1962, Sheffield, Yorkshire, England
 image: card-0535-buddery-2.jpg
 source_page: 827
 see_page: 693
+same_player: 0535-buddery
 ---
-
-## Biography
-
-See page 693 for full bio.
-
-Included in the Portsmouth section.
 
 ## Collector notes

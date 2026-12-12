@@ -104,7 +104,7 @@ def bullets(text):
 # ---------------------------------------------------------------- cards
 
 CARD_KEYS = ["uid", "number", "name", "full_name", "nickname", "surname", "name_note", "team",
-             "position", "height", "born", "died", "image", "source_page", "see_page"]
+             "position", "height", "born", "died", "image", "source_page", "see_page", "same_player"]
 CAREER_COLS = ["Years", "Club", "Apps", "Goals", "Note"]
 
 
@@ -163,6 +163,7 @@ FIRST_YEAR, LAST_YEAR = 1870, 1960  # the cards' players were active between the
 CLUBS_NAMED_WITH_A_YEAR = ("B 1903",)  # Boldklubben 1903, Copenhagen
 POSITION_WORDS = {"inside", "outside", "centre", "center", "right", "left", "wing", "winger", "forward", "half",
                   "back", "full", "goalkeeper", "keeper", "defender"}
+NOTE_MAX = 200  # longer career notes have all been biography paragraphs caught in the table
 
 
 def career_problems(row):
@@ -191,6 +192,9 @@ def career_problems(row):
         out.append("the club is the card's position, height or birth line")
     if re.search(r"\b(apps?|appa|goals?)\b", club, re.I):
         out.append("the club has apps or goals in it")
+    if len(row["note"] or "") > NOTE_MAX:
+        out.append(f"the note is {len(row['note'])} characters long; it is probably biography text "
+                   "that belongs under ## Biography")
     for key in ("apps", "goals"):
         if row[key] is not None and not isinstance(row[key], int):
             out.append(f"{key} '{row[key]}' should be a number or blank")

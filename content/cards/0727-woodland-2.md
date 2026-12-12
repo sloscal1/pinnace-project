@@ -14,12 +14,7 @@ died: 1941
 image: card-0727-woodland-2.jpg
 source_page: 828
 see_page: 628
+same_player: 0727-woodland
 ---
-
-## Biography
-
-See page 628 for full bio.
-
-Included in the Notts County section
 
 ## Collector notes

@@ -14,12 +14,7 @@ died: 7th April 1982
 image: card-0338-nicholas-2.jpg
 source_page: 859
 see_page: 499
+same_player: 0338-nicholas
 ---
-
-## Biography
-
-See page 499 for full bio.
-
-Included in the Merthyr Town section.
 
 ## Collector notes

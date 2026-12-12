@@ -14,12 +14,7 @@ died: 13th January 1960, Brierley Hill, Staffordshire, England
 image: card-0288-brooks-2.jpg
 source_page: 970
 see_page: 893
+same_player: 0288-brooks
 ---
-
-## Biography
-
-See Page 893 for full bio.
-
-Included in the Tottenham Hotspur section
 
 ## Collector notes

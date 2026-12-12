@@ -14,12 +14,7 @@ died: 18th November 1963, Wigan, Lancashire, England
 image: card-0602-brewster-2.jpg
 source_page: 973
 see_page: 307
+same_player: 0602-brewster
 ---
-
-## Biography
-
-See page 307 for bio of this card character.
-
-Included in the Everton section
 
 ## Collector notes

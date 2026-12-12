@@ -14,12 +14,7 @@ died:
 image: card-0458-mcgregor-2.jpg
 source_page: 515
 see_page: 41a
+same_player: 0458-mcgregor
 ---
-
-## Biography
-
-See page 41a for this card character's bio.
-
-Included in the Alloa Athletic section
 
 ## Collector notes

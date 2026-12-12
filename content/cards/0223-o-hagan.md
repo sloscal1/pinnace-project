@@ -14,12 +14,7 @@ died: 26th June 1972, Prescot, Lancashire, England
 image: card-0223-o-hagan.jpg
 source_page: 26a
 see_page: 614
+same_player: 0223-o-hagan-2
 ---
-
-## Biography
-
-See page 614 for full bio of this card character.
-
-Included in the Norwich City section
 
 ## Collector notes

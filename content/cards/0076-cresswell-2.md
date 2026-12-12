@@ -14,12 +14,7 @@ died: 20th October 1973, South Shields, Co Durham, England
 image: card-0076-cresswell-2.jpg
 source_page: 865
 see_page: 807
+same_player: 0076-cresswell
 ---
-
-## Biography
-
-See page 807 for full profile of this player.
-
-Included to the South Shields section.
 
 ## Collector notes

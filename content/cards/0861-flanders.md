@@ -14,18 +14,7 @@ died: 1948
 image: card-0861-flanders.jpg
 source_page: 415
 see_page: 
+same_player: 0861-flanders-2
 ---
-
-## Career
-
-| Years | Club | Apps | Goals | Note |
-|---|---|---|---|---|
-| 1909 | Shelton Utd |  |  |  |
-| 1910-1911 | Derby County | 16 | 0 |  |
-| 1913 | Newport Co |  |  |  |
-| 1919 | Mansfield Town |  |  |  |
-| 1921-1922 | Newport Co | 19 | 0 |  |
-| 1922-1923 | Hartlepools Utd |  | 0 | apps given as 's' |
-| 1923 | Nuneaton Town |  |  |  |
 
 ## Collector notes

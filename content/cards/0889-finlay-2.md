@@ -14,16 +14,8 @@ died: 31st March 1933 Newcastle upon Tyne, Northumberland
 image: card-0889-finlay-2.jpg
 source_page: 592
 see_page: 
+same_player: 0889-finlay
 ---
-
-## Career
-
-| Years | Club | Apps | Goals | Note |
-|---|---|---|---|---|
-|  | Kilmarnock Shawbank |  |  |  |
-| 1903-1904 | Rangers | 1 | 0 |  |
-| 1904-1909 | Airdrie | 151 | 10 |  |
-| 1909-1924 | Newcastle U | 161 | 8 |  |
 
 ## Collector notes
 

@@ -21,6 +21,14 @@ see_page:
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
 | 1911 | Bolton United (Bolton on Dearne ?) |  |  |  |
-| 1911-1927 | Huddersfield T | 323 | 1 | His sons Willy Watson, 1920-2004, famous footballer & cricketer and Albert 1918-2009 were on Town's playing staff in later years. Honours: Huddersfield Town: FA Cup: 1921–22, First Division (3): 1923–24, 1924–25, 1925–26, FA Charity Shield: 1922. |
+| 1911-1927 | Huddersfield T | 323 | 1 |  |
+
+## Honours
+
+- Huddersfield Town: FA Cup: 1921–22, First Division (3): 1923–24, 1924–25, 1925–26, FA Charity Shield: 1922.
+
+## Biography
+
+His sons Willy Watson, 1920-2004, famous footballer & cricketer and Albert 1918-2009 were on Town's playing staff in later years.
 
 ## Collector notes

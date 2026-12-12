@@ -14,12 +14,7 @@ died: 31st January 1970 Cardiff, Wales
 image: card-0521-beare.jpg
 source_page: 139a
 see_page: 185
+same_player: 0521-beare-2
 ---
-
-## Biography
-
-See page 185 for full bio on this card character.
-
-Included in the Cardiff Coty section.
 
 ## Collector notes

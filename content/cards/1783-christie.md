@@ -14,14 +14,7 @@ died: 22nd May 1981, Reading, Berkshire, England
 image: card-1783-christie.jpg
 source_page: 822
 see_page: 738
+same_player: 0450-christie
 ---
-
-## Biography
-
-See Page 735 - Card 450
-
-Same player full bio included
-
-In the Reading section.
 
 ## Collector notes

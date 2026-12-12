@@ -14,10 +14,7 @@ died: 29th November 1966
 image: card-0213-birrell-2.jpg
 source_page: 726
 see_page: 550
+same_player: 0213-birrell
 ---
-
-## Biography
-
-See Page 550 full biography in the Middlesbrough section.
 
 ## Collector notes

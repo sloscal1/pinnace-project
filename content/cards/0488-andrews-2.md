@@ -14,12 +14,7 @@ died: 21st January 1969, Southampton, Hampshire, England
 image: card-0488-andrews-2.jpg
 source_page: 818
 see_page: 740
+same_player: 0488-andrews
 ---
-
-## Biography
-
-See page 740 for full bio.
-
-Included in the Reading section
 
 ## Collector notes

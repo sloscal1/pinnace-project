@@ -14,12 +14,7 @@ died: November 1980, Southend, Essex, England
 image: card-0444-hoddinott-2.jpg
 source_page: 921
 see_page: 209
+same_player: 0444-hoddinott
 ---
-
-## Biography
-
-See page 209 for bio of this card character.
-
-Included in the Chelsea section.
 
 ## Collector notes

@@ -14,12 +14,7 @@ died: 1965
 image: card-0092-groves-2.jpg
 source_page: 125
 see_page: 54
+same_player: 0092-groves
 ---
-
-## Biography
-
-See Page 54 for this card character bio.
-
-Included in the Arsenal section.
 
 ## Collector notes

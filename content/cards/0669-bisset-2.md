@@ -14,12 +14,7 @@ died: 1950 (conflict, could be 1946)
 image: card-0669-bisset-2.jpg
 source_page: 974
 see_page: 542
+same_player: 0669-bisset
 ---
-
-## Biography
-
-See page 542 for bio of this card character.
-
-Included in the Manchester United section.
 
 ## Collector notes

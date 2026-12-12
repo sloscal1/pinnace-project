@@ -14,12 +14,7 @@ died: 1972
 image: card-0446-donaldson-2.jpg
 source_page: 868
 see_page: 101
+same_player: 0446-donaldson
 ---
-
-## Biography
-
-See page 101 for stats and bio of this player.
-
-Included in the Bolton Wanderers section.
 
 ## Collector notes

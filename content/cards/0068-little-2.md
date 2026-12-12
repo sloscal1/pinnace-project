@@ -14,10 +14,7 @@ died: 28th May 1927 Bradford, West Yorkshire, England
 image: card-0068-little-2.jpg
 source_page: 856
 see_page: 106
+same_player: 0068-little
 ---
-
-## Biography
-
-See page 106 full profile available in the Bradford Park Avenue section
 
 ## Collector notes

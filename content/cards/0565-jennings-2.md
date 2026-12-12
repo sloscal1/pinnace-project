@@ -14,12 +14,7 @@ died:
 image: card-0565-jennings-2.jpg
 source_page: 498
 see_page: 490
+same_player: 0565-jennings
 ---
-
-## Biography
-
-See Page 490
-
-Jennings biography is covered under the Luton Town section of cards.
 
 ## Collector notes
