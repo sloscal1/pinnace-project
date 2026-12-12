@@ -30,7 +30,7 @@ see_page:
 
 ## Honours
 
-- Sheffield United FA Cup: Winners 1915, Wolverhampton Wanderers: Football League Third Division North: Champions 1924
+- Sheffield United : FA Cup: 1914–15. Wolverhampton Wanderers :Football League Third Division North: 1923/24
 
 ## Biography
 

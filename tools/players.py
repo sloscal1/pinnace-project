@@ -165,23 +165,181 @@ def merge_value(a, b):
 
 
 def merge_career(a, b):
-    """(merged rows, None) if two career tables agree, else (None, description of the first difference)."""
+    """(merged rows, None) if two career tables agree, else (None, the differences, "; "-separated).
+
+    Rows are matched by club, not position. A row on one card that covers several rows on the other
+    (the same clubs, within its years) is replaced by them if their appearances add up to its total:
+    more detail is better than an aggregate. Rows only one card has are kept, in that card's order."""
     if not a or not b:
         return (a or b), None
-    if len(a) != len(b):
-        return None, f"{len(a)} career rows in one, {len(b)} in the other"
-    out = []
-    for ra, rb in zip(a, b):
-        row = dict(ra)
-        if text(ra["years"]) != text(rb["years"]) or not same_club(ra["club"], rb["club"]):
-            return None, f"career row {ra['years']} {ra['club']} / {rb['years']} {rb['club']}"
-        row["club"] = max(ra["club"], rb["club"], key=len)
-        for k in ("apps", "goals", "note"):
-            row[k], ok = merge_value(ra[k], rb[k])
-            if not ok:
-                return None, f"{ra['years']} {ra['club']}: {k} {ra[k]} / {rb[k]}"
-        out.append(row)
-    return out, None
+    diffs = []
+    used = ({}, {})  # (a index -> rows to show in its place, b index -> a index it is shown with)
+
+    # 1. One row covering several on the other card.
+    for x, y, forward in ((a, b, True), (b, a, False)):
+        xs_used, ys_used = (used[0], used[1]) if forward else (used[1], used[0])
+        for i, r in enumerate(x):
+            if i in xs_used:
+                continue
+            parts = [j for j, s in enumerate(y) if j not in ys_used and within(s, r) and covers(r["club"], s["club"])]
+            if len(parts) < 2:
+                continue
+            total = [s["apps"] for s in (y[j] for j in parts) if isinstance(s["apps"], int)]
+            if isinstance(r["apps"], int) and total and sum(total) != r["apps"]:
+                diffs.append(f"{r['years']} {r['club']}: {r['apps']} apps, but split into "
+                             + ", ".join(f"{y[j]['years']} {y[j]['apps'] or '?'}" for j in parts)
+                             + f" ({sum(total)}) on the other card")
+            if forward:
+                used[0][i] = [dict(b[j]) for j in parts]
+                for j in parts:
+                    used[1][j] = i
+            else:
+                for j in parts:
+                    used[0][j] = [dict(a[j])]
+                used[1][i] = parts[-1]
+
+    # 2. One row for one row, by club (same years first).
+    for i, ra in enumerate(a):
+        if i in used[0]:
+            continue
+        free = [j for j in range(len(b)) if j not in used[1] and fuller_clubs(ra["club"], b[j]["club"])]
+        if not free:
+            continue
+        j = next((j for j in free if text(b[j]["years"]) == text(ra["years"])), free[0])
+        row, why = merge_row(ra, b[j])
+        diffs += why
+        used[0][i], used[1][j] = [row], i
+
+    # 2b. Same years, and one club name is the other plus a suffix ("Aberdare" / "Aberdare A").
+    for i, ra in enumerate(a):
+        if i in used[0] or not ra["years"].strip():
+            continue
+        j = next((j for j in range(len(b)) if j not in used[1] and text(b[j]["years"]) == text(ra["years"])
+                  and suffix_only(ra["club"], b[j]["club"])), None)
+        if j is not None:
+            row, why = merge_row(ra, b[j])
+            diffs += why
+            used[0][i], used[1][j] = [row], i
+
+    # Rows left on both cards with the same years are probably one row spelt two ways: for Mick.
+    for i, ra in enumerate(a):
+        for j, rb in enumerate(b):
+            if i not in used[0] and j not in used[1] and ra["years"].strip() and text(ra["years"]) == text(rb["years"]):
+                diffs.append(f"{ra['years']}: {ra['club']} / {rb['club']}")
+
+    # 3. Rows only one card has stay, in that card's order.
+    out, placed = [], set()
+    extras_after = {}
+    anchor = -1
+    for j, rb in enumerate(b):
+        if j in used[1]:
+            anchor = used[1][j]
+        else:
+            extras_after.setdefault(anchor, []).append(dict(rb))
+    out += extras_after.get(-1, [])
+    for i, ra in enumerate(a):
+        out += used[0].get(i, [dict(ra)])
+        out += extras_after.get(i, [])
+
+    # Checks on the result: a widened year range must not overlap its neighbours, and no club may
+    # appear twice with the same years.
+    for k, row in enumerate(out):
+        widened = row.pop("_widened", None)
+        if widened:
+            before = [r["to"] or r["from"] for r in out[k - 1:k] if k and r["from"]]
+            after = [r["from"] for r in out[k + 1:k + 2] if r["from"]]
+            if any(row["from"] < y for y in before) or any((row["to"] or row["from"]) > y for y in after):
+                diffs.append(f"{row['club']}: years {widened}, but {row['years']} would overlap the row before or after")
+        if any(same_club(row["club"], r["club"]) and row["years"] and r["years"] == row["years"] for r in out[:k]):
+            diffs.append(f"{row['club']}: two {row['years']} rows")
+    return (None, "; ".join(diffs)) if diffs else (out, None)
+
+
+SUFFIXES = {"a", "ath", "athletic", "fc", "afc", "t", "town", "u", "utd", "united", "c", "city", "r", "rovers",
+            "w", "wanderers", "co", "county", "borough"}
+
+
+def suffix_only(ca, cb):
+    """Whether one club name is the other with a suffix added ("Aberdare" / "Aberdare A")."""
+    wa, wb = content.norm(ca).split(), content.norm(cb).split()
+    short, long_ = sorted((wa, wb), key=len)
+    return bool(short) and long_[:len(short)] == short and set(long_[len(short):]) <= SUFFIXES
+
+
+def within(s, r):
+    """Whether row s's years lie inside row r's."""
+    if not (s["from"] and r["from"]):
+        return False
+    return r["from"] <= s["from"] and (s["to"] or s["from"]) <= (r["to"] or r["from"])
+
+
+def merge_row(ra, rb):
+    """Two rows for the same club: (the combined row, [differences])."""
+    row, diffs = dict(ra), []
+    row["club"] = fuller_clubs(ra["club"], rb["club"]) or max(ra["club"], rb["club"], key=len)
+    if text(ra["years"]) != text(rb["years"]):
+        span = wider_years(ra, rb)
+        if not span:
+            diffs.append(f"{ra['club']}: years {ra['years']} / {rb['years']}")
+        else:
+            row.update(span, _widened=f"{ra['years'] or 'blank'} / {rb['years'] or 'blank'}")
+    for k in ("apps", "goals", "note"):
+        row[k], ok = merge_value(ra[k], rb[k])
+        if not ok:
+            diffs.append(f"{ra['years']} {ra['club']}: {k} {ra[k]} / {rb[k]}")
+    return row, diffs
+
+
+def different_players(a, b):
+    """Whether two cards' careers share so few clubs that they are probably two players (brothers
+    with one surname, or a wrong number): under a third of the shorter career's clubs in common."""
+    ca = [x for r in a["career"] for x in clubs(r["club"])]
+    cb = [x for r in b["career"] for x in clubs(r["club"])]
+    if len(ca) < 2 or len(cb) < 2:
+        return False
+    shared = sum(any(same_club(x, y) for y in cb) for x in ca)
+    return shared / min(len(ca), len(cb)) < 1 / 3
+
+
+def clubs(cell):
+    """The clubs in a career cell ("Hyde Utd, Wombwell & Goole Town"), each without a count ("x2")."""
+    return [re.sub(r"\s+x\s*\d+\s*$", "", p).strip(" &") for p in re.split(r",\s*|\s+&\s+", cell or "")
+            if p.strip(" &")]
+
+
+def covers(cell, other):
+    return all(any(same_club(x, y) for y in clubs(cell)) for x in clubs(other))
+
+
+def fuller_clubs(ca, cb):
+    """The cell to keep when two career cells name the same clubs (spellings aside) or one names all
+    the other's and more ("Hyde Utd, Wombwell" and "Hyde United, Wombwell, Goole Town"); else None."""
+    if same_club(ca, cb):
+        return max(ca, cb, key=len)
+    if covers(ca, cb):
+        return ca
+    if covers(cb, ca):
+        return cb
+    return None
+
+
+def extra_clubs(ca, cb):
+    """Clubs named in one cell and not the other."""
+    return ([x for x in clubs(ca) if not any(same_club(x, y) for y in clubs(cb))]
+            + [x for x in clubs(cb) if not any(same_club(x, y) for y in clubs(ca))])
+
+
+def wider_years(ra, rb):
+    """The years to keep when the two rows' years differ only in detail: the range, when one gives a
+    single year inside the other's range ("1914" and "1914-1915"), or the years, when one is blank.
+    As {"years", "from", "to"}; else None."""
+    for one, span in ((ra, rb), (rb, ra)):
+        if not one["years"].strip() and span["from"]:
+            return {"years": span["years"], "from": span["from"], "to": span["to"]}
+        if one["from"] and not one["to"] and span["from"] and span["to"] \
+                and span["from"] <= one["from"] <= span["to"]:
+            return {"years": f"{span['from']}-{span['to']}", "from": span["from"], "to": span["to"]}
+    return None
 
 
 def richness(c):
@@ -206,9 +364,15 @@ def compare(group):
         if c is main or c.get("same_player") == main["id"]:
             continue
         bio = story(c)
-        if bio and merged["bio"] and text(" ".join(bio)) != text(" ".join(merged["bio"])):
-            bio_differs = True
-        elif bio and not merged["bio"]:
+        if bio and merged["bio"]:
+            # One biography containing all of the other (pointer lines aside) agrees: keep the fuller.
+            told = [[b for b in x if not POINTER.search(b)] for x in (merged["bio"], bio)]
+            fuller = fuller_list(*told)
+            if fuller is None:
+                bio_differs = True
+            elif fuller is told[1] and fuller != told[0]:
+                merged["bio"] = bio
+        elif bio:
             merged["bio"] = bio
         sources, ok = merge_value(merged["sources"], c["sources"])
         if ok:
@@ -221,12 +385,28 @@ def compare(group):
         else:
             merged["career"] = career
         for k in ("representative", "honours"):
-            value, ok = merge_value([text(x) for x in merged[k]], [text(x) for x in c[k]])
-            if not ok:
+            fuller = fuller_list(merged[k], c[k])
+            if fuller is None:
                 other.append(f"{c['id']}: {HEADINGS[k]}")
-            elif not merged[k]:
-                merged[k] = c[k]
+            else:
+                merged[k] = fuller
     return main, merged, bio_differs, other
+
+
+def letters(items):
+    """A list's words and figures only: "1912/13" and "1912–13", or one line or two, read the same."""
+    return re.sub(r"[^a-z0-9]", "", " ".join(items).lower())
+
+
+def fuller_list(a, b):
+    """The fuller of two lists if one says everything the other does (ignoring punctuation, spacing and
+    how seasons are written), else None."""
+    la, lb = letters(a), letters(b)
+    if lb in la:
+        return a
+    if la in lb:
+        return b
+    return None
 
 
 # ---------------------------------------------------------------- writing the files
@@ -306,21 +486,28 @@ def link(group):
 
 
 def pending(cards):
-    """(agree, bio_only, other): unlinked players' groups with compare()'s result, by outcome."""
-    agree, bio_only, other = [], [], []
+    """(agree, bio_only, other, different): unlinked players' groups, by outcome, each as
+    (group, main card, differences). `different` holds cards grouped by number and surname whose
+    careers share almost no clubs: probably two players, so they are not compared."""
+    agree, bio_only, other, different = [], [], [], []
     for g in groups(cards):
         main, merged, bio_differs, diffs = compare(g)
         if all(c is main or c.get("same_player") == main["id"] for c in g):
             continue
-        (other if diffs else bio_only if bio_differs else agree).append((g, main, diffs))
-    return agree, bio_only, other
+        apart = [f"{x['id']} / {y['id']}" for n, x in enumerate(g) for y in g[n + 1:]
+                 if not x.get("same_player") and not y.get("same_player") and different_players(x, y)]
+        if apart:
+            different.append((g, main, apart))
+        else:
+            (other if diffs else bio_only if bio_differs else agree).append((g, main, diffs))
+    return agree, bio_only, other, different
 
 
 def main():
     _, _, cards = content.load_all()
-    agree, bio_only, other = pending(cards)
+    agree, bio_only, other, different = pending(cards)
     print(f"{len(agree)} players whose copies agree, {len(bio_only)} whose biographies differ, "
-          f"{len(other)} with other differences")
+          f"{len(other)} with other differences, {len(different)} probably two players")
     if "--link" in sys.argv:
         for g, _, _ in agree:
             link(g)

@@ -21,7 +21,7 @@ see_page:
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
 | 1911 | Cammell Laird (Merseyside) |  |  |  |
-| 1912-1921 | Birmingham C | 125 | 4 | (2 pens) |
+| 1912-1921 | Birmingham | 125 | 4 | (2 pens) |
 | 1922-1924 | Swansea T | 55 | 3 | (1 pen) |
 | 1924-1925 | Clapton O | 16 | 0 |  |
 

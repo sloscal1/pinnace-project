@@ -20,7 +20,7 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1908-1919 | Tooting Graveney, Southend |  |  |  |
+| 1908-1919 | Tooting Graveney, Southend United |  |  |  |
 | 1912-1913 | Chelsea | 4 | 0 |  |
 | 1920-1922 | Portsmouth | 42 | 2 |  |
 | 1922-1924 | Swansea T | 47 | 3 |  |

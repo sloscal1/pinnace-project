@@ -20,7 +20,7 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1911-1912 | Hedgfield, Scotswood (both Newcastle/Tyne) |  |  |  |
+| 1911-1912 | Hedgefield, Scotswood (both Newcastle/Tyne) |  |  |  |
 | 1920-1921 | Portsmouth | 13 | 2 |  |
 | 1921-1922 | The Wednesday | 7 | 0 |  |
 | 1921-1922 | Norwich C | 22 | 8 |  |

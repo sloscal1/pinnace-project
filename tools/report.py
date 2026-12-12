@@ -92,7 +92,7 @@ def generated(cards, teams):
         parts += ["", "</details>", ""]
     out["details"] = "\n".join(parts).rstrip()
 
-    _, bio_only, other = players.pending(cards)
+    _, bio_only, other, different = players.pending(cards)
 
     def player_item(group, main, extra=""):
         rest = ", ".join(card_ref(c, teams) for c in sorted(group, key=page_order) if c is not main)
@@ -108,7 +108,17 @@ def generated(cards, teams):
     rows = []
     for g, m, diffs in sorted(other, key=lambda x: x[1]["number"]):
         bio = "; the biographies differ too" if players.compare(g)[2] else ""
-        rows.append(player_item(g, m, ". Differs: " + "; ".join(short(d) for d in diffs) + bio))
+        who = (lambda d: d.split(": ", 1)[0] + ": ") if len(g) > 2 else (lambda d: "")
+        parts = [who(d) + short(x) for d in diffs for x in d.split(": ", 1)[1].split("; ")]
+        more = f"; and {len(parts) - 5} more" if len(parts) > 5 else ""
+        rows.append(player_item(g, m, ". Differs: " + "; ".join(parts[:5]) + more + bio))
+    out["same-player-different"] = "\n".join(
+        [f"<details><summary>Probably two different players ({len(different)})</summary>", ""]
+        + [item(" and ".join(card_ref(c, teams) for c in sorted(g, key=page_order))
+                + ": same number and surname, but the careers share almost no clubs. Check the card fronts; "
+                "if they are different players, give each its own name (and number, if one is wrong)")
+           for g, m, _ in sorted(different, key=lambda x: x[1]["number"])]
+        + ["", "</details>"])
     out["same-player-other"] = "\n".join(
         [f"<details><summary>Career, Representative or Honours differ ({len(other)})</summary>", ""]
         + rows + ["", "</details>"])

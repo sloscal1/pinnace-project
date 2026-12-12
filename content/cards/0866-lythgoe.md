@@ -20,7 +20,7 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-|  | Newbury, Walkden Central |  |  |  |
+|  | Newbury FC, Walkden Central |  |  |  |
 | 1913-1914 | Bury | 38 | 12 |  |
 | 1919-1920 | Nottingham F | 61 | 13 | Ebbw Vale, Eccles Utd, Chorley, Crewe A |
 | 1920 | Manchester C | 0 | 0 | Margate, Horwich RMI, Kearsley Celtic. |

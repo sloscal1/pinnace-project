@@ -29,7 +29,7 @@ see_page:
 
 ## Honours
 
-- Wolverhampton Wanderers FA Cup winner 1907
+- Wolverhampton Wanderers : FA Cup: 1908. Stoke : Lancashire Section Primary Competition: 1917–18
 
 ## Biography
 

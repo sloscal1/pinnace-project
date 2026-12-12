@@ -22,7 +22,7 @@ see_page:
 |---|---|---|---|---|
 | 1908-1909 | Sunfield Rovers |  |  |  |
 | 1909-1922 | Bradford City | 184 | 1 |  |
-| 1922-1923 | Darlington | 15 |  |  |
+| 1922-1923 | Darlington | 15 | 0 |  |
 
 ## Biography
 

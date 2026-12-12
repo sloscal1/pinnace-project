@@ -20,10 +20,11 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1909-1910 | Civil Service, QPR |  |  |  |
-| 1911-1913 | Chelsea | 10 | 2 |  |
+| 1909 | Civil Service |  |  |  |
+| 1910 | QPR (trial) |  |  |  |
+| 1911-1913 | Chelsea | 10 | 2 | 2 goas |
 | 1913-1915 | Bristol C | 66 | 23 |  |
-| 1920-1922 | Swansea T | 73 |  | 17. goals |
+| 1920-1922 | Swansea T | 73 | 17 | 17. goals |
 | 1922-1923 | Northampton T | 2 | 0 |  |
 | 1923 | Sittingbourne |  |  |  |
 

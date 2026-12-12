@@ -20,7 +20,7 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1910-1911 | Hebburn Colliery, Hebern Argyle |  |  |  |
+| 1910-1911 | Hebburn Colliery, Hebburn Argyle |  |  |  |
 | 1912-1914 | Sheffield Utd | 6 | 0 |  |
 | 1914 | Port Vale |  |  |  |
 | 1919-1921 | Liverpool | 52 | 4 |  |

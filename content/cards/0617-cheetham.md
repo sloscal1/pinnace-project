@@ -23,6 +23,6 @@ see_page:
 |  | Thatto Heath |  |  |  |
 | 1920-1922 | Hull City | 33 | 0 |  |
 | 1921-1927 | Bradford City | 64 | 12 |  |
-| 1926-1929 | Colwyn Bay Utd, Macclesfield Town | 46 | 7 | , Yeovill & Petters Utd. |
+| 1926-1929 | Colwyn Bay Utd, Macclesfield | 46 | 7 | , Yeovill & Petters Utd. |
 
 ## Collector notes

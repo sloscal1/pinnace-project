@@ -24,7 +24,7 @@ see_page:
 | 1920-1921 | Exeter C | 31 | 0 |  |
 | 1921-1923 | Swindon T | 60 |  |  |
 | 1923-1925 | Exeter C | 46 | 3 |  |
-| 1925 | Taunton |  |  |  |
+| 1925 | Taunton United |  |  |  |
 
 ## Biography
 

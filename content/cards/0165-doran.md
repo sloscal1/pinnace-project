@@ -20,7 +20,7 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1911-1919 | Newcastle St Wilfreds, Gillingham, Gravesend Utd, Pontypridd, North Shields Ath |  |  |  |
+| 1911-1919 | Newcastle St Wilfred's, Gillingham, Gravesend Utd, Pontypridd, North Shields Ath |  |  |  |
 
 ## Biography
 

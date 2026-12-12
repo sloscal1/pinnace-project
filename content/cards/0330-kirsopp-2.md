@@ -24,10 +24,10 @@ see_page:
 | 1914-1915 | Everton | 21 | 10 |  |
 | 1919-1921 | Everton | 42 | 19 |  |
 | 1921-1922 | Bury | 21 | 1 |  |
-| 1922-1923 | Grimsby T | 7 | 2 |  |
+| 1922-1923 | Grimsby Town | 7 | 2 | Blue Circle Cement |
 | 1923-1924 | New Brighton | 16 | 1 |  |
-| 1924-1925 | Crystal P (Trial) |  |  |  |
-| 1924-1930 | Oswestry T, Llandudno, (Trial) |  |  | Blue Circle Cement (Amateur) |
+| 1924-1925 | Crystal P (Trial) | 0 |  |  |
+| 1924-1930 | Oswestry Town, Llandudno (Trial) |  |  | Blue Circle Cement (Amateur) |
 
 ## Biography
 
