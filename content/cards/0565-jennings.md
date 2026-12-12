@@ -1,9 +1,9 @@
 ---
 uid: 1117
 number: 565
-name: William 'Billy' Jennings
+name: William 'Bill' Jennings
 full_name: William Jennings
-nickname: Billy
+nickname: Bill
 surname: Jennings
 name_note: 
 team: luton-town

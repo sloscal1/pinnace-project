@@ -1,9 +1,9 @@
 ---
 uid: 1766
 number: 826
-name: Albert Robert Hawes
-full_name: Albert Robert Hawes
-nickname: 
+name: Arthur Robert 'Tricky' Hawes
+full_name: Arthur Robert Hawes
+nickname: Tricky
 surname: Hawes
 name_note: 
 team: south-shields

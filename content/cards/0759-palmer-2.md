@@ -1,9 +1,9 @@
 ---
 uid: 859
 number: 759
-name: William 'Bill' Palmer
+name: William 'Billy' Palmer
 full_name: William Palmer
-nickname: Bill
+nickname: Billy
 surname: Palmer
 name_note: 
 team: gillingham

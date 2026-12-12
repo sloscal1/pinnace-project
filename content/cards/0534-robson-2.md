@@ -1,9 +1,9 @@
 ---
 uid: 1890
 number: 534
-name: Ernest Riddell 'Ed' Robson
-full_name: Ernest Riddell Robson
-nickname: Ed
+name: Edward Riddell 'Ned' Robson
+full_name: Edward Riddell Robson
+nickname: Ned
 surname: Robson
 name_note: 
 team: sunderland

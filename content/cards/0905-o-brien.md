@@ -1,8 +1,8 @@
 ---
 uid: 1075
 number: 905
-name: Michael Terrance 'Mick' O'Brien
-full_name: Michael Terrance O'Brien
+name: Michael Terence 'Mick' O'Brien
+full_name: Michael Terence O'Brien
 nickname: Mick
 surname: O'Brien
 name_note: 

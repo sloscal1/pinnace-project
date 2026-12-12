@@ -1,9 +1,9 @@
 ---
 uid: 197
 number: 266
-name: Wiliam John Joseph Quinn
-full_name: Wiliam John Joseph Quinn
-nickname: 
+name: John Joseph 'Jack' Quinn
+full_name: John Joseph Quinn
+nickname: Jack
 surname: Quinn
 name_note: 
 team: ayr-utd

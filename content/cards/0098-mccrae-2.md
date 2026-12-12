@@ -1,8 +1,8 @@
 ---
 uid: 2037
 number: 98
-name: James Fulton Clark 'Jimmy' McCrae
-full_name: James Fulton Clark McCrae
+name: James Clark Fulton 'Jimmy' McCrae
+full_name: James Clark Fulton McCrae
 nickname: Jimmy
 surname: McCrae
 name_note: 

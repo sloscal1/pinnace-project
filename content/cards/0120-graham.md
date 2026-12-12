@@ -1,8 +1,8 @@
 ---
 uid: 791
 number: 120
-name: Joseph/John Gilpin Graham
-full_name: Joseph/John Gilpin Graham
+name: Joseph Gilpin Graham
+full_name: Joseph Gilpin Graham
 nickname: 
 surname: Graham
 name_note: 

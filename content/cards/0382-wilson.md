@@ -1,8 +1,8 @@
 ---
 uid: 1238
 number: 382
-name: Andrew Nisbet 'Andy' Wilson
-full_name: Andrew Nisbet Wilson
+name: Andrew Nesbit 'Andy' Wilson
+full_name: Andrew Nesbit Wilson
 nickname: Andy
 surname: Wilson
 name_note: 
