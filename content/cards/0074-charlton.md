@@ -20,7 +20,7 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1915-1918 | Southwich St Columba's, Sunderland Royal Rovers, Robert Thompson's |  |  |  |
+| 1915-1918 | Southwick St Columba's, Sunderland Royal Rovers, Robert Thompson's |  |  |  |
 | 1919-1922 | South Shields | 53 | 12 |  |
 | 1922-1923 | West Ham U | 8 | 0 |  |
 | 1922-1925 | Newport C | 92 | 20 |  |

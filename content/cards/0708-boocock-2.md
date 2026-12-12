@@ -14,18 +14,7 @@ died: 1941
 image: card-0708-boocock-2.jpg
 source_page: 267
 see_page: 
+same_player: 0708-boocock
 ---
-
-## Career
-
-| Years | Club | Apps | Goals | Note |
-|---|---|---|---|---|
-| 1908 | Sunfield Rovers |  |  |  |
-| 1909-1922 | Bradford City | 184 | 1 |  |
-| 1922-1923 | Darlington | 15 | 0 |  |
-
-## Biography
-
-Boocock served as a corporal in the West Yorkshire Regiment during the First World War
 
 ## Collector notes

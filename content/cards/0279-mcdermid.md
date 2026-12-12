@@ -20,7 +20,7 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1916-1917 | QPR (Scotland) | 29 | 11 |  |
+| 1916-1917 | Queens Park | 29 | 11 |  |
 | 1917-1918 | G.Rangers | 35 | 5 |  |
 | 1918-1921 | Dumbarton | 95 | 28 |  |
 | 1921-1925 | G.Rangers | 17 | 7 |  |

@@ -22,7 +22,7 @@ see_page:
 |---|---|---|---|---|
 |  | Irvine Meadow (Ayrshire) |  |  |  |
 | 1919-1920 | Queens Park | 41 | 0 |  |
-| 1921-1922 | Ayr |  |  |  |
+| 1921-1922 | Ayr U |  |  |  |
 | 1921-1924 | G. Rangers | 1 | 0 | * |
 | 1924-1927 | Kilmarnock | 84 | 0 |  |
 | 1928-1929 | Galston |  |  |  |

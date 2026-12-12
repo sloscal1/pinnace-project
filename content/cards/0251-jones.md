@@ -22,7 +22,7 @@ see_page:
 |---|---|---|---|---|
 | 1918-1919 | Merthyr Town, Caerphilly |  |  |  |
 | 1920-1922 | Swansea T | 78 | 10 |  |
-| 1921-1926 | West Brom | 67 | 10 | Town, Thames, Eastside (Swansea) Aberavon Harlequins. |
+| 1921-1926 | West Bromwich A | 67 | 10 | Town, Thames, Eastside (Swansea) Aberavon Harlequins. |
 | 1926-1927 | Swansea T | 0 | 0 |  |
 | 1927-1931 | Aberystwyth Town, Aldershot |  |  |  |
 

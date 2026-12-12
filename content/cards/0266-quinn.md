@@ -22,7 +22,7 @@ see_page:
 |---|---|---|---|---|
 | 1907-1908 | Manchester City |  |  |  |
 | 1908-1910 | Manchester Utd | 2 | 0 |  |
-| 1910-1912 | Nelson, Arthurlie, Chorley, Ecclesborough |  |  |  |
+| 1910-1912 | Nelson, Arthurlie, Chorley, Eccles Borough |  |  |  |
 | 1912-1915 | Grimsby T | 51 | 5 |  |
 | 1915-1920 | Clyde | 29 | 17 |  |
 | 1920-1923 | Ayr Utd | 27 | 2 |  |

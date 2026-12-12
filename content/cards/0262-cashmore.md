@@ -20,13 +20,13 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1910-1912 | Sparkhill Avondale, Bromsgrove Rovers, Stourbridge FC |  |  |  |
+| 1910-1912 | Sparkhill Avondale, Bromsgrove Rovers, Stourbridge |  |  |  |
 | 1913-1914 | Manchester Utd | 3 |  |  |
 | 1914-1915 | Oldham Ath | 21 | 9 |  |
-| 1919 | Darlaston FC |  |  |  |
+| 1919 | Darlaston |  |  |  |
 | 1920-1922 | Cardiff City | 37 | 13 |  |
 | 1921-1922 | Notts County | 18 | 6 |  |
-| 1922-1927 | Darlaston FC, Nuneaton T |  |  | Shrewsbury T, Darlaston FC, Hereford Utd. |
+| 1922-1927 | Darlaston, Nuneaton T |  |  | Shrewsbury T, Darlaston, Hereford Utd. |
 
 ## Biography
 

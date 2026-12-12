@@ -27,7 +27,7 @@ see_page:
 
 ## Honours
 
-- Huddersfield Town Football League First Division winners: 1923–24, 1924–25, 1925–26 runners-up: 1926–27, 1927–28FA Cup runners-up: 1927–28
+- Huddersfield Town: Football League First Division winners: 1923–24, 1924–25, 1925–26, R-up: 1926–27, 1927–28. FA Cup runners-up: 1927–28
 
 ## Biography
 

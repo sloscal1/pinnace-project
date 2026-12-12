@@ -20,7 +20,7 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1911-1912 | Newbury FC, Wlakden Central |  |  |  |
+| 1911-1912 | Newbury FC, Walkden Central |  |  |  |
 | 1913-1915 | Bury | 41 | 18 | Crewe Alex, Margate, Horwich RMI |
 | 1919-1921 | Nottingham F | 64 | 13 | Kearsley Celtic. |
 | 1921-1922 | Newport C | 36 | 40 |  |

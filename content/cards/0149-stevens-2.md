@@ -24,7 +24,7 @@ see_page:
 | 1911-1920 | Hull City | 161 | 93 |  |
 | 1920-1921 | Notts Co | 25 | 11 |  |
 | 1920-1923 | Coventry C | 62 | 25 |  |
-| 1923-1925 | Dudley Bean x2, Litchfield City |  |  |  |
+| 1923-1925 | Dudley Bean x2, Lichfield City |  |  |  |
 
 ## Biography
 

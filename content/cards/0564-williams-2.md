@@ -31,7 +31,7 @@ see_page:
 
 ## Honours
 
-- The Wednesday, 1925-1926 Division Two Winners.
+- The Wednesday: Division Two winners 1925-26 season
 
 ## Biography
 

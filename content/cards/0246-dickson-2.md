@@ -25,7 +25,7 @@ see_page:
 | 1924-1925 | Royal Albert |  |  |  |
 | 1925-1926 | Providence Clamdiggers | 13 | 1 |  |
 | 1925-1926 | Shawsheen Indians | 20 |  | ? goals |
-| 1926-1927 | J&P Coates | 2 | 0 |  |
+| 1926-1927 | J&P Coats | 2 | 0 |  |
 
 ## Biography
 

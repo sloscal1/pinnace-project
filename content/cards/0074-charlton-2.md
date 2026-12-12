@@ -20,7 +20,7 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1915-1918 | Colombia School Sunderland, Southwick Columbia's, Sunderland Royal Rovers, Thompsons Munition Works |  |  |  |
+| 1915-1918 | Colombia School Sunderland, Southwick St Columba's, Sunderland Royal Rovers, Thompsons Munition Works |  |  |  |
 | 1919-1920 | South Shields | 50 | 12 |  |
 | 1922 | West Ham U | 8 | 0 |  |
 | 1922-1924 | Newport C | 89 | 19 |  |

@@ -24,6 +24,6 @@ see_page:
 | 1913-1921 | Bristol City | 57 | 22 |  |
 | 1921-1923 | Leeds Utd | 46 | 19 |  |
 | 1922-1923 | Bristol Rovers | 24 | 5 |  |
-| 1923 | Lovells Ath (Newport) |  |  |  |
+| 1923 | Lovell's Ath (Newport) |  |  |  |
 
 ## Collector notes

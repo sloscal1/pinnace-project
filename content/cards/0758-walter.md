@@ -26,7 +26,7 @@ see_page:
 | 1925-1926 | Taunton Utd | 31 | 5 |  |
 | 1926-1928 | Blackburn R | 27 | 2 |  |
 | 1928-1929 | Bristol Rov | 7 | 1 |  |
-| 1929-1931 | Bath City FC & Kingswood FC |  |  |  |
+| 1929-1931 | Bath City & Kingswood |  |  |  |
 
 ## Honours
 

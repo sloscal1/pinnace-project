@@ -21,9 +21,9 @@ see_page:
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
 |  | Luton Clarence |  |  | Athenian League 1920 |
-|  | Luton Tow |  |  |  |
+|  | Luton Town |  |  |  |
 | 1920-1922 | Bolton Wanderers | 11 | 0 |  |
-| 1923 | Arsenal | 1 | 0 |  |
+| 1922-1923 | Arsenal | 1 | 0 |  |
 
 ## Biography
 
