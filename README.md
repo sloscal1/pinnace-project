@@ -90,6 +90,11 @@ A card file (here `content/cards/0929-martin.md`, shortened) starts with lines o
   the note). The publish step checks these rules and stops, with a red cross, if a row breaks one;
   the Actions log names the file and the row.
 - To credit a source, see "Sources and footnotes" below.
+- **A player on more than one card** (another club on the front, or a second number) has his
+  Career, Representative, Honours, Biography and Sources in one card's file only. The other cards
+  have a line `same_player: 0044-wren-2` naming that file, and no such sections of their own (they
+  keep their Collector notes). Every card's page shows the shared details, so correct them in the
+  named file. The maintenance checklist lists players whose cards still need combining.
 - To replace a card scan: open the `content/img` folder, click **Add file → Upload files**, and
   upload the new image with exactly the same file name as the old one (the card file's `image:`
   line gives it, e.g. `card-0929-martin.jpg`).
@@ -113,7 +118,8 @@ Issues are public, so don't put private details in them.
 
 - `content/cards/<number>-<surname>.md`: one card. The front matter holds the facts, followed by
   `## Career` (a Markdown table), `## Representative`, `## Honours`, `## Biography` and
-  `## Collector notes` (variants, misprints and so on).
+  `## Collector notes` (variants, misprints and so on). A card with `same_player: <card id>` takes
+  its Career, Representative, Honours, Biography and Sources from that card (see `tools/players.py`).
 - `content/teams/<id>.md`: a team section (title, order, source pages, photos, optional notes).
 - `content/features/<id>.md`: a feature article in Markdown (`###` subheadings). `team:` is the
   team section it belongs with, which is where it sits in the original book. Leave it empty for

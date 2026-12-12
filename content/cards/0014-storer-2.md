@@ -14,10 +14,7 @@ died:
 image: card-0014-storer-2.jpg
 source_page: 343
 see_page: 272
+same_player: 0014-storer
 ---
-
-## Biography
-
-Already included in this book See Page 272 Derby County
 
 ## Collector notes

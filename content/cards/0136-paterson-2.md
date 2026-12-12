@@ -14,12 +14,7 @@ died: 11th January 1973, Dundee, Scotland
 image: card-0136-paterson-2.jpg
 source_page: 868
 see_page: 458
+same_player: 0136-paterson
 ---
-
-## Biography
-
-See Page 458 for playing stats on this player.
-
-Included in the Leicester City section
 
 ## Collector notes

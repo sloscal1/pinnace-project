@@ -14,12 +14,7 @@ died: 1st Q 1977 Hexham, Northumberland, England,
 image: card-0534-robson-2.jpg
 source_page: 869
 see_page: 693
+same_player: 0534-robson
 ---
-
-## Biography
-
-See page 693 for stats on this player.
-
-Included in the Portsmouth section
 
 ## Collector notes

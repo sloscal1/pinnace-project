@@ -14,12 +14,7 @@ died: 3rd September 1974, Paisley, Renfrewshire, Scotland
 image: card-0098-mccrae-2.jpg
 source_page: 936
 see_page: 164
+same_player: 0098-mccrae
 ---
-
-## Biography
-
-See page 164 for bio on this card character.
-
-Included in the Bury section
 
 ## Collector notes

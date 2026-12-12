@@ -14,12 +14,7 @@ died: January 1984. New York. USA
 image: card-0516-hunter-2.jpg
 source_page: 956
 see_page: 897
+same_player: 0516-hunter
 ---
-
-## Biography
-
-See page 897 for this card character, and bio.
-
-Included in the Tottenham Hotspur section.
 
 ## Collector notes

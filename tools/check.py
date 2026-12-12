@@ -5,20 +5,23 @@ Usage: python3 tools/check.py
 Prints each problem with the file it is in, and exits with an error if there are any, so the
 publish workflow stops before a broken page goes live. Checked so far: career tables (see
 content.career_problems), how names and nicknames are written (see content.name_problems), one card
-entered twice, and content/merged-cards.csv.
+entered twice, same_player links (see players.link_problems), and content/merged-cards.csv.
 """
 import hashlib
 import sys
 
 import content
+import players
 
 
 def main():
     problems = []
     seen = {}
     ids, uids = set(), set()
-    for path in sorted((content.CONTENT / "cards").glob("*.md")):
-        card = content.load_card(path)
+    cards = [content.load_card(path) for path in sorted((content.CONTENT / "cards").glob("*.md"))]
+    problems += players.link_problems(cards)
+    for card in cards:
+        path = content.CONTENT / "cards" / f"{card['id']}.md"
         ids.add(card["id"])
         uids.add(card["uid"])
         for p in content.name_problems(card):

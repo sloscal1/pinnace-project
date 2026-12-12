@@ -14,12 +14,7 @@ died: 12th December 1966, Linwood, Renfrewshire, Scotland
 image: card-0224-pringle-2.jpg
 source_page: 778
 see_page: 521
+same_player: 0224-pringle
 ---
-
-## Biography
-
-See Page 521 of this book for a full bio of this player
-
-In the Manchester City section.
 
 ## Collector notes

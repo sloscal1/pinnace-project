@@ -14,12 +14,7 @@ died: 20th April 1965, Wolverhampton, Staffordshire, England
 image: card-0603-crossley-2.jpg
 source_page: 936
 see_page: 307
+same_player: 0603-crossley
 ---
-
-## Biography
-
-See page 307 for bio of this card character.
-
-Included in the Everton section
 
 ## Collector notes

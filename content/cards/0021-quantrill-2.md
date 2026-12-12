@@ -14,12 +14,7 @@ died: 19th April 1968 Trefriw, Wales
 image: card-0021-quantrill-2.jpg
 source_page: 699
 see_page: 271
+same_player: 0021-quantrill
 ---
-
-## Biography
-
-See Page 271 Derby County
-
-.for biography of this player.
 
 ## Collector notes

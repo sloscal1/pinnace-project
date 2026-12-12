@@ -23,6 +23,10 @@ see_page:
 | 1919-1920 | Wombwell, Rotherham County |  |  |  |
 | 1922 | Mansfield T |  |  |  |
 | 1922-1923 | Nelson (trial) | 1 | 0 |  |
-| 1922-1923 | Port Vale (trial) | 0 | 0 | A well built, tall defender, Howson trialed at Nelson, but after one appearance, in a re organized 11, due to injury, in an home game, Nelson were expected to win, having won all of their previous home fixtures, without conceding a goal, they were soundly beaten 3-1 by Ashington. The local paper match report they were quoted as saying Howson " did not do his powers justice" hence Howson was not retained following the end of his trial period. Thanks to Nelson in the Football League, An who's who by Garth Dykes |
+| 1922-1923 | Port Vale (trial) | 0 | 0 |  |
+
+## Biography
+
+A well built, tall defender, Howson trialed at Nelson, but after one appearance, in a re organized 11, due to injury, in an home game, Nelson were expected to win, having won all of their previous home fixtures, without conceding a goal, they were soundly beaten 3-1 by Ashington. The local paper match report they were quoted as saying Howson " did not do his powers justice" hence Howson was not retained following the end of his trial period. Thanks to Nelson in the Football League, An who's who by Garth Dykes
 
 ## Collector notes

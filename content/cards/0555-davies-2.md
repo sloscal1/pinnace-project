@@ -14,12 +14,7 @@ died: 1970
 image: card-0555-davies-2.jpg
 source_page: 827
 see_page: 77
+same_player: 0555-davies
 ---
-
-## Biography
-
-See page 77 for full bio.
-
-Included in the Biringham City section.
 
 ## Collector notes

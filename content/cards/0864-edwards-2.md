@@ -14,12 +14,7 @@ died: 4th June 1952, Hereford , Worcestershire
 image: card-0864-edwards-2.jpg
 source_page: 943
 see_page: 575
+same_player: 0864-edwards
 ---
-
-## Biography
-
-See page 575 for this card character,
-
-Included in the Newport County section.
 
 ## Collector notes

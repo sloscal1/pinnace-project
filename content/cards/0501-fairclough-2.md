@@ -14,12 +14,7 @@ died: 5th November 1958, Stockport, Lsncashire, England
 image: card-0501-fairclough-2.jpg
 source_page: 827
 see_page: 136
+same_player: 0501-fairclough
 ---
-
-## Biography
-
-See page 136 for full bio
-
-Included in the Bristol City section.
 
 ## Collector notes

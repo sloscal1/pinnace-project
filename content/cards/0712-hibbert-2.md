@@ -14,10 +14,7 @@ died:
 image: card-0712-hibbert-2.jpg
 source_page: 652
 see_page: 113
+same_player: 0712-hibbert
 ---
-
-## Biography
-
-Hibbert is included in the Bradford City section See Page 113.
 
 ## Collector notes

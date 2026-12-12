@@ -14,14 +14,7 @@ died: February 1974, Blackpool, Lancashire, Scotland
 image: card-0743-mcintyre-2.jpg
 source_page: 800
 see_page: 
+same_player: 0743-mcintyre
 ---
-
-## Biography
-
-Please See Page 87
-
-This players details are included in the Blackburn
-
-Rovers section.
 
 ## Collector notes

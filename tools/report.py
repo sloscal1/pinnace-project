@@ -11,6 +11,7 @@ import difflib
 import re
 
 import content
+import players
 
 PATH = content.CONTENT / "maintenance.md"
 TODO_SOURCE = "TO TRACE:"
@@ -79,7 +80,7 @@ def generated(cards, teams):
          ""] + odd)
 
     checks = [("no card scan", lambda c: not c.get("image")),
-              ("no career rows", lambda c: not c["career"] and not c.get("see_page")),
+              ("no career rows", lambda c: not c["career"] and not c.get("see_page") and not c.get("same_player")),
               ("no position", lambda c: not c.get("position") and not c.get("see_page")),
               ("no birth line", lambda c: not c.get("born") and not c.get("see_page"))]
     parts = ["Cards with a missing detail. Often the book simply has none; check the .pub page and fill "
@@ -90,6 +91,27 @@ def generated(cards, teams):
         parts += [item(card_ref(c, teams)) for c in hits]
         parts += ["", "</details>", ""]
     out["details"] = "\n".join(parts).rstrip()
+
+    _, bio_only, other = players.pending(cards)
+
+    def player_item(group, main, extra=""):
+        rest = ", ".join(card_ref(c, teams) for c in sorted(group, key=page_order) if c is not main)
+        return item(f"keep in {card_ref(main, teams)}; combine {rest} into it{extra}")
+
+    def short(why):
+        return why if len(why) <= 90 else why[:87] + "..."
+
+    out["same-player-bio"] = "\n".join(
+        [f"<details><summary>Only the biographies differ ({len(bio_only)})</summary>", ""]
+        + [player_item(g, m) for g, m, _ in sorted(bio_only, key=lambda x: x[1]["number"])]
+        + ["", "</details>"])
+    rows = []
+    for g, m, diffs in sorted(other, key=lambda x: x[1]["number"]):
+        bio = "; the biographies differ too" if players.compare(g)[2] else ""
+        rows.append(player_item(g, m, ". Differs: " + "; ".join(short(d) for d in diffs) + bio))
+    out["same-player-other"] = "\n".join(
+        [f"<details><summary>Career, Representative or Honours differ ({len(other)})</summary>", ""]
+        + rows + ["", "</details>"])
     return out
 
 

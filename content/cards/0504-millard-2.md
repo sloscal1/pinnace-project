@@ -14,12 +14,7 @@ died: 1940
 image: card-0504-millard-2.jpg
 source_page: 252a
 see_page: 240
+same_player: 0504-millard
 ---
-
-## Biography
-
-See page 240 for full bio of this card character.
-
-Included in the Coventry City section.
 
 ## Collector notes

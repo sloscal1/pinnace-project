@@ -14,12 +14,7 @@ died: 8th January 1992, Middlesbrough, Cleveland, England
 image: card-0653-kasher.jpg
 source_page: 870
 see_page: 859
+same_player: 0639-kasher
 ---
-
-## Biography
-
-See page 859 for stats and bio of this player.
-
-Included in the Stoke section.
 
 ## Collector notes

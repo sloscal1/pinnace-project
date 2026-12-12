@@ -20,7 +20,7 @@ see_page:
 
 | Years | Club | Apps | Goals | Note |
 |---|---|---|---|---|
-| 1912-1914 | Tamworth Castle, Cannock Town, Apollo Works |  |  |  |
+| 1912-1914 | Tamworth Castle, Cannock Town, Apollo Works (Coventry) |  |  |  |
 | 1919-1920 | Coventry C | 2 | 0 |  |
 | 1920-1922 | Merthyr T | 78 | 7 |  |
 | 1922-1923 | Chesterfield | 21 | 1 |  |

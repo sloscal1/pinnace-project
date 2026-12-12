@@ -14,12 +14,7 @@ died: 1968
 image: card-0120-graham-2.jpg
 source_page: 848
 see_page: 313
+same_player: 0120-graham
 ---
-
-## Biography
-
-See Page 313 for full bio.
-
-Included in the Exeter section
 
 ## Collector notes

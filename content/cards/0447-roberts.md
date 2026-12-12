@@ -14,12 +14,7 @@ died: 23rd May 1961
 image: card-0447-roberts.jpg
 source_page: 102
 see_page: 530
+same_player: 0447-roberts-2
 ---
-
-## Biography
-
-See Page 530 for this card character bio.
-
-Included in the Manchester City section
 
 ## Collector notes

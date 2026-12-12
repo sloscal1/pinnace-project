@@ -4,7 +4,6 @@ Usage: .venv/bin/python tools/build.py
 
 Writes site/ (plain HTML/CSS/JS, no server needed; upload the folder to S3 or open locally).
 """
-import difflib
 import hashlib
 import html
 import json
@@ -14,6 +13,7 @@ from urllib.parse import urlparse
 from pathlib import Path
 
 import content
+import players
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
@@ -248,13 +248,10 @@ def career_table(c, aliases, up):
             + "".join(rows) + "</tbody></table>")
 
 
-def same_player(a, b):
-    """Two cards with one number are versions of the same card if the surnames (nearly) agree."""
-    sa, sb = (a.get("surname") or "").lower(), (b.get("surname") or "").lower()
-    return bool(sa and sb) and difflib.SequenceMatcher(None, sa, sb).ratio() >= 0.75
+same_player = players.same_surname
 
 
-def player_page(c, sec, others_same_number, aliases, sections_by_id):
+def player_page(c, sec, others_same_number, aliases, sections_by_id, also_numbered=()):
     up = "../"
     facts = [("Card", f"No. {c['number']}"), ("Position", c.get("position")), ("Height", c.get("height")),
              ("Born", c.get("born")), ("Died", c.get("died"))]
@@ -276,13 +273,18 @@ def player_page(c, sec, others_same_number, aliases, sections_by_id):
         links = ", ".join(f'<a href="{o["id"]}.html">{esc(o["name"])}</a>' for o in others)
         flags.append(f"Card number {c['number']} is also given to {links}. "
                      "One of these may be a typo.")
-    if c.get("see_page"):
-        # The full biography is on another card of the same player on that page: the one with this
-        # card's number, or else one whose surname (nearly) matches. Never a feature or team page.
-        here = [o for o in SOURCES.cards.get(str(c["see_page"]), []) if o is not c]
-        bio = [o for o in here if o["number"] == c["number"]] or [o for o in here if same_player(c, o)]
+    if also_numbered:
+        # The same player under another number (linked with same_player): this page already shows
+        # his details, so just point to the other cards.
+        links = ", ".join(f'<a href="{o["id"]}.html">card {o["number"]}</a> '
+                          f'({esc(sections_by_id[o["team"]]["title"])})' for o in also_numbered)
+        flags.append(f"The same player is also {links}. Each card is listed separately in the checklist.")
+    elif c.get("see_page") and not c.get("same_player"):
+        # The full biography is on another card of the same player on that page. Never a feature
+        # or team page.
+        bio = players.see_page_card(c, SOURCES.cards)
         if bio:
-            flags.append(f'The full biography is on <a href="{bio[0]["id"]}.html">{esc(bio[0]["name"])}</a>.')
+            flags.append(f'The full biography is on <a href="{bio["id"]}.html">{esc(bio["name"])}</a>.')
     flag_html = "".join(f'<p class="flag">{f}</p>' for f in flags)
     fn = Notes(c.get("sources"))
     check_sources(f"content/cards/{c['id']}.md", c["bio"] + c["collector_notes"] + c["representative"]
@@ -944,6 +946,11 @@ def search_index(teams, features, cards, sections_by_id):
 
 def main():
     teams, features, cards = content.load_all()
+    players.apply_links(cards)  # cards of one player share his career, biography and honours
+    player_of = {c["id"]: c.get("same_player") or c["id"] for c in cards}
+    linked = {}
+    for c in cards:
+        linked.setdefault(player_of[c["id"]], []).append(c)
     for c in cards:
         c["name"] = c.get("name") or f"Card {c['number']}"  # placeholder entries with no text yet
     site_md = content.CONTENT / "site.md"
@@ -995,10 +1002,12 @@ def main():
         transfers_in = [c for c in cards if c["team"] != s["id"] and any(
             resolve(p, aliases) == s["id"] for e in c["career"] for p in club_parts(e["club"]))]
         # A player with versions of one card in several sections (e.g. 172 Armstrong for Norwich and
-        # Portsmouth) is shown once; his page lists the other versions.
-        seen = set()
+        # Portsmouth) is shown once; his page lists the other versions. A player who already has a
+        # card in this section is not shown again.
+        seen = {k for c in by_team.get(s["id"], []) for k in ((c["number"], c["surname"]), player_of[c["id"]])}
         transfers_in = [c for c in transfers_in
-                        if (c["number"], c["surname"]) not in seen and not seen.add((c["number"], c["surname"]))]
+                        if not {(c["number"], c["surname"]), player_of[c["id"]]} & seen
+                        and not seen.update({(c["number"], c["surname"]), player_of[c["id"]]})]
         (SITE / "teams" / f"{s['id']}.html").write_text(
             team_page(s, by_team.get(s["id"], []), transfers_in, sections_by_id,
                       [f for f in features if f.get("team") == s["id"]],
@@ -1011,7 +1020,8 @@ def main():
     for c in cards:
         dupes = [o for o in by_number[c["number"]] if o is not c]
         (SITE / "players" / f"{c['id']}.html").write_text(
-            player_page(c, sections_by_id[c["team"]], dupes, aliases, sections_by_id))
+            player_page(c, sections_by_id[c["team"]], dupes, aliases, sections_by_id,
+                        [o for o in linked[player_of[c["id"]]] if o["number"] != c["number"]]))
     if PROBLEMS:
         print(f"{len(PROBLEMS)} citation(s) to check:\n  " + "\n  ".join(PROBLEMS))
     print(f"Built {len(teams)} teams, {len(features)} features and {len(cards)} player pages into {SITE}")

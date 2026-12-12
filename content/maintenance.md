@@ -5,7 +5,7 @@ changing `- [ ]` to `- [x]` (on GitHub: open this file, click the pencil, edit, 
 maintainers page shows this list with progress, and links each card (`0198-mcmenemy`) and page
 (`p344`, the original Publisher page) to the site.
 
-The three sections marked "generated" are refreshed from the content files by
+The sections marked "generated" are refreshed from the content files by
 `python3 tools/report.py`, which keeps ticks. Everything else is written by hand: add items or notes
 anywhere outside the generated sections.
 
@@ -22,6 +22,8 @@ anywhere outside the generated sections.
 - [x] p344: Thomas 'Tommy' Talks has a biography but no "Card" heading, so he is not a card yet. His text is at the end of `0941-smith`; his scan is with the Grimsby Town photos. Done: card `0942-talks`.
 - [ ] p303: Andrew Nesbit Wilson's biography has no "Card" heading either. His scan shows card 382 with Dunfermline on the front, so he is `0382-wilson-2`, a second version of `0382-wilson` (Middlesbrough, p551). Check the two biographies against each other: they differ in places (e.g. his son's details).
 - [ ] p67, p183, p186, p189, p210, p856: one more card scan than cards. The extra scan is with the team's photos; it may be a second version of one of the cards. (p592 done: the J. FINLAY spelling of 889 is `0889-finlay-2`.)
+- [ ] p822 `1732-clark`: the Biography starts mid-sentence ("1911/12 on their books without making the first eleven..."). The Publisher page starts the same way, and the opening is not on the pages either side (821, 823) or anywhere else in the book, so it was lost in the original. It probably said he joined Hull City in 1911.
+- [x] p56a `1147-brown`: the 1915-1924 career row (181 apps) had no club. Done: Raith R, as the Biography says.
 - [ ] p144 (Bristol Rovers): a page about 'Tancy' Lea's 1921 Cup Final shirt and programme, shown as team photos and a note. It could become a feature.
 - [ ] Copyright: confirm the statement in `COPYRIGHT.md` with Michael Postles.
 - [ ] Wikipedia credit: many card biographies are adapted from Wikipedia without naming the article. CC BY-SA asks for credit, so add a source footnote linking the article (as the features have) when checking each card.
@@ -46,6 +48,165 @@ Cards that are clearly one person but spell the name differently. The fuller nam
 - [ ] `0826-hawes` / `0826-hawes-2`: Albert Robert or Arthur Robert.
 - [ ] `0892-paton` / `0892-paton-2`: Henry or Harold D.
 - [ ] `0905-o-brien` / `0905-o-brien-2`: Terrance or Terence.
+
+## Same player, details to combine (generated)
+
+A player issued on more than one card (a different club on the front, or a second number) has his
+Career, Representative, Honours, Biography and Sources written once, in one card's file. Each of the
+other cards has a `same_player:` line naming that file and none of those sections, and the site shows
+the shared details on every card's page. A fix made in the one file then appears on all of them.
+
+Where all copies agreed, the cards have been linked already. The players below still have a separate
+copy on each card, and the copies differ. To combine one, open the card named "keep in" and make
+its sections the best version, taking anything worth keeping from the other card(s). Then in each
+other card delete the Career, Representative, Honours, Biography and Sources sections (keep
+Collector notes), and below the `see_page:` line add `same_player:` and the "keep in" card's name,
+e.g. `same_player: 0044-wren-2`. The item disappears from the list once the cards are linked.
+
+<!-- generated: same-player-bio -->
+<details><summary>Only the biographies differ (7)</summary>
+
+- [ ] keep in `0020-branston-2` (Rotherham County, p764); combine `0020-branston` (Preston North End, p699) into it
+- [ ] keep in `0061-meehan` (Chelsea, p206); combine `0061-meehan-2` (Manchester Utd, p537) into it
+- [ ] keep in `0069-blair-2` (Sheffield Wednesday, p795); combine `0069-blair` (Cardiff City, p181) into it
+- [ ] keep in `0126-fitchford` (Port Vale, p680); combine `1743-fitchford` (Port Vale, p688) into it
+- [ ] keep in `0146-harbridge` (Charlton, p195); combine `0146-harbridge-3` (Civil Service, p220), `0146-harbridge-2` (Reading, p737) into it
+- [ ] keep in `0190-bell-2` (Dundee, p295); combine `0190-bell` (Albion Rovers, p31a) into it
+- [ ] keep in `0507-morgan` (Coventry City, p238); combine `0507-morgan-2` (Crystal Palace, p252a) into it
+
+</details>
+<!-- end generated -->
+
+<!-- generated: same-player-other -->
+<details><summary>Career, Representative or Honours differ (124)</summary>
+
+- [ ] keep in `0003-weston-2` (Stoke, p856); combine `0003-weston` (Aston Villa, p11a) into it. Differs: 0003-weston: Honours; the biographies differ too
+- [ ] keep in `0005-taylor-2` (Sheffield Wednesday, p795); combine `0005-taylor` (Huddersfield Town, p421) into it. Differs: 0005-taylor: Honours
+- [ ] keep in `0017-millership` (Barnsley, p64); combine `0017-millership-2` (Rotherham County, p763) into it. Differs: 0017-millership-2: 5 career rows in one, 6 in the other; 0017-millership-2: Representative; the biographies differ too
+- [ ] keep in `0024-burton-2` (Nottingham Forest, p634); combine `0024-burton` (Derby Co, p273) into it. Differs: 0024-burton: 4 career rows in one, 3 in the other
+- [ ] keep in `0029-lane-2` (Millwall, p559); combine `0029-lane` (Birmingham, p79) into it. Differs: 0029-lane: 7 career rows in one, 6 in the other; the biographies differ too
+- [ ] keep in `0031-whitehouse` (Birmingham, p77); combine `0031-whitehouse-2` (Birmingham, p80a) into it. Differs: 0031-whitehouse-2: 4 career rows in one, 6 in the other
+- [ ] keep in `0033-dobson` (Barnsley, p67); combine `0033-dobson-2` (Norwich City, p613) into it. Differs: 0033-dobson-2: career row 1914-1915 Kimberworth Old Boys / 1914 Kimberworth Old Boys; the biographies differ too
+- [ ] keep in `0051-ronald` (Nottingham Forest, p634); combine `0051-ronald-2` (Watford, p920) into it. Differs: 0051-ronald-2: 1920-1921 Watford: goals 0 / 9; the biographies differ too
+- [ ] keep in `0053-feerberry` (Brighton & Hove, p125); combine `0053-feebery` (Exeter City, p319a) into it. Differs: 0053-feebery: career row 1907-1908 Hucknall, Bulwell White Star (Both Nottinghamshire t...
+- [ ] keep in `0055-colebourne` (Swindon Town, p875); combine `0055-coleburne` (Exeter City, p319a) into it. Differs: 0055-coleburne: career row 1911-1913 Atherton x2, Tyldesley Celtic /  Atherton, Tyldesl...; the biographies differ too
+- [ ] keep in `0074-charlton-2` (South Shields, p805); combine `0074-charlton` (Newport County, p571), `0074-charlton-3` (West Ham United, p936) into it. Differs: 0074-charlton: career row 1915-1918 Colombia School Sunderland, Southwick Columbia's, S...; the biographies differ too
+- [ ] keep in `0079-bliss-2` (Tottenham Hotspur, p892); combine `0079-bliss` (Clapton Orient, p225) into it. Differs: 0079-bliss: career row 1907-1911 New Invention, Bilston United, Willenhall Swifts, Will...; 0079-bliss: Representative
+- [ ] keep in `0099-puddefoot` (Falkirk, p322); combine `0099-puddefoot-2` (West Ham United, p937) into it. Differs: 0099-puddefoot-2: 7 career rows in one, 8 in the other; the biographies differ too
+- [ ] keep in `0107-fazackerley` (Everton, p305); combine `0107-fazackerley-2` (Sheffield United, p785), `0107-fazackerley-3` (Wolverhampton Wanderers, p969) into it. Differs: 0107-fazackerley-2: 7 career rows in one, 10 in the other; 0107-fazackerley-2: Honours; the biographies differ too
+- [ ] keep in `0114-hird-2` (Bury, p165); combine `0114-hird` (Blackpool, p90) into it. Differs: 0114-hird: career row 1912-1914 Bolton Church ads Club, Bolton Parish Church, Horwich R...
+- [ ] keep in `0121-simms-2` (South Shields, p808); combine `0121-simms` (Luton Town, p489) into it. Differs: 0121-simms: career row 1909-1911 South Shields Adelaide, Murton Colliery Welfare / 1909...; the biographies differ too
+- [ ] keep in `0122-elvey` (Arsenal, p49); combine `0122-elvey-2` (Bolton Wanderers, p99) into it. Differs: 0122-elvey-2: 4 career rows in one, 3 in the other
+- [ ] keep in `0134-douglas-2` (Leicester City, p459); combine `0134-douglas` (Burnley, p157), `0134-douglas-3` (Oldham Ath, p645) into it. Differs: 0134-douglas-3: 9 career rows in one, 6 in the other; 0134-douglas: 9 career rows in one, 4 in the other; the biographies differ too
+- [ ] keep in `0135-currie-2` (Wigan, p956); combine `0135-currie` (Leicester City, p458) into it. Differs: 0135-currie: 3 career rows in one, 4 in the other; the biographies differ too
+- [ ] keep in `0138-hart` (Airdrie, p26); combine `0138-hart-2` (Everton, p307) into it. Differs: 0138-hart-2: 4 career rows in one, 3 in the other; the biographies differ too
+- [ ] keep in `0139-watson` (Airdrie, p26a); combine `0139-watson-2` (Bradford City, p110) into it. Differs: 0139-watson-2: 4 career rows in one, 3 in the other
+- [ ] keep in `0149-stevens-2` (Hull City, p429); combine `0149-stevens` (Coventry City, p239) into it. Differs: 0149-stevens: career row 1923-1925 Dudley Bean x2, Litchfield City / 1923-1925 Dudley B...
+- [ ] keep in `0150-mercer-2` (Sheffield United, p786); combine `0150-mercer` (Hull City, p429) into it. Differs: 0150-mercer: 1913-1921 Hull C: goals 26 / 27; the biographies differ too
+- [ ] keep in `0152-morrall` (Grimsby Town, p344); combine `0152-morrall-2` (Hull City, p429) into it. Differs: 0152-morrall-2: 4 career rows in one, 3 in the other
+- [ ] keep in `0158-mcbain-2` (Everton, p308); combine `0158-mcbain` (Ayr Utd, p46a), `0158-mcbain-3` (Manchester Utd, p539) into it. Differs: 0158-mcbain-3: 10 career rows in one, 9 in the other; 0158-mcbain: 10 career rows in one, 8 in the other; the biographies differ too
+- [ ] keep in `0160-richardson-2` (Millwall, p560); combine `0160-richardson` (Ayr Utd, p44) into it. Differs: 0160-richardson: 7 career rows in one, 8 in the other; the biographies differ too
+- [ ] keep in `0163-mcdougall-2` (Falkirk, p321); combine `0163-mcdougall` (Ayr Utd, p46a) into it. Differs: 0163-mcdougall: 5 career rows in one, 4 in the other; the biographies differ too
+- [ ] keep in `0165-doran-2` (Manchester City, p526); combine `0165-doran` (Brighton & Hove, p125) into it. Differs: 0165-doran: career row 1911-1919 Newcastle St Wilfred's, Gillingham, Gravesend, Pontypr...; the biographies differ too
+- [ ] keep in `0170-stringfellow-2` (Portsmouth, p691); combine `0170-stringfellow` (Hearts, p358) into it. Differs: 0170-stringfellow: 8 career rows in one, 9 in the other; the biographies differ too
+- [ ] keep in `0172-armstrong` (Norwich City, p613); combine `0172-armstrong-2` (Portsmouth, p691), `0172-armstrong-3` (Sheffield Wednesday, p798) into it. Differs: 0172-armstrong-2: career row 1911-1912 Hedgefield, Scotswood / 1911-1912 Hedgfield, Sco...
+- [ ] keep in `0173-amos-2` (Millwall, p559); combine `0173-amos` (Brentford, p117) into it. Differs: 0173-amos: career row 1920-1922 Brentford / 1913-1922 Brentford; the biographies differ too
+- [ ] keep in `0183-gilchrist-2` (Preston North End, p700); combine `0183-gilchrist` (Glasgow Celtic, p254) into it. Differs: 0183-gilchrist: 11 career rows in one, 8 in the other; the biographies differ too
+- [ ] keep in `0187-hillhouse` (Albion Rovers, p31); combine `0187-hillhouse-2` (Third Lanark, p883) into it. Differs: 0187-hillhouse-2: 6 career rows in one, 4 in the other
+- [ ] keep in `0191-troup-2` (Everton, p311a); combine `0191-troup` (Dundee, p295) into it. Differs: 0191-troup: 5 career rows in one, 7 in the other
+- [ ] keep in `0192-gibbon-2` (Luton Town, p489); combine `0192-gibbon` (Dundee, p295) into it. Differs: 0192-gibbon: 5 career rows in one, 6 in the other
+- [ ] keep in `0221-lavery` (Port Vale, p681); combine `0221-lavery-2` (St Mirren, p778) into it. Differs: 0221-lavery-2: 13 career rows in one, 14 in the other
+- [ ] keep in `0225-hugall-2` (Hamilton Acc, p351); combine `0225-hugall` (Clapton Orient, p225) into it. Differs: 0225-hugall: 5 career rows in one, 4 in the other; the biographies differ too
+- [ ] keep in `0231-wall` (Hamilton Acc, p351); combine `0231-wall-2` (Oldham Ath, p646), `0231-wall-3` (Rochdale, p758) into it. Differs: 0231-wall-2: 7 career rows in one, 8 in the other; the biographies differ too
+- [ ] keep in `0232-taylor-2` (Oldham Ath, p647); combine `0232-taylor` (Huddersfield Town, p422) into it. Differs: 0232-taylor: 6 career rows in one, 5 in the other; 0232-taylor: Honours
+- [ ] keep in `0234-heathcote-2` (Notts County, p627); combine `0234-heathcote` (Blackpool, p91) into it. Differs: 0234-heathcote: 8 career rows in one, 6 in the other; the biographies differ too
+- [ ] keep in `0245-gould-2` (Glasgow Rangers, p750); combine `0245-gould` (Queens Park, p708) into it. Differs: 0245-gould: career row 1919-1921 Queens Park / 1919-1920 Queens Park; the biographies differ too
+- [ ] keep in `0246-dickson` (Hamilton Acc, p351); combine `0246-dickson-2` (Queens Park, p708) into it. Differs: 0246-dickson-2: career row 1918-1921 QPR (Scot) / 1918-1921 Queens Park; the biographies differ too
+- [ ] keep in `0251-jones-2` (West Bromwich Albion, p928); combine `0251-jones` (Swansea Town, p771) into it. Differs: 0251-jones: 1920-1922 Swansea T: apps 74 / 78; 0251-jones: Representative; the biographies differ too
+- [ ] keep in `0252-brown` (Northampton Town, p603); combine `0252-brown-2` (Swansea Town, p772) into it. Differs: 0252-brown-2: 6 career rows in one, 7 in the other
+- [ ] keep in `0260-little` (Hamilton Acc, p352); combine `0260-little-2` (Motherwell, p514) into it. Differs: 0260-little-2: 6 career rows in one, 8 in the other; the biographies differ too
+- [ ] keep in `0262-cashmore-2` (Notts County, p627); combine `0262-cashmore` (Cardiff City, p181) into it. Differs: 0262-cashmore: career row 1910-1912 Sparkhill Avondale, Bromsgrove Rovers, Stourbridge ...; the biographies differ too
+- [ ] keep in `0265-morris-2` (Manchester City, p528); combine `0265-morris` (Clyde, p172) into it. Differs: 0265-morris: 8 career rows in one, 6 in the other
+- [ ] keep in `0266-quinn` (Ayr Utd, p44); combine `0266-quinn-2` (Clyde, p172) into it. Differs: 0266-quinn-2: career row 1910-1912 Nelson, Arthurlie, Chorley, Ecclesborough / 1910-191...; the biographies differ too
+- [ ] keep in `0278-walker-2` (St Mirren, p779); combine `0278-walker` (Dumbarton, p288) into it. Differs: 0278-walker: 6 career rows in one, 5 in the other
+- [ ] keep in `0279-mcdermiad` (Glasgow Rangers, p750); combine `0279-mcdermid` (Dumbarton, p288) into it. Differs: 0279-mcdermid: career row 1916-1917 Queens Park / 1916-1917 QPR (Scotland); the biographies differ too
+- [ ] keep in `0280-scott-2` (Third Lanark, p885); combine `0280-scott` (Dumbarton, p288) into it. Differs: 0280-scott: 5 career rows in one, 4 in the other
+- [ ] keep in `0282-cock` (Chelsea, p205); combine `0282-cock-2` (Everton, p311a), `0282-cock-3` (Notts County, p628) into it. Differs: 0282-cock-3: 8 career rows in one, 7 in the other; the biographies differ too
+- [ ] keep in `0286-peers` (Port Vale, p682); combine `0286-peers-2` (Wolverhampton Wanderers, p969) into it. Differs: 0286-peers-2: 5 career rows in one, 7 in the other; 0286-peers-2: Representative; the biographies differ too
+- [ ] keep in `0287-harrison-3` (Wolverhampton Wanderers, p970); combine `0287-harrison` (Manchester Utd, p538), `0287-harrison-2` (Port Vale, p682) into it. Differs: 0287-harrison-2: 6 career rows in one, 5 in the other; 0287-harrison-2: Honours; 0287-harrison: 6 career rows in one, 5 in the other; the biographies differ too
+- [ ] keep in `0292-pearson-2` (Port Vale, p683); combine `0292-pearson` (Liverpool, p479) into it. Differs: 0292-pearson: career row 1910-1911 Hebburn Colliery, Hebburn Argyle / 1910-1911 Hebburn...; the biographies differ too
+- [ ] keep in `0306-broad` (Millwall, p562); combine `0306-broad-2` (Stoke, p858) into it. Differs: 0306-broad-2: Honours
+- [ ] keep in `0307-mcalpine` (Gillingham, p336); combine `0307-mcalpine-2` (Millwall, p561) into it. Differs: 0307-mcalpine-2: 6 career rows in one, 5 in the other; the biographies differ too
+- [ ] keep in `0329-clennell` (Cardiff City, p184); combine `0329-clennell-2` (Everton, p311a) into it. Differs: 0329-clennell-2: 7 career rows in one, 9 in the other; 0329-clennell-2: Honours
+- [ ] keep in `0330-kirsopp-2` (Everton, p305); combine `0330-kirsopp` (Bury, p166) into it. Differs: 0330-kirsopp: 8 career rows in one, 7 in the other
+- [ ] keep in `0340-walker-2` (Merthyr Town, p500); combine `0340-walker` (Bristol City, p139a) into it. Differs: 0340-walker: 9 career rows in one, 8 in the other
+- [ ] keep in `0341-crompton` (Bristol Rovers, p141); combine `0341-crompton-2` (Exeter City, p313) into it. Differs: 0341-crompton-2: 6 career rows in one, 7 in the other
+- [ ] keep in `0382-wilson` (Middlesbrough, p551); combine `0382-wilson-2` (Dunfermline, p303) into it. Differs: 0382-wilson-2: 11 career rows in one, 8 in the other; the biographies differ too
+- [ ] keep in `0393-raitt-2` (Everton, p311b); combine `0393-raitt` (Dundee, p296) into it. Differs: 0393-raitt: career row 1913-1914 Buckhaven Victoria, Buckhaven Thistle / 1913-1915 Buck...
+- [ ] keep in `0400-trotter-2` (Sheffield Wednesday, p799); combine `0400-trotter` (Bury, p166) into it. Differs: 0400-trotter: career row 1918-1919 Parsons Turbine Works / 1918 Parsons Turbine Works; the biographies differ too
+- [ ] keep in `0409-harris-2` (Leeds United, p448); combine `0409-harris` (Bristol City, p135) into it. Differs: 0409-harris: 5 career rows in one, 4 in the other; the biographies differ too
+- [ ] keep in `0410-roulson-3` (Swansea Town, p772); combine `0410-roulson` (Birmingham, p76) into it. Differs: 0410-roulson: career row 1911 Cammell Laird (Merseyside) / 1910-1912 Cammell Laird (She...; the biographies differ too
+- [ ] keep in `0416-steele-2` (Huddersfield Town, p423); combine `0416-steele` (Bristol Rovers, p142) into it. Differs: 0416-steele: 5 career rows in one, 4 in the other; 0416-steele: Honours; the biographies differ too
+- [ ] keep in `0417-bethune-2` (Brentford, p118); combine `0417-bethune` (Bristol Rovers, p151) into it. Differs: 0417-bethune: 3 career rows in one, 10 in the other
+- [ ] keep in `0419-croal-2` (Fulham, p331); combine `0419-croal` (Chelsea, p208) into it. Differs: 0419-croal: 6 career rows in one, 5 in the other; the biographies differ too
+- [ ] keep in `0425-harwood` (Portsmouth, p693); combine `0425-harwood-2` (Swansea Town, p772) into it. Differs: 0425-harwood-2: career row 1908-1909 Tooting Graveney, Southend United / 1908-1919 Toot...
+- [ ] keep in `0429-utley` (Manchester City, p527); combine `0429-utley-2` (Sheffield United, p788) into it. Differs: 0429-utley-2: 4 career rows in one, 6 in the other; 0429-utley-2: Honours; the biographies differ too
+- [ ] keep in `0436-hopkin-2` (Manchester Utd, p540); combine `0436-hopkin` (Liverpool, p481) into it. Differs: 0436-hopkin: career row 1912 Darlington — Tottenham H (wartime guest) / 1912 Darlington; the biographies differ too
+- [ ] keep in `0441-harrop-2` (Sheffield United, p789); combine `0441-harrop` (Aston Villa, p11a) into it. Differs: 0441-harrop: career row 1900 Ranmoor Wesleyans / 1900-1903 Ranmoor Wesleyans; the biographies differ too
+- [ ] keep in `0456-fotheringham` (Airdrie, p26); combine `0456-fotheringham-2` (Dundee, p296) into it. Differs: 0456-fotheringham-2: 6 career rows in one, 5 in the other; the biographies differ too
+- [ ] keep in `0489-crawford-2` (Reading, p740); combine `0489-crawford` (Millwall, p562) into it. Differs: 0489-crawford: 6 career rows in one, 5 in the other; the biographies differ too
+- [ ] keep in `0490-wood` (South Shields, p809); combine `0490-woods` (Newcastle Utd, p595) into it. Differs: 0490-woods: career row 1911-1915 Norwich C* / 1911 Norwich C; the biographies differ too
+- [ ] keep in `0528-lea` (Bristol Rovers, p143); combine `0528-lea-2` (Wolverhampton Wanderers, p971) into it. Differs: 0528-lea-2: career row 1913-1922 Wolves / 1913-1922 Wolverhampton W
+- [ ] keep in `0542-langford-2` (Swindon Town, p878); combine `0542-langford` (Halifax Town, p410) into it. Differs: 0542-langford: 6 career rows in one, 5 in the other
+- [ ] keep in `0554-burkinshaw-2` (Halifax Town, p410); combine `0554-burkinshaw` (Birmingham, p77) into it. Differs: 0554-burkinshaw: 5 career rows in one, 3 in the other
+- [ ] keep in `0563-beel-2` (Merthyr Town, p501); combine `0563-beel` (Chesterfield, p214) into it. Differs: 0563-beel: 8 career rows in one, 10 in the other; the biographies differ too
+- [ ] keep in `0564-williams` (Merthyr Town, p502); combine `0564-williams-2` (Sheffield Wednesday, p798) into it. Differs: 0564-williams-2: career row 1919 Pentrebach / 1919-1920 Pentrebach; 0564-williams-2: Honours; the biographies differ too
+- [ ] keep in `0574-dickinson-2` (Sheffield Wednesday, p799); combine `0574-dickinson` (Bradford PA, p108a) into it. Differs: 0574-dickinson: 4 career rows in one, 3 in the other
+- [ ] keep in `0575-crosier` (Bradford PA, p108a); combine `0575-crozier` (Grimsby Town, p344) into it. Differs: 0575-crozier: career row 1911-1914 Middlesbrough / 1910-1914 Middlesbrough
+- [ ] keep in `0577-mclean` (Bradford PA, p104); combine `0577-mclean-2` (Dundee, p297) into it. Differs: 0577-mclean-2: 7 career rows in one, 12 in the other; the biographies differ too
+- [ ] keep in `0581-allan` (Bury, p167); combine `0581-allan-2` (Reading, p740) into it. Differs: 0581-allan-2: 4 career rows in one, 6 in the other; the biographies differ too
+- [ ] keep in `0613-wood-2` (Newport County, p572); combine `0613-wood` (Gillingham, p338) into it. Differs: 0613-wood: career row 1911-1916 Fulham / 1911-1915 
+- [ ] keep in `0617-cheetham` (Bradford City, p111); combine `0617-cheetham-2` (Hull City, p430) into it. Differs: 0617-cheetham-2: career row  Thatto Heath / 1919 Thatto Heath
+- [ ] keep in `0620-gilhooley-2` (Sunderland, p869); combine `0620-gilhooley` (Hull City, p431) into it. Differs: 0620-gilhooley: career row 1912-1914 Glencraig Celtic, G. Celtic (trial) Abercorn, Vale...; the biographies differ too
+- [ ] keep in `0622-brandon` (Bradford PA, p108); combine `0622-brandon-2` (Hull City, p431) into it. Differs: 0622-brandon-2: 7 career rows in one, 5 in the other; the biographies differ too
+- [ ] keep in `0628-howarth-2` (Leeds United, p450); combine `0628-howarth` (Bristol Rovers, p143) into it. Differs: 0628-howarth: 1913-1921 Bristol C: goals 23 / 22
+- [ ] keep in `0629-wood` (Leeds United, p452); combine `0629-wood-2` (Sheffield Wednesday, p799) into it. Differs: 0629-wood-2: career row 1919 Crook Town /  Crook Town
+- [ ] keep in `0633-bown` (Halifax Town, p411); combine `0633-bown-2` (Leicester City, p459) into it. Differs: 0633-bown-2: 5 career rows in one, 4 in the other
+- [ ] keep in `0643-whitworth-2` (Northampton Town, p607); combine `0643-whitworth` (Crystal Palace, p249) into it. Differs: 0643-whitworth: 8 career rows in one, 5 in the other
+- [ ] keep in `0646-campbell-2` (Swansea Town, p773); combine `0646-campbell` (Oldham Ath, p648) into it. Differs: 0646-campbell: career row 1919-1920 Queens Park / 1919 Queens Park
+- [ ] keep in `0651-dempster-2` (Sunderland, p870); combine `0651-dempster` (Airdrie, p26a) into it. Differs: 0651-dempster: 7 career rows in one, 8 in the other
+- [ ] keep in `0680-thorpe` (Blackburn Rovers, p85); combine `0680-thorpe-2` (Lincoln City, p466) into it. Differs: 0680-thorpe-2: 7 career rows in one, 8 in the other; the biographies differ too
+- [ ] keep in `0697-waddell-2` (Oldham Ath, p651); combine `0697-waddell` (Birmingham, p73), `0697-waddell-3` (Preston North End, p704) into it. Differs: 0697-waddell: 16 career rows in one, 9 in the other; the biographies differ too
+- [ ] keep in `0702-wood-2` (Huddersfield Town, p424); combine `0702-wood` (Blackpool, p95) into it. Differs: 0702-wood: career row 1911-1913 Hylton Colliery, Sunderland, South Shields / 1912 South...; 0702-wood: Honours; the biographies differ too
+- [ ] keep in `0704-swann-2` (Leeds United, p452); combine `0704-swann` (Huddersfield Town, p425) into it. Differs: 0704-swann: 6 career rows in one, 4 in the other; the biographies differ too
+- [ ] keep in `0708-boocock` (Bradford City, p113); combine `0708-boocock-2` (Darlington, p267) into it. Differs: 0708-boocock-2: career row 1908-1909 Sunfield Rovers / 1908 Sunfield Rovers; the biographies differ too
+- [ ] keep in `0724-harrold` (Accrington Stanley, p14); combine `0724-harrold-2` (Nottingham Forest, p639) into it. Differs: 0724-harrold-2: 6 career rows in one, 4 in the other; the biographies differ too
+- [ ] keep in `0730-pembleton` (Millwall, p564); combine `0730-pembleton-2` (Notts County, p630) into it. Differs: 0730-pembleton-2: 1922-1927 Millwall: apps 132 / 133
+- [ ] keep in `0758-walter` (Bristol Rovers, p146); combine `0758-walter-2` (Huddersfield Town, p426) into it. Differs: 0758-walter-2: career row 1914-1919 Gloucestershire Regiment, Horfield Utd / 1918-1919 ...; the biographies differ too
+- [ ] keep in `0759-palmer` (Bristol Rovers, p147); combine `0759-palmer-2` (Gillingham, p339) into it. Differs: 0759-palmer-2: 9 career rows in one, 8 in the other; the biographies differ too
+- [ ] keep in `0776-march-2` (Portsmouth, p694); combine `0776-march` (Brighton & Hove, p129) into it. Differs: 0776-march: 4 career rows in one, 2 in the other
+- [ ] keep in `0788-bailey` (Charlton, p194); combine `0788-bailey-2` (Clapton Orient, p228) into it. Differs: 0788-bailey-2: 1919-1921 West Ham Utd: apps 84 / 38; the biographies differ too
+- [ ] keep in `0790-leach-2` (Queens Park Rangers, p718); combine `0790-leach` (Aston Villa, p11b) into it. Differs: 0790-leach: 4 career rows in one, 7 in the other; the biographies differ too
+- [ ] keep in `0793-young` (Aston Villa, p11c); combine `0793-young-2` (Arsenal, p54) into it. Differs: 0793-young-2: 5 career rows in one, 4 in the other
+- [ ] keep in `0826-hawes` (South Shields, p813); combine `0826-hawes-2` (Sunderland, p872) into it. Differs: 0826-hawes-2: career row 1913-1915 CEYMS Norwich, Boulton & Paul, Norwich City (all ama...; the biographies differ too
+- [ ] keep in `0849-thompson-2` (Tranmere Rovers, p900); combine `0849-thompson` (Millwall, p566) into it. Differs: 0849-thompson: 1922-1923 Tranmere R: goals 5 / 7; the biographies differ too
+- [ ] keep in `0863-walker-2` (Newport County, p576); combine `0863-walker` (Accrington Stanley, p13) into it. Differs: 0863-walker: 7 career rows in one, 4 in the other; the biographies differ too
+- [ ] keep in `0866-lythgoe-2` (Newport County, p571); combine `0866-lythgoe` (Manchester City, p520), `0866-lythgoe-3` (Norwich City, p618) into it. Differs: 0866-lythgoe-3: career row 1911-1912 Newbury FC, Walkden Central / 1911-1912 Newbury FC...; 0866-lythgoe: career row 1911-1912 Newbury FC, Walkden Central /  Newbury, Walkden Central
+- [ ] keep in `0867-devlin-2` (Newport County, p577); combine `0867-devlin` (Exeter City, p315) into it. Differs: 0867-devlin: 5 career rows in one, 4 in the other; the biographies differ too
+- [ ] keep in `0874-moore-2` (Leeds United, p451); combine `0874-moore` (Brighton & Hove, p130) into it. Differs: 0874-moore: 9 career rows in one, 7 in the other; the biographies differ too
+- [ ] keep in `0881-toms-2` (Oldham Ath, p652); combine `0881-toms` (Coventry City, p241) into it. Differs: 0881-toms: 1922-1923 Coventry C: note Eccles Utd, CWS Margarine Works. / Eccles Utd, & ...
+- [ ] keep in `0899-read-2` (Reading, p743); combine `0899-read` (Queens Park Rangers, p718) into it. Differs: 0899-read: 6 career rows in one, 5 in the other; 0899-read: Representative; the biographies differ too
+- [ ] keep in `0900-faulkner-2` (South Shields, p810); combine `0900-faulkner` (Queens Park Rangers, p719) into it. Differs: 0900-faulkner: 8 career rows in one, 9 in the other
+- [ ] keep in `0905-o-brien` (Leicester City, p463); combine `0905-o-brien-2` (Queens Park Rangers, p721) into it. Differs: 0905-o-brien-2: 10 career rows in one, 15 in the other; 0905-o-brien-2: Honours; the biographies differ too
+- [ ] keep in `0930-myers-2` (Northampton Town, p608); combine `0930-myers` (Aberdare, p36a) into it. Differs: 0930-myers: 9 career rows in one, 11 in the other
+- [ ] keep in `0969-poulton` (Bristol City, p137); combine `0969-poulton-2` (Middlesbrough, p555) into it. Differs: 0969-poulton-2: 6 career rows in one, 7 in the other; the biographies differ too
+- [ ] keep in `1091-wilson-2` (Tottenham Hotspur, p898); combine `1091-wilson` (Huddersfield Town, p426) into it. Differs: 1091-wilson: 6 career rows in one, 5 in the other; 1091-wilson: Honours
+- [ ] keep in `1369-duncan` (Leicester City, p464); combine `0216-duncan` (Leicester City, p458), `0216-duncan-2` (Raith Rovers, p726) into it. Differs: 0216-duncan: 3 career rows in one, 4 in the other
+- [ ] keep in `1423-wallace-2` (Motherwell, p517); combine `1423-wallace` (Clydebank, p176) into it. Differs: 1423-wallace: 3 career rows in one, 2 in the other
+- [ ] keep in `1902-getgood` (Southampton, p824); combine `1902-getgood-2` (Wolverhampton Wanderers, p975) into it. Differs: 1902-getgood-2: 12 career rows in one, 13 in the other; the biographies differ too
+
+</details>
+<!-- end generated -->
 
 ## International record in the Biography
 
@@ -184,20 +345,8 @@ Card numbers given to players with different names (42). Usually a typo in the n
 ## Career rows to check (generated)
 
 <!-- generated: career -->
-Career tables with biography text in a row (12), or a card header read as a career row. Move the text to the biography, or rewrite the row from the .pub page.
+Career tables with biography text in a row (0), or a card header read as a career row. Move the text to the biography, or rewrite the row from the .pub page.
 
-- [ ] `0044-wren-2` (Notts County, p625): 1919-1922 row: biography text in the table
-- [ ] `0141-skiller` (Swindon Town, p875): 1920-1922 row: biography text in the table
-- [ ] `0245-gould-2` (Glasgow Rangers, p750): 1921-1924 row: biography text in the table
-- [ ] `0762-lennon` (Luton Town, p490): 1919-1920 row: biography text in the table
-- [ ] `0763-tirrell` (Luton Town, p490): 1920-1924 row: biography text in the table
-- [ ] `1147-brown` (Raith Rovers, p728): 1924-1925 row: biography text in the table
-- [ ] `1328-darvill` (Ilford, p438): 1924-1925 row: biography text in the table
-- [ ] `1536-watson` (Huddersfield Town, p427): 1911-1927 row: biography text in the table
-- [ ] `1732-clark` (Southampton, p822): 1920-1922 row: biography text in the table
-- [ ] `1797-chatton` (Dumbarton, p290): 1924-1925 row: biography text in the table
-- [ ] `1836-gatland` (Ilford, p438): 1922 row: biography text in the table
-- [ ] `1862-howson` (Nelson, p587): 1922-1923 row: biography text in the table
 <!-- end generated -->
 
 ## Sources to trace (generated)
@@ -217,18 +366,15 @@ Cards with a missing detail. Often the book simply has none; check the .pub page
 
 </details>
 
-<details><summary>no career rows (86)</summary>
+<details><summary>no career rows (80)</summary>
 
-- [ ] `0004-hardy-2` (Nottingham Forest, p634)
 - [ ] `0135-anderson` (Clyde, p173c)
 - [ ] `0146-harbridge` (Charlton, p195)
 - [ ] `0167-spencer` (Brighton & Hove, p132a)
 - [ ] `0254-neish` (Clydebank, p176)
-- [ ] `0258-hall-3` (Millwall, p560)
 - [ ] `0268-thomson` (Clyde, p173b)
 - [ ] `0277-mackie` (Dumbarton, p288)
 - [ ] `0282-cock-2` (Everton, p311a)
-- [ ] `0304-smith-2` (Swansea Town, p772)
 - [ ] `0318-collins` (Newport County, p573)
 - [ ] `0319-mann` (Newport County, p573)
 - [ ] `0430-feebury` (Crystal Palace, p252a)
@@ -236,10 +382,7 @@ Cards with a missing detail. Often the book simply has none; check the .pub page
 - [ ] `0438-walker` (Aston Villa, p7)
 - [ ] `0676-kirton` (Aston Villa, p9)
 - [ ] `0695-woodhouse` (Preston North End, p702)
-- [ ] `0743-mcintyre-2` (Sheffield Wednesday, p800)
-- [ ] `0797-clarkson-2` (Rotherham County, p766)
 - [ ] `0799-paterson` (Derby Co, p275)
-- [ ] `0854-edge-2` (Exeter City, p314)
 - [ ] `0959-nicholas` (Corinthians, p231)
 - [ ] `0960-butcher` (Corinthians, p236)
 - [ ] `0963-morrison` (Corinthians, p231)
