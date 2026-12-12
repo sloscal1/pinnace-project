@@ -1,8 +1,8 @@
 ---
 uid: 1753
 number: 76
-name: Warnsford 'Warney' Cresswell
-full_name: Warnsford Cresswell
+name: Warneford 'Warney' Cresswell
+full_name: Warneford Cresswell
 nickname: Warney
 surname: Cresswell
 name_note: 
@@ -10,7 +10,7 @@ team: south-shields
 position: Full Back
 height: 5'10"
 born: 5th November 1897, South Shields, Co Durham, England
-died: 20th October 1978, South Shields, Co Durham, England
+died: 20th October 1973, South Shields, Co Durham, England
 image: card-0076-cresswell.jpg
 source_page: 807
 see_page: 

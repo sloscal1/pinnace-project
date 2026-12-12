@@ -1,8 +1,8 @@
 ---
 uid: 1894
 number: 653
-name: John William 'Joe' Kasher
-full_name: John William Kasher
+name: Joseph William Robinson 'Joe' Kasher
+full_name: Joseph William Robinson Kasher
 nickname: Joe
 surname: Kasher
 name_note: 

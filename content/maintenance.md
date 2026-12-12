@@ -11,7 +11,6 @@ anywhere outside the generated sections.
 
 ## Needs a decision
 
-- [x] p342 `1399-morgan`: the name line is a research note ("Although H. Morgan was probably a Grimsby player, research has found no trace..."). The player is presumably H. Morgan; set the name. Done: named H. Morgan; the note is the card's biography.
 - [ ] p285 `1877-three`: "A card anomaly in terms of identification. This image could be one of three." Decide what the card page should say.
 - [ ] p958 `1174-`: a heading with no text. The scan reads "A. H. Collins".
 - [ ] p964, p965 (Woking): cards with a name and empty birth/death lines only (`1424-shaw`, `2428-crane`).
@@ -19,35 +18,38 @@ anywhere outside the generated sections.
 - [ ] p432 `0625-lodge`: listed as Lodge, but the scan reads "J. Barrass" with 625 printed on it.
 - [ ] p236 `2318-green`: listed as "F.N.E. Green", but the scan reads "F. N. S. Creek".
 - [ ] p761 `2057-foweather`: given 2057, the same as `2057-short`; Foweather's scan shows 1763.
-- [x] p344: Thomas 'Tommy' Talks has a biography but no "Card" heading, so he is not a card yet. His text is at the end of `0941-smith`; his scan is with the Grimsby Town photos. Done: card `0942-talks`.
-- [ ] p303: Andrew Nesbit Wilson's biography has no "Card" heading either. His scan shows card 382 with Dunfermline on the front, so he is `0382-wilson-2`, a second version of `0382-wilson` (Middlesbrough, p551). Check the two biographies against each other: they differ in places (e.g. his son's details).
 - [ ] p67, p183, p186, p189, p210, p856: one more card scan than cards. The extra scan is with the team's photos; it may be a second version of one of the cards. (p592 done: the J. FINLAY spelling of 889 is `0889-finlay-2`.)
 - [ ] p822 `1732-clark`: the Biography starts mid-sentence ("1911/12 on their books without making the first eleven..."). The Publisher page starts the same way, and the opening is not on the pages either side (821, 823) or anywhere else in the book, so it was lost in the original. It probably said he joined Hull City in 1911.
-- [x] p56a `1147-brown`: the 1915-1924 career row (181 apps) had no club. Done: Raith R, as the Biography says.
+- [ ] `0266-quinn` / `0266-quinn-2`: the register-based sources (Wikipedia, mufcinfo) spell the surname Quin, one n. Decide whether to follow them or the cards' Quinn.
+- [ ] `0120-graham`: the 1922 club is given as Brighton & Hove Albion, but Wikipedia and the Grecian Archive say New Brighton. Check the .pub page.
 - [ ] p144 (Bristol Rovers): a page about 'Tancy' Lea's 1921 Cup Final shirt and programme, shown as team photos and a note. It could become a feature.
 - [ ] Copyright: confirm the statement in `COPYRIGHT.md` with Michael Postles.
 - [ ] Wikipedia credit: many card biographies are adapted from Wikipedia without naming the article. CC BY-SA asks for credit, so add a source footnote linking the article (as the features have) when checking each card.
 - [ ] Unidentified players: the compiler could not trace these and they are notes on the team page. Where the page gives card numbers (p236, p281) they are also name-only cards. p220 Civil Service, p224 Clapton, p236 Corinthians, p281 Dulwich Hamlet, p658 Oxford City, p906 Tufnell Park, p948 West Norwood, p980 Wycombe Wanderers.
 - [ ] Unidentified players have numbered cards: the scans on those team pages show card numbers (on Civil Service, numbers in the 2390s and 2400s) and some names differ from the typed list (scan "A. E. Batchelor", typed "A.E.Butcher"; "F. J. Hayns" / "F.J. Haynes"). Decide whether they should be name-only cards on the checklist, as on p236 and p281. On p220, C.W. Harbridge is now card `0146-harbridge-3`, the Civil Service version of card 146.
+- [x] p342 `1399-morgan`: the name line is a research note ("Although H. Morgan was probably a Grimsby player, research has found no trace..."). The player is presumably H. Morgan; set the name. Done: named H. Morgan; the note is the card's biography.
+- [x] p344: Thomas 'Tommy' Talks has a biography but no "Card" heading, so he is not a card yet. His text is at the end of `0941-smith`; his scan is with the Grimsby Town photos. Done: card `0942-talks`.
+- [x] p303: Andrew Nesbit Wilson's biography has no "Card" heading either. His scan shows card 382 with Dunfermline on the front, so he is `0382-wilson-2`, a second version of `0382-wilson` (Middlesbrough, p551). Check the two biographies against each other: they differ in places (e.g. his son's details). Done: the card exists; combining the two is tracked under "Same player, details to combine".
+- [x] p56a `1147-brown`: the 1915-1924 career row (181 apps) had no club. Done: Raith R, as the Biography says.
 
 ## Same player, names disagree
 
 Cards that are clearly one person but spell the name differently. The fuller name has already been copied across wherever the cards agreed; these need someone to choose, so nothing was changed.
 
-- [ ] `0076-cresswell` / `0076-cresswell-2`: Warnsford or Warneford.
-- [ ] `0098-mccrae` / `0098-mccrae-2`: James Clark Fulton or James Fulton Clark.
-- [ ] `0120-graham` / `0120-graham-2`: Joseph/John Gilpin or Joseph Gilpin.
-- [ ] `0172-armstrong` / `0172-armstrong-2` / `0172-armstrong-3`: Williams or William.
-- [ ] `0245-gould` / `0245-gould-2`: William Ross or William Rose.
-- [ ] `0266-quinn` / `0266-quinn-2`: "Wiliam John Joseph" or John Joseph.
-- [ ] `0382-wilson` / `0382-wilson-2`: Nisbet or Nesbit.
-- [ ] `0534-robson` / `0534-robson-2`: Edward 'Ned' or Ernest 'Ed'.
-- [ ] `0565-jennings` / `0565-jennings-2`: 'Billy' or 'Bill'.
-- [ ] `0639-kasher` / `0653-kasher`: Joseph William Robinson or John William.
-- [ ] `0759-palmer` / `0759-palmer-2`: 'Billy' or 'Bill'.
-- [ ] `0826-hawes` / `0826-hawes-2`: Albert Robert or Arthur Robert.
-- [ ] `0892-paton` / `0892-paton-2`: Henry or Harold D.
-- [ ] `0905-o-brien` / `0905-o-brien-2`: Terrance or Terence.
+- [ ] `0245-gould` / `0245-gould-2`: William Ross or William Rose. No source found for either; the cards also disagree on his birth year (1899 or 1892). Needs his Ayr birth entry (ScotlandsPeople).
+- [ ] `0892-paton` / `0892-paton-2`: Henry or Harold D. Sources give only "Harry D. Paton" / "H.D. Paton" (London Hearts, Newcastle United Mad), so the D is likely right but Henry or Harold needs his 1897 Larkhall birth entry (ScotlandsPeople).
+- [x] `0076-cresswell` / `0076-cresswell-2`: Warnsford or Warneford. Done: Warneford (Wikipedia, Everton Heritage Society); death year set to 1973 on both, as every source gives.
+- [x] `0098-mccrae` / `0098-mccrae-2`: James Clark Fulton or James Fulton Clark. Done: James Clark Fulton (Wikipedia, mufcinfo).
+- [x] `0120-graham` / `0120-graham-2`: Joseph/John Gilpin or Joseph Gilpin. Done: Joseph Gilpin (Wikipedia, Exeter City's Grecian Archive).
+- [x] `0172-armstrong` / `0172-armstrong-2` / `0172-armstrong-3`: Williams or William. Done: Williams (Wikipedia, citing Canary Citizens); no source has William.
+- [x] `0266-quinn` / `0266-quinn-2`: "Wiliam John Joseph" or John Joseph. Done: John Joseph 'Jack' (Wikipedia, from the Scottish registers; mufcinfo). No source has William.
+- [x] `0382-wilson` / `0382-wilson-2`: Nisbet or Nesbit. Done: Nesbit (Wikipedia, Hamilton Accies Memory Bank, London Hearts). The Scottish Football Historians Group has Nisbet; only the birth register would settle it.
+- [x] `0534-robson` / `0534-robson-2`: Edward 'Ned' or Ernest 'Ed'. Done: Edward 'Ned' (Wikipedia has Edward Riddell, as "Ed Robson"; a Portsmouth profile has "sometimes known as Ned"). No source has Ernest.
+- [x] `0565-jennings` / `0565-jennings-2`: 'Billy' or 'Bill'. Done: 'Bill' (Hatters Heritage, OzWhite's Leeds history).
+- [x] `0639-kasher` / `0653-kasher`: Joseph William Robinson or John William. Done: Joseph William Robinson (Wikipedia, citing the Encyclopaedia of Stoke City; 1911 census has Joseph William).
+- [x] `0759-palmer` / `0759-palmer-2`: 'Billy' or 'Bill'. Done: 'Billy' (Wikipedia). Everton's encyclopedia has 'Bill', so either is defensible. Wikipedia gives his death as 1955, not April 1958; not changed.
+- [x] `0826-hawes` / `0826-hawes-2`: Albert Robert or Arthur Robert. Done: Arthur Robert (Wikipedia, worldfootball, vintagefootballers); 'Tricky', from the book's biography, on both.
+- [x] `0905-o-brien` / `0905-o-brien-2`: Terrance or Terence. Done: Terence (NI Football blog; the usual spelling). Wikipedia has Terrance.
 
 ## Same player, details to combine (generated)
 
@@ -208,91 +210,6 @@ e.g. `same_player: 0044-wren-2`. The item disappears from the list once the card
 </details>
 <!-- end generated -->
 
-## International record in the Biography
-
-These cards had no Representative section; their international appearances were paragraphs of the Biography instead (the paragraph numbers counted from the top of the Biography). The lines have been moved into a `## Representative` section, wording unchanged. Where a paragraph ran on into other facts, only the international part moved (`0002-ducat`, `0030-barton`, `0287-harrison`, `0305-fort`, `0412-crosbie`, `1338-archibald`). Found by searching the wording, so other cards may still have the same problem.
-
-- [x] `0002-ducat`: paragraphs 1, 2. "England 1910 to 1920 6 apps 1 goal, First cap v Ireland February 12th 1-1 draw Solitude…"
-- [x] `0004-hardy`: paragraphs 1, 3. "England 1907 to 1920 21 apps 0 goals. All whilst with Aston Villa or Liverpool"
-- [x] `0010-vizard`: paragraph 1. "Wales 1911-1926, 22 apps 1 goal"
-- [x] `0030-barton`: paragraphs 1, 2. "England 1921-1924, 7 apps the first v Belgium a friendly 21st May 1921 2-0 win in Belgium"
-- [x] `0038-morris`: paragraph 1. "England, two appearances, no goals, the first v Scotland 5-4 win, Hillsborough Sheffield,…"
-- [x] `0039-pennington`: paragraphs 1, 2. "England 1907-1920 twenty five appearances no goals. The first v Wales, 1-1 draw, 18th May…"
-- [x] `0041-wedlock`: paragraph 1. "England 26 apps 2 goals first v Ireland 16th February 1907 Home Championship 1-0 win at…"
-- [x] `0065-scattergood`: paragraph 1. "England 1 app 0 goals v Wales 17th March 1913 4-3 win Home Championship at Ashton Gate,…"
-- [x] `0073-smith`: paragraph 7. "Last appearance December 9th 1931, at Highbury, London, friendly v Spain a 7-1 win, Smith…"
-- [x] `0078-smith`: paragraph 1. "England 2 appearance 1921-22, the first v Scotland 9th April 1921 3-0 defeat, Hampden…"
-- [x] `0079-bliss`: paragraph 1. "England 1 appearance v Scotland on 9 April 1921 a 3-0 defeat at Hampden Park, Glasgow, in…"
-- [x] `0094-jones`: paragraph 1. "England 1 appearance, 10h may 1923 v France, in Paris, a friendly winning 4-1. 1924…"
-- [x] `0099-puddefoot-2`: paragraph 1. "England 1925-1926 two appearances the first October 24th 1925 v Ireland 0-0 draw Windsor…"
-- [x] `0100-hufton`: paragraphs 1, 2. "England 1923-1929, six appearances the first November 1st 1923 v Belgium, 2-2 draw, a…"
-- [x] `0178-morton`: paragraphs 1, 2. "Scotland 1920-1933 35 apps 5 goals (Includes Wartime 4 apps I goal)"
-- [x] `0189-thomson`: paragraph 2. "Scotland 1 appearance v Wales 1-1 draw, 26th February, 1920, Ninian Park, Cardiff, Wales."
-- [x] `0191-troup-2`: paragraph 2. "1920 to 1926 Scotland 5 appearances"
-- [x] `0197-campbell`: paragraph 1. "Scotland 8 full caps 1920-1922, 1 wartime appearance and 1 Scottish XI appearance 1921."
-- [x] `0232-taylor-2`: paragraph 1. "England 8 appearances1922-1926 the first 21st October 1922 v Ireland at The Hawthorns…"
-- [x] `0287-harrison`: paragraph 1. "England representative team 2 appearances (no details) Honours: Wolverhampton Wanderers…"
-- [x] `0288-brooks`: paragraph 1. "England 1919 0ne appearance v Wales 11th October 1919 2-1 defeat Ninian Park Wales. This…"
-- [x] `0290-longworth`: paragraph 5. "England: (1920–1923) 5 caps (Ephraim also captained his country, the first Liverpool…"
-- [x] `0305-fort`: paragraph 1. "England, one appearance, 21st May 1921, a friendly v Belgium 2-0 win in Brussels Jack…"
-- [x] `0331-downs`: paragraph 1. "England, 1 appearance 23rd October 1920 v Ireland, 2-0 win at Roker Park Sunderland in…"
-- [x] `0403-seed`: paragraph 1. "England 1921-1925. 5 appearances the first 21st May v Belgium, a friendly, 2-0 win in…"
-- [x] `0405-clay`: paragraph 1. "England 1920-1922, four appearances the first v Wales 2-1 defeat Highbury London his…"
-- [x] `0412-crosbie`: paragraph 1. "Scotland 1920-1922 two appearances v Wales1920 and England 1922. Victory International v…"
-- [x] `0435-chedgzoy`: paragraph 2. "England 8 apps 0 goals 1920-1924 first v Wales 15th March 1920 2-1 defeat home…"
-- [x] `0438-walker`: paragraphs 2, 3, 4. "England 1920-1932 18 apps 9 goals."
-- [x] `0440-barson`: paragraph 1. "England 1 app v Wales March 15th 1920 2-1 defeat at Highbury London."
-- [x] `0454-martin`: paragraph 1. "England two appearance the first 14th February 1914 v Ireland Ayresome Park…"
-- [x] `0481-smith`: paragraph 1. "England 1919-1922 two appearances the first, v Ireland 25th October 1919, 1-1 draw at…"
-- [x] `0564-williams`: paragraph 7. "First appearance 12th February 1921 v Scotland a 2-1 defeat at Aberdeen and the last on…"
-- [x] `0576-turnbull`: paragraph 1. "England 1919, one appearance v Ireland, 25th October 1919, 1-1 draw at Windsor Park,…"
-- [x] `0577-mclean-2`: paragraph 1. "Scotland 2 appearances 1912 full squad v England, 1918 wartime International Home Scots v…"
-- [x] `0579-mccandless`: paragraph 1. "Ireland 5 apps, first 13th April 1912 v Wales Home Championship a 3-2 defeat at Ninian…"
-- [x] `0588-bedford`: paragraph 1. "England 2 apps 1 goal 1923-1924 first appearance, a friendly v Sweden 21st May 1923 4-2…"
-- [x] `0597-wainscoat`: paragraph 1. "England, one appearance 13th April 1929 v Scotland, Hampden Park, 1-0 defeat."
-- [x] `0642-pease`: paragraph 1. "England 1927 1 appearance, British Home Championship, 12th February 1927, 3-3 draw, v…"
-- [x] `0656-moore`: paragraphs 1, 2. "England 1 appearance 2 goals, 24th May 1923, a friendly v Sweden in Stockholme, 3-1 win."
-- [x] `0660-tresadern`: paragraph 1. "England 1923, two appearances the first, Home Championship v Scotland 14th April 1923,…"
-- [x] `0663-bishop`: paragraph 1. "England 4 appearances 1 goal. The first v 2nd April 1927 v Scotland, Hampden Park,…"
-- [x] `0675-moss`: paragraphs 2, 3. "England 1921 to 1924 5 apps 0 goals First app v Ireland 22nd October 1921 1-1 draw…"
-- [x] `0676-kirton`: paragraph 5. "England 1 app 1 goal Home Internation fixture v Ireland October 1921 at Windsor Park…"
-- [x] `0677-dorrell`: paragraphs 1, 2, 3. "England 1924-1925 4 apps 1 goal"
-- [x] `0678-sewell`: paragraph 1. "England one appearance v Wales 3rd March 1924 a 2-1 defeat at Ewood Park, Blackburn, in…"
-- [x] `0687-mosscrop`: paragraph 1. "England 2 apps the first 16th March 1914 v Wales 2-0 win Home Championships the last 4th…"
-- [x] `0693-mordue`: paragraph 1. "England 1912-1913 first appearance 10th February 1912 v Ireland at Dalymount Park Dublin,…"
-- [x] `0712-hibbert`: paragraph 1. "England 1 app v Scotland 2nd April 1910, 2-0 defeat, Home Championship at Hampden Park,…"
-- [x] `0718-williams`: paragraph 1. "England 2 appearances first v Ireland 21st October 1922 2-0 win Home International…"
-- [x] `0791-stephenson`: paragraphs 1, 2. "England 1928 to 1931 3 apps 2 goals first 17th march 1928 a friendly v France, in Paris,…"
-- [x] `0834-alderson`: paragraph 1. "England 1 appearance, a friendly, v France a 4-1 win in Paris, 10th May 1923"
-- [x] `0899-read-2`: paragraph 1. "England 1 appearance, 21st may 1921, friendly v Belgium , 2-0 win in Brussels"
-- [x] `0899-read`: paragraph 1. "England 1 appearance 21st May 1921, friendly v Belgium 2-0 win in Brussels."
-- [x] `0938-jones`: paragraph 1. "Wales 20 apps 6 goals ( Jones is sporting one of his caps in the image)"
-- [x] `1082-rutherford`: paragraphs 1, 2. "England 11 apps 3 goals the first, 9th april 1904, v Scotland in Glasgow, Home…"
-- [x] `1095-lucas`: paragraph 1. "England 3 appearances the first 22nd October1921 v Ireland 1-1 draw Windsor Park Belfast.…"
-- [x] `1114-blackburn`: paragraph 1. "England - One appearance, 17th May 1924, v France, a 3-1 friendley win, in Paris."
-- [x] `1115-york`: paragraph 1. "England 1922-1926, 2 appearances both 1–0 defeats to Scotland in April 1922 and April…"
-- [x] `1299-thomson`: paragraph 1. "Scotland, one appearance v Wales 1920"
-- [x] `1336-meiklejohn`: paragraph 1. "Scotland 1922-1933, 15 appearances, 3 goals. 1921-1932 Scottish League XI 6 appearances,…"
-- [x] `1338-archibald`: paragraph 1. "Scotland, 1921 to 1932 8 appearances, 1 goal. 1919-1933 Scottish League XI 12…"
-- [x] `1471-bradford`: paragraph 1. "England 1923-1930 first game v Ireland 20th October 1923 2-1 defeat Windsor Park Belfast…"
-- [x] `1476-emerson`: paragraph 1. "Ireland 11 apps one goal between 1913 and 1923"
-- [x] `1483-healless`: paragraph 1. "England 1924-1928 2 appearances, first v Ireland 22nd October 1924 Home Championship, 3-1…"
-- [x] `1489-magee`: paragraph 1. "England 1923-1925 five appearances the first v Wales2-2 draw Ninian Park, Cardiff, 5th…"
-- [x] `1502-peacock`: paragraph 1. "England 3 apps first v France, Paris, 9th May 1929, 4-1 win. His last may 15th 1929 Spain…"
-- [x] `1504-jennings`: paragraph 1. "Wales : 1914-1928 11 apps 0 goals"
-- [x] `1609-godding`: paragraph 1. "Wales, 1923 two appearances. He played his first match on 17 March 1923 against Scotland…"
-- [x] `1634-bryant`: paragraph 1. "England 1 appearance 21st May 1923 v France 3-2 win, a friendly played in Paris, France."
-- [x] `1635-gibbins`: paragraph 2. "England 2 apps 3 goals first v France a friendly in Paris 17th may 1924 the last v France…"
-- [x] `1685-kirkland`: paragraph 1. "Ireland one appearance v Italy 1927."
-- [x] `1690-bullock`: paragraph 1. "England 1923 first app v Belgium 19th March 1923 6-1 win a friendly Highbury London, his…"
-- [x] `1706-nelis`: paragraph 2. "Northern Ireland, 1 appearance, v England 21st October 1922 at The Hawthorns West…"
-- [x] `1715-spence`: paragraph 11. "England : 2 Appearances, the first v Belgium 24th May 1926, a friendley, in Antwerp, a…"
-- [x] `1735-elkes`: paragraph 11. "England : 2 appearances no goals the first 4th April 1925 v Scotland, Hampden Park a 2-0…"
-- [x] `1749-mort`: paragraph 1. "England 1924-1926 3 apps 0 goals first app 3 march 1924 v Wales Ewood Park Blackburn 2-1…"
-- [x] `1932-nuttall`: paragraph 1. "England 3 apps 0 goals, first v Ireland 22nd October 1927 Home Championship a 2-0 win…"
-- [x] `2147-ruffell`: paragraph 2. "1926-1929 England, 6 appearances the first 17th April 1926 v Scotland 1-0 defeat Old…"
-- [x] `2195-hine`: paragraph 1. "England 6 appearances 1928-1931 the first v Ireland 22nd October 1928, 2-1 win at…"
-
 ## Card numbers given to different players (generated)
 
 <!-- generated: conflicts -->
@@ -340,20 +257,6 @@ Card numbers given to players with different names (42). Usually a typo in the n
 - [ ] **2052**: `2052-harris` (Rotherham County, p768), `2052-emmett` (Rotherham County, p769)
 - [ ] **2057**: `2057-foweather` (Rochdale, p761), `2057-short` (Rochdale, p761)
 - [ ] **2437**: `2437-noble` (Leeds United, p454), `2437-sherwin` (Leeds United, p454)
-<!-- end generated -->
-
-## Career rows to check (generated)
-
-<!-- generated: career -->
-Career tables with biography text in a row (0), or a card header read as a career row. Move the text to the biography, or rewrite the row from the .pub page.
-
-<!-- end generated -->
-
-## Sources to trace (generated)
-
-<!-- generated: sources -->
-Footnotes whose source is still `TO TRACE` (0). Find the reference in the Wikipedia article the text came from and replace the source line (see the README).
-
 <!-- end generated -->
 
 ## Cards missing a detail (generated)
@@ -667,6 +570,105 @@ Cards with a missing detail. Often the book simply has none; check the .pub page
 - [ ] `2436-berry` (Woking, p967)
 
 </details>
+<!-- end generated -->
+
+## International record in the Biography
+
+These cards had no Representative section; their international appearances were paragraphs of the Biography instead (the paragraph numbers counted from the top of the Biography). The lines have been moved into a `## Representative` section, wording unchanged. Where a paragraph ran on into other facts, only the international part moved (`0002-ducat`, `0030-barton`, `0287-harrison`, `0305-fort`, `0412-crosbie`, `1338-archibald`). Found by searching the wording, so other cards may still have the same problem.
+
+- [x] `0002-ducat`: paragraphs 1, 2. "England 1910 to 1920 6 apps 1 goal, First cap v Ireland February 12th 1-1 draw Solitude…"
+- [x] `0004-hardy`: paragraphs 1, 3. "England 1907 to 1920 21 apps 0 goals. All whilst with Aston Villa or Liverpool"
+- [x] `0010-vizard`: paragraph 1. "Wales 1911-1926, 22 apps 1 goal"
+- [x] `0030-barton`: paragraphs 1, 2. "England 1921-1924, 7 apps the first v Belgium a friendly 21st May 1921 2-0 win in Belgium"
+- [x] `0038-morris`: paragraph 1. "England, two appearances, no goals, the first v Scotland 5-4 win, Hillsborough Sheffield,…"
+- [x] `0039-pennington`: paragraphs 1, 2. "England 1907-1920 twenty five appearances no goals. The first v Wales, 1-1 draw, 18th May…"
+- [x] `0041-wedlock`: paragraph 1. "England 26 apps 2 goals first v Ireland 16th February 1907 Home Championship 1-0 win at…"
+- [x] `0065-scattergood`: paragraph 1. "England 1 app 0 goals v Wales 17th March 1913 4-3 win Home Championship at Ashton Gate,…"
+- [x] `0073-smith`: paragraph 7. "Last appearance December 9th 1931, at Highbury, London, friendly v Spain a 7-1 win, Smith…"
+- [x] `0078-smith`: paragraph 1. "England 2 appearance 1921-22, the first v Scotland 9th April 1921 3-0 defeat, Hampden…"
+- [x] `0079-bliss`: paragraph 1. "England 1 appearance v Scotland on 9 April 1921 a 3-0 defeat at Hampden Park, Glasgow, in…"
+- [x] `0094-jones`: paragraph 1. "England 1 appearance, 10h may 1923 v France, in Paris, a friendly winning 4-1. 1924…"
+- [x] `0099-puddefoot-2`: paragraph 1. "England 1925-1926 two appearances the first October 24th 1925 v Ireland 0-0 draw Windsor…"
+- [x] `0100-hufton`: paragraphs 1, 2. "England 1923-1929, six appearances the first November 1st 1923 v Belgium, 2-2 draw, a…"
+- [x] `0178-morton`: paragraphs 1, 2. "Scotland 1920-1933 35 apps 5 goals (Includes Wartime 4 apps I goal)"
+- [x] `0189-thomson`: paragraph 2. "Scotland 1 appearance v Wales 1-1 draw, 26th February, 1920, Ninian Park, Cardiff, Wales."
+- [x] `0191-troup-2`: paragraph 2. "1920 to 1926 Scotland 5 appearances"
+- [x] `0197-campbell`: paragraph 1. "Scotland 8 full caps 1920-1922, 1 wartime appearance and 1 Scottish XI appearance 1921."
+- [x] `0232-taylor-2`: paragraph 1. "England 8 appearances1922-1926 the first 21st October 1922 v Ireland at The Hawthorns…"
+- [x] `0287-harrison`: paragraph 1. "England representative team 2 appearances (no details) Honours: Wolverhampton Wanderers…"
+- [x] `0288-brooks`: paragraph 1. "England 1919 0ne appearance v Wales 11th October 1919 2-1 defeat Ninian Park Wales. This…"
+- [x] `0290-longworth`: paragraph 5. "England: (1920–1923) 5 caps (Ephraim also captained his country, the first Liverpool…"
+- [x] `0305-fort`: paragraph 1. "England, one appearance, 21st May 1921, a friendly v Belgium 2-0 win in Brussels Jack…"
+- [x] `0331-downs`: paragraph 1. "England, 1 appearance 23rd October 1920 v Ireland, 2-0 win at Roker Park Sunderland in…"
+- [x] `0403-seed`: paragraph 1. "England 1921-1925. 5 appearances the first 21st May v Belgium, a friendly, 2-0 win in…"
+- [x] `0405-clay`: paragraph 1. "England 1920-1922, four appearances the first v Wales 2-1 defeat Highbury London his…"
+- [x] `0412-crosbie`: paragraph 1. "Scotland 1920-1922 two appearances v Wales1920 and England 1922. Victory International v…"
+- [x] `0435-chedgzoy`: paragraph 2. "England 8 apps 0 goals 1920-1924 first v Wales 15th March 1920 2-1 defeat home…"
+- [x] `0438-walker`: paragraphs 2, 3, 4. "England 1920-1932 18 apps 9 goals."
+- [x] `0440-barson`: paragraph 1. "England 1 app v Wales March 15th 1920 2-1 defeat at Highbury London."
+- [x] `0454-martin`: paragraph 1. "England two appearance the first 14th February 1914 v Ireland Ayresome Park…"
+- [x] `0481-smith`: paragraph 1. "England 1919-1922 two appearances the first, v Ireland 25th October 1919, 1-1 draw at…"
+- [x] `0564-williams`: paragraph 7. "First appearance 12th February 1921 v Scotland a 2-1 defeat at Aberdeen and the last on…"
+- [x] `0576-turnbull`: paragraph 1. "England 1919, one appearance v Ireland, 25th October 1919, 1-1 draw at Windsor Park,…"
+- [x] `0577-mclean-2`: paragraph 1. "Scotland 2 appearances 1912 full squad v England, 1918 wartime International Home Scots v…"
+- [x] `0579-mccandless`: paragraph 1. "Ireland 5 apps, first 13th April 1912 v Wales Home Championship a 3-2 defeat at Ninian…"
+- [x] `0588-bedford`: paragraph 1. "England 2 apps 1 goal 1923-1924 first appearance, a friendly v Sweden 21st May 1923 4-2…"
+- [x] `0597-wainscoat`: paragraph 1. "England, one appearance 13th April 1929 v Scotland, Hampden Park, 1-0 defeat."
+- [x] `0642-pease`: paragraph 1. "England 1927 1 appearance, British Home Championship, 12th February 1927, 3-3 draw, v…"
+- [x] `0656-moore`: paragraphs 1, 2. "England 1 appearance 2 goals, 24th May 1923, a friendly v Sweden in Stockholme, 3-1 win."
+- [x] `0660-tresadern`: paragraph 1. "England 1923, two appearances the first, Home Championship v Scotland 14th April 1923,…"
+- [x] `0663-bishop`: paragraph 1. "England 4 appearances 1 goal. The first v 2nd April 1927 v Scotland, Hampden Park,…"
+- [x] `0675-moss`: paragraphs 2, 3. "England 1921 to 1924 5 apps 0 goals First app v Ireland 22nd October 1921 1-1 draw…"
+- [x] `0676-kirton`: paragraph 5. "England 1 app 1 goal Home Internation fixture v Ireland October 1921 at Windsor Park…"
+- [x] `0677-dorrell`: paragraphs 1, 2, 3. "England 1924-1925 4 apps 1 goal"
+- [x] `0678-sewell`: paragraph 1. "England one appearance v Wales 3rd March 1924 a 2-1 defeat at Ewood Park, Blackburn, in…"
+- [x] `0687-mosscrop`: paragraph 1. "England 2 apps the first 16th March 1914 v Wales 2-0 win Home Championships the last 4th…"
+- [x] `0693-mordue`: paragraph 1. "England 1912-1913 first appearance 10th February 1912 v Ireland at Dalymount Park Dublin,…"
+- [x] `0712-hibbert`: paragraph 1. "England 1 app v Scotland 2nd April 1910, 2-0 defeat, Home Championship at Hampden Park,…"
+- [x] `0718-williams`: paragraph 1. "England 2 appearances first v Ireland 21st October 1922 2-0 win Home International…"
+- [x] `0791-stephenson`: paragraphs 1, 2. "England 1928 to 1931 3 apps 2 goals first 17th march 1928 a friendly v France, in Paris,…"
+- [x] `0834-alderson`: paragraph 1. "England 1 appearance, a friendly, v France a 4-1 win in Paris, 10th May 1923"
+- [x] `0899-read-2`: paragraph 1. "England 1 appearance, 21st may 1921, friendly v Belgium , 2-0 win in Brussels"
+- [x] `0899-read`: paragraph 1. "England 1 appearance 21st May 1921, friendly v Belgium 2-0 win in Brussels."
+- [x] `0938-jones`: paragraph 1. "Wales 20 apps 6 goals ( Jones is sporting one of his caps in the image)"
+- [x] `1082-rutherford`: paragraphs 1, 2. "England 11 apps 3 goals the first, 9th april 1904, v Scotland in Glasgow, Home…"
+- [x] `1095-lucas`: paragraph 1. "England 3 appearances the first 22nd October1921 v Ireland 1-1 draw Windsor Park Belfast.…"
+- [x] `1114-blackburn`: paragraph 1. "England - One appearance, 17th May 1924, v France, a 3-1 friendley win, in Paris."
+- [x] `1115-york`: paragraph 1. "England 1922-1926, 2 appearances both 1–0 defeats to Scotland in April 1922 and April…"
+- [x] `1299-thomson`: paragraph 1. "Scotland, one appearance v Wales 1920"
+- [x] `1336-meiklejohn`: paragraph 1. "Scotland 1922-1933, 15 appearances, 3 goals. 1921-1932 Scottish League XI 6 appearances,…"
+- [x] `1338-archibald`: paragraph 1. "Scotland, 1921 to 1932 8 appearances, 1 goal. 1919-1933 Scottish League XI 12…"
+- [x] `1471-bradford`: paragraph 1. "England 1923-1930 first game v Ireland 20th October 1923 2-1 defeat Windsor Park Belfast…"
+- [x] `1476-emerson`: paragraph 1. "Ireland 11 apps one goal between 1913 and 1923"
+- [x] `1483-healless`: paragraph 1. "England 1924-1928 2 appearances, first v Ireland 22nd October 1924 Home Championship, 3-1…"
+- [x] `1489-magee`: paragraph 1. "England 1923-1925 five appearances the first v Wales2-2 draw Ninian Park, Cardiff, 5th…"
+- [x] `1502-peacock`: paragraph 1. "England 3 apps first v France, Paris, 9th May 1929, 4-1 win. His last may 15th 1929 Spain…"
+- [x] `1504-jennings`: paragraph 1. "Wales : 1914-1928 11 apps 0 goals"
+- [x] `1609-godding`: paragraph 1. "Wales, 1923 two appearances. He played his first match on 17 March 1923 against Scotland…"
+- [x] `1634-bryant`: paragraph 1. "England 1 appearance 21st May 1923 v France 3-2 win, a friendly played in Paris, France."
+- [x] `1635-gibbins`: paragraph 2. "England 2 apps 3 goals first v France a friendly in Paris 17th may 1924 the last v France…"
+- [x] `1685-kirkland`: paragraph 1. "Ireland one appearance v Italy 1927."
+- [x] `1690-bullock`: paragraph 1. "England 1923 first app v Belgium 19th March 1923 6-1 win a friendly Highbury London, his…"
+- [x] `1706-nelis`: paragraph 2. "Northern Ireland, 1 appearance, v England 21st October 1922 at The Hawthorns West…"
+- [x] `1715-spence`: paragraph 11. "England : 2 Appearances, the first v Belgium 24th May 1926, a friendley, in Antwerp, a…"
+- [x] `1735-elkes`: paragraph 11. "England : 2 appearances no goals the first 4th April 1925 v Scotland, Hampden Park a 2-0…"
+- [x] `1749-mort`: paragraph 1. "England 1924-1926 3 apps 0 goals first app 3 march 1924 v Wales Ewood Park Blackburn 2-1…"
+- [x] `1932-nuttall`: paragraph 1. "England 3 apps 0 goals, first v Ireland 22nd October 1927 Home Championship a 2-0 win…"
+- [x] `2147-ruffell`: paragraph 2. "1926-1929 England, 6 appearances the first 17th April 1926 v Scotland 1-0 defeat Old…"
+- [x] `2195-hine`: paragraph 1. "England 6 appearances 1928-1931 the first v Ireland 22nd October 1928, 2-1 win at…"
+
+## Career rows to check (generated)
+
+<!-- generated: career -->
+Career tables with biography text in a row (0), or a card header read as a career row. Move the text to the biography, or rewrite the row from the .pub page.
+
+<!-- end generated -->
+
+## Sources to trace (generated)
+
+<!-- generated: sources -->
+Footnotes whose source is still `TO TRACE` (0). Find the reference in the Wikipedia article the text came from and replace the source line (see the README).
+
 <!-- end generated -->
 
 ## Done during the migration

@@ -1,8 +1,8 @@
 ---
 uid: 1733
 number: 172
-name: Joseph William 'Joe' Armstrong
-full_name: Joseph William Armstrong
+name: Joseph Williams 'Joe' Armstrong
+full_name: Joseph Williams Armstrong
 nickname: Joe
 surname: Armstrong
 name_note: 
