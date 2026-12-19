@@ -5,7 +5,7 @@ name: James William Lodge
 full_name: James William Lodge
 nickname: 
 surname: Lodge
-name_note: aka William James 'Jimmy' Barrass
+name_note: AKA William James 'Jimmy' Barrass
 team: hull-city
 position: Full Back
 height: 5'8"
