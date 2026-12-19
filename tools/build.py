@@ -14,6 +14,7 @@ from pathlib import Path
 
 import content
 import players
+import review
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
@@ -714,7 +715,11 @@ def maintainers_page(teams, features, cards):
     body = f"""<h1>Maintainers</h1>
 <p class="lede">The maintenance checklist and an index of the original Publisher pages. This page is not
 linked from the rest of the site, but anyone with the address can open it.</p>
-<nav class="toc"><a href="#checklist">Checklist</a> · <a href="#page-index">Page index</a></nav>
+<nav class="toc"><a href="#checklist">Checklist</a> · <a href="#page-index">Page index</a> ·
+<a href="review.html">Review page</a></nav>
+<p class="flag">Players whose cards disagree ("Same player, details to combine" below) are easiest to
+settle on the <a href="review.html">review page</a>: pick the right version of each difference and send
+your answers, with no files to edit.</p>
 <section id="checklist" class="checklist">
 {checklist}
 </section>
@@ -728,6 +733,79 @@ references like "(see page 136)" in the text are shown as links to whatever that
 <tbody>{''.join(rows)}</tbody></table>
 </section>"""
     return page("Maintainers", body, robots="noindex")
+
+
+def review_page(items):
+    """review.html: one form per player whose cards still differ (see tools/review.py). Each answer
+    is a choice between the cards' versions; "Send my answers" opens a GitHub issue holding them,
+    and a workflow turns that into a pull request for the site's owner to check."""
+    repo = SETTINGS.get("repo") or SETTINGS.get("giscus_repo") or ""
+
+    def card_name(item, card_id):
+        return next((f"{c['team']} card" for c in item["cards"] if c["id"] == card_id), card_id)
+
+    def question(item, n, x):
+        name = f"{item['player']}-{n}"
+        if x["kind"] in ("bio", "representative", "honours"):
+            texts = "".join(
+                f'<label class="q-text"><span class="q-pick"><input type="radio" name="{name}" value="{o["value"]}" '
+                f'data-show="{esc(card_name(item, o["card"]))}&#39;s text"> {esc(card_name(item, o["card"]))}&#39;s text</span>'
+                + "".join(f"<p>{esc(p)}</p>" for p in o["text"].split("\n") if p.strip()) + "</label>"
+                for o in x["options"] if o["card"])
+            named = [card_name(item, o["card"]) for o in x["options"] if o["card"]]
+            what = "text" if x["kind"] == "bio" else "list"
+            both = f"Both: the {named[0]}'s {what}, then anything more from the {named[1]}'s"
+            rest = "".join(f'<label class="q-opt"><input type="radio" name="{name}" value="{o["value"]}" '
+                           f'data-show="{esc(both)}"> {esc(both)}</label>'
+                           for o in x["options"] if not o["card"])
+            body = f'<div class="q-texts">{texts}</div>{rest}'
+        else:
+            body = "".join(
+                f'<label class="q-opt"><input type="radio" name="{name}" value="{o["value"]}" '
+                f'data-show="{esc(o["text"])}{" (" + esc(card_name(item, o["card"])) + ")" if o["card"] else ""}"> '
+                f'{esc(o["text"])}' + (f' <small>{esc(card_name(item, o["card"]))}</small>' if o["card"] else "")
+                + "</label>" for o in x["options"])
+            if x["other"]:
+                body += (f'<label class="q-opt"><input type="radio" name="{name}" value="other"> Something else: '
+                         f'<input type="text" class="q-other" aria-label="Something else"></label>')
+        return (f'<li class="q" data-key="{esc(x["key"])}" data-label="{esc(x["label"])}">'
+                f'<p class="q-label">{esc(x["label"])}</p>{body}</li>')
+
+    blocks = []
+    for item in items:
+        cards = "".join(
+            f'<a class="r-card" href="players/{c["id"]}.html">'
+            + (f'<img src="img/{c["image"]}" alt="" loading="lazy">' if c.get("image") else "")
+            + f'<span>{esc(c["team"])} card<br><small>page {esc(str(c["page"]))}'
+            + (" · details kept here" if c["main"] else "") + "</small></span></a>"
+            for c in item["cards"])
+        teams = ", ".join(c["team"] for c in item["cards"])
+        n = len(item["questions"])
+        blocks.append(
+            f'<details class="review-item" data-player="{esc(item["player"])}" data-fingerprint="{item["fingerprint"]}" '
+            f'data-title="No. {item["number"]} {esc(item["name"])}">'
+            f'<summary>No. {item["number"]} {esc(item["name"])} <small>{teams} · {n} question{"s" if n != 1 else ""}</small>'
+            f' <span class="r-sent" hidden>Sent</span></summary>'
+            f'<div class="r-cards">{cards}</div>'
+            f'<ol class="questions">{"".join(question(item, k, x) for k, x in enumerate(item["questions"]))}</ol>'
+            f'<label class="r-note">Anything else to tell the site\'s owner? (optional)<textarea rows="2"></textarea></label>'
+            f'<p><button type="button" class="r-send">Send my answers</button> <span class="r-status" role="status"></span></p>'
+            f"</details>")
+    body = f"""<h1>Review: one player, several cards</h1>
+<div class="lede">
+<p>Each player below was issued on more than one card, and the cards' details don't agree. The site
+should show one version on all of a player's cards, so for each difference, pick the right one. The
+card scans and the original Publisher pages (see the <a href="maintainers.html#page-index">page index</a>)
+can help. If you're not sure, leave it and write a note instead.</p>
+<p>When you press <strong>Send my answers</strong>, GitHub opens with your answers already filled in:
+press <strong>Submit new issue</strong> (sign in first if asked). Nothing changes on the site yet. The
+site's owner gets a ready-made change to check, and once it is live the player drops off this list.</p>
+</div>
+<p class="count">{len(items)} players to review. Players you have already sent are marked <span class="r-sent">Sent</span>.</p>
+<div id="review" data-repo="{esc(repo)}">
+{"".join(blocks)}
+</div>"""
+    return page("Review", body, robots="noindex")
 
 
 def checklist_inline(text, card_ids, pages):
@@ -994,6 +1072,8 @@ def main():
     (SITE / "players.html").write_text(players_page(cards, sections_by_id))
     (SITE / "checklist.html").write_text(checklist_page(cards, sections_by_id))
     (SITE / "maintainers.html").write_text(maintainers_page(teams, features, cards))
+    # The review page compares the card files as written (before apply_links filled in shared sections).
+    (SITE / "review.html").write_text(review_page(review.items(content.load_all()[2], teams)))
     (SITE / "copyright.html").write_text(copyright_page())
     (SITE / "404.html").write_text(not_found_page())
     for f in features:

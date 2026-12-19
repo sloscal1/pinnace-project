@@ -602,3 +602,66 @@
   }
   refresh();
 })();
+
+// The review page (review.html): each player's answers become a GitHub issue. The issue text has a
+// readable list for people and, at the end, a review-answers block that tools/review.py applies.
+// Players already sent are remembered here (by the cards' fingerprint), so a changed player shows again.
+(function () {
+  var root = document.getElementById("review");
+  if (!root) return;
+  var SENT = "pinnace-review-sent";
+  var sent = {};
+  try { sent = JSON.parse(localStorage.getItem(SENT) || "{}"); } catch (e) { sent = {}; }
+
+  function markSent(item) {
+    var on = sent[item.dataset.player] === item.dataset.fingerprint;
+    item.querySelectorAll(".r-sent").forEach(function (s) { s.hidden = !on; });
+  }
+  root.querySelectorAll(".review-item").forEach(markSent);
+
+  // Typing in "Something else" picks that choice.
+  root.addEventListener("input", function (ev) {
+    if (!ev.target.classList.contains("q-other")) return;
+    var radio = ev.target.closest("label").querySelector("input[type=radio]");
+    if (radio) radio.checked = true;
+  });
+
+  root.addEventListener("click", function (ev) {
+    if (!ev.target.classList.contains("r-send")) return;
+    var item = ev.target.closest(".review-item");
+    var status = item.querySelector(".r-status");
+    var answers = {}, lines = [], missing = 0;
+    item.querySelectorAll(".q").forEach(function (q) {
+      var picked = q.querySelector("input[type=radio]:checked");
+      if (!picked) { missing++; return; }
+      var shown;
+      if (picked.value === "other") {
+        var typed = q.querySelector(".q-other").value.trim();
+        answers[q.dataset.key] = { other: typed };
+        shown = (typed || "(blank)") + " (typed in)";
+      } else {
+        answers[q.dataset.key] = picked.value;
+        shown = picked.dataset.show;
+      }
+      lines.push("- **" + q.dataset.label + "**: " + shown);
+    });
+    var note = item.querySelector("textarea").value.trim();
+    if (missing && !note) {
+      status.textContent = missing + " question" + (missing > 1 ? "s" : "") +
+        " not answered yet. Answer them, or write a note saying what you're unsure about.";
+      return;
+    }
+    var data = { player: item.dataset.player, fingerprint: item.dataset.fingerprint, answers: answers, note: note };
+    var body = "Answers from the review page for " + item.dataset.title + ".\n\n" + lines.join("\n") +
+      (missing ? "\n\n(" + missing + " not answered)" : "") +
+      (note ? "\n\nNote: " + note : "") +
+      "\n\n<!-- review-answers\n" + JSON.stringify(data) + "\n-->\n";
+    var url = "https://github.com/" + root.dataset.repo + "/issues/new?title=" +
+      encodeURIComponent("Review: " + item.dataset.title) + "&body=" + encodeURIComponent(body);
+    window.open(url, "_blank", "noopener");
+    sent[item.dataset.player] = item.dataset.fingerprint;
+    try { localStorage.setItem(SENT, JSON.stringify(sent)); } catch (e) { /* private browsing */ }
+    markSent(item);
+    status.textContent = "GitHub has opened in a new tab: press Submit new issue there to send.";
+  });
+})();

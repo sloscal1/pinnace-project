@@ -164,15 +164,61 @@ def merge_value(a, b):
     return a, text(str(a)) == text(str(b))
 
 
-def merge_career(a, b):
-    """(merged rows, None) if two career tables agree, else (None, the differences, "; "-separated).
+class Questions:
+    """The questions a person must answer to combine a player's cards, and their answers.
+
+    Each question has a stable key (the card it is about, what differs and where), so answers
+    given on the review page can be applied later by tools/review.py. ask() returns the answer if
+    there is one, else records the question and returns None."""
+
+    def __init__(self, answers=None):
+        self.answers = answers or {}
+        self.asked = []
+
+    def ask(self, key, kind, label, options, other=False):
+        if key in self.answers:
+            return self.answers[key]
+        self.asked.append({"key": key, "kind": kind, "label": label, "options": options, "other": other})
+        return None
+
+
+def option(value, text_, card=None):
+    return {"value": value, "text": str(text_) if text_ not in (None, "") else "(blank)", "card": card}
+
+
+def row_label(r):
+    return f"{r['years'] or 'no years'} {r['club']}".strip()
+
+
+def years_of(value):
+    """{"years", "from", "to"} for a years answer typed on the review page ("1912-1915", "1913", "")."""
+    m = re.match(r"^\s*(\d{4})(?:\s*[-–]\s*(\d{4}))?\s*$", value or "")
+    if not m:
+        return {"years": (value or "").strip(), "from": None, "to": None}
+    a, b = int(m.group(1)), int(m.group(2)) if m.group(2) else None
+    return {"years": f"{a}-{b}" if b else str(a), "from": a, "to": b}
+
+
+def chosen(answer, a, b):
+    """The value an answer picks: a, b, or the text typed under "other"."""
+    if isinstance(answer, dict):
+        return answer.get("other", "")
+    return b if answer == "b" else a
+
+
+def merge_career(a, b, q=None, ids=("", "")):
+    """(merged rows, []) if two career tables agree (or every difference has been answered), else
+    (None, [descriptions of the differences]). `q` collects the questions; `ids` are the cards the
+    two tables come from (the first is the card the details are kept in).
 
     Rows are matched by club, not position. A row on one card that covers several rows on the other
     (the same clubs, within its years) is replaced by them if their appearances add up to its total:
     more detail is better than an aggregate. Rows only one card has are kept, in that card's order."""
+    q = q or Questions()
     if not a or not b:
-        return (a or b), None
-    diffs = []
+        return (a or b), []
+    ida, idb = ids
+    n_asked = len(q.asked)
     used = ({}, {})  # (a index -> rows to show in its place, b index -> a index it is shown with)
 
     # 1. One row covering several on the other card.
@@ -185,17 +231,22 @@ def merge_career(a, b):
             if len(parts) < 2:
                 continue
             total = [s["apps"] for s in (y[j] for j in parts) if isinstance(s["apps"], int)]
+            keep = "split"
             if isinstance(r["apps"], int) and total and sum(total) != r["apps"]:
-                diffs.append(f"{r['years']} {r['club']}: {r['apps']} apps, but split into "
-                             + ", ".join(f"{y[j]['years']} {y[j]['apps'] or '?'}" for j in parts)
-                             + f" ({sum(total)}) on the other card")
+                split_card, whole_card = (idb, ida) if forward else (ida, idb)
+                keep = q.ask(f"{idb}|split|{row_label(r)}", "split",
+                             f"{row_label(r)}: {r['apps']} appearances in one row, but the separate rows add up to "
+                             f"{sum(total)}. Which should the career table show?",
+                             [option("split", "; ".join(f"{row_label(y[j])}: {y[j]['apps'] if y[j]['apps'] is not None else '?'} apps"
+                                                        for j in parts), split_card),
+                              option("combined", f"{row_label(r)}: {r['apps']} apps", whole_card)])
             if forward:
-                used[0][i] = [dict(b[j]) for j in parts]
+                used[0][i] = [dict(r)] if keep == "combined" else [dict(b[j]) for j in parts]
                 for j in parts:
                     used[1][j] = i
             else:
-                for j in parts:
-                    used[0][j] = [dict(a[j])]
+                for n, j in enumerate(parts):
+                    used[0][j] = ([dict(r)] if n == 0 else []) if keep == "combined" else [dict(a[j])]
                 used[1][i] = parts[-1]
 
     # 2. One row for one row, by club (same years first).
@@ -206,9 +257,7 @@ def merge_career(a, b):
         if not free:
             continue
         j = next((j for j in free if text(b[j]["years"]) == text(ra["years"])), free[0])
-        row, why = merge_row(ra, b[j])
-        diffs += why
-        used[0][i], used[1][j] = [row], i
+        used[0][i], used[1][j] = [merge_row(ra, b[j], q, ids)], i
 
     # 2b. Same years, and one club name is the other plus a suffix ("Aberdare" / "Aberdare A").
     for i, ra in enumerate(a):
@@ -217,20 +266,24 @@ def merge_career(a, b):
         j = next((j for j in range(len(b)) if j not in used[1] and text(b[j]["years"]) == text(ra["years"])
                   and suffix_only(ra["club"], b[j]["club"])), None)
         if j is not None:
-            row, why = merge_row(ra, b[j])
-            diffs += why
-            used[0][i], used[1][j] = [row], i
+            used[0][i], used[1][j] = [merge_row(ra, b[j], q, ids)], i
 
-    # Rows left on both cards with the same years are probably one row spelt two ways: for Mick.
+    # Rows left on both cards with the same years are probably one row spelt two ways.
     for i, ra in enumerate(a):
         for j, rb in enumerate(b):
-            if i not in used[0] and j not in used[1] and ra["years"].strip() and text(ra["years"]) == text(rb["years"]):
-                diffs.append(f"{ra['years']}: {ra['club']} / {rb['club']}")
+            if i in used[0] or j in used[1] or not ra["years"].strip() or text(ra["years"]) != text(rb["years"]):
+                continue
+            answer = q.ask(f"{idb}|same-years|{row_label(ra)}|{rb['club']}", "same-years",
+                           f"{ra['years']}: the cards name different clubs. Is it one club spelt two ways, or two clubs?",
+                           [option("a", row_label(ra), ida), option("b", row_label(rb), idb),
+                            option("both", "Two different clubs: keep both rows")])
+            if answer == "a":
+                used[0][i], used[1][j] = [dict(ra)], i
+            elif answer == "b":
+                used[0][i], used[1][j] = [dict(rb)], i
 
     # 3. Rows only one card has stay, in that card's order.
-    out, placed = [], set()
-    extras_after = {}
-    anchor = -1
+    out, extras_after, anchor = [], {}, -1
     for j, rb in enumerate(b):
         if j in used[1]:
             anchor = used[1][j]
@@ -249,10 +302,32 @@ def merge_career(a, b):
             before = [r["to"] or r["from"] for r in out[k - 1:k] if k and r["from"]]
             after = [r["from"] for r in out[k + 1:k + 2] if r["from"]]
             if any(row["from"] < y for y in before) or any((row["to"] or row["from"]) > y for y in after):
-                diffs.append(f"{row['club']}: years {widened}, but {row['years']} would overlap the row before or after")
+                ya, yb = widened
+                answer = q.ask(f"{idb}|overlap|{row['club']}|{ya}|{yb}", "years",
+                               f"{row['club']}: the cards give {ya or 'no years'} and {yb or 'no years'}. "
+                               f"{row['years']} would overlap the row before or after. Which years are right?",
+                               [option("a", ya, ida), option("b", yb, idb)], other=True)
+                if answer is not None:
+                    row.update(years_of(chosen(answer, ya, yb)))
+    dupes = []
+    for k, row in enumerate(out):
         if any(same_club(row["club"], r["club"]) and row["years"] and r["years"] == row["years"] for r in out[:k]):
-            diffs.append(f"{row['club']}: two {row['years']} rows")
-    return (None, "; ".join(diffs)) if diffs else (out, None)
+            answer = q.ask(f"{idb}|duplicate|{row_label(row)}", "duplicate",
+                           f"{row_label(row)} appears twice once the cards are combined.",
+                           [option("one", "It is one spell: keep one row"), option("both", "Two spells: keep both rows")])
+            if answer == "one":
+                dupes.append(k)
+    out = [r for k, r in enumerate(out) if k not in dupes]
+    new = q.asked[n_asked:]
+    return (None, [describe(x) for x in new]) if new else (out, [])
+
+
+def describe(question):
+    """A question as one line for the maintenance checklist."""
+    if question["kind"] in ("bio", "representative", "honours"):
+        return f"{question['label']} differs"
+    texts = " / ".join(o["text"] for o in question["options"] if o["card"])
+    return f"{question['label'].split('. ')[0].split(': the cards')[0]}" + (f": {texts}" if texts else "")
 
 
 SUFFIXES = {"a", "ath", "athletic", "fc", "afc", "t", "town", "u", "utd", "united", "c", "city", "r", "rovers",
@@ -273,21 +348,35 @@ def within(s, r):
     return r["from"] <= s["from"] and (s["to"] or s["from"]) <= (r["to"] or r["from"])
 
 
-def merge_row(ra, rb):
-    """Two rows for the same club: (the combined row, [differences])."""
-    row, diffs = dict(ra), []
+def merge_row(ra, rb, q=None, ids=("", "")):
+    """Two rows for the same club, combined. Differences become questions in `q`; until they are
+    answered the first card's value stands."""
+    q = q or Questions()
+    ida, idb = ids
+    row = dict(ra)
     row["club"] = fuller_clubs(ra["club"], rb["club"]) or max(ra["club"], rb["club"], key=len)
+    where = row_label(ra)
     if text(ra["years"]) != text(rb["years"]):
         span = wider_years(ra, rb)
-        if not span:
-            diffs.append(f"{ra['club']}: years {ra['years']} / {rb['years']}")
+        if span:
+            row.update(span, _widened=(ra["years"], rb["years"]))
         else:
-            row.update(span, _widened=f"{ra['years'] or 'blank'} / {rb['years'] or 'blank'}")
+            answer = q.ask(f"{idb}|years|{where}", "years", f"{ra['club']}: years",
+                           [option("a", ra["years"], ida), option("b", rb["years"], idb)], other=True)
+            if answer is not None:
+                row.update(years_of(chosen(answer, ra["years"], rb["years"])))
+    names = {"apps": "appearances", "goals": "goals", "note": "note"}
     for k in ("apps", "goals", "note"):
-        row[k], ok = merge_value(ra[k], rb[k])
+        value, ok = merge_value(ra[k], rb[k])
         if not ok:
-            diffs.append(f"{ra['years']} {ra['club']}: {k} {ra[k]} / {rb[k]}")
-    return row, diffs
+            answer = q.ask(f"{idb}|{k}|{where}", k, f"{where}: {names[k]}",
+                           [option("a", ra[k], ida), option("b", rb[k], idb)], other=True)
+            if answer is not None:
+                value = chosen(answer, ra[k], rb[k])
+                if k != "note":
+                    value = int(value) if str(value).strip().isdigit() else (str(value).strip() or None)
+        row[k] = value
+    return row
 
 
 def different_players(a, b):
@@ -348,54 +437,62 @@ def richness(c):
             -c["uid"])
 
 
-def compare(group):
+def compare(group, answers=None):
     """How the copies of one player's details compare.
 
-    Returns (main, merged, bio_differs, other_differences): the card to keep the details in, the
-    combined sections (when everything agrees), whether two biographies differ, and descriptions of
-    any other differences."""
+    Returns (main, merged, questions): the card to keep the details in, the combined sections, and
+    the questions still to answer (each a dict: key, kind, label, options, other). With no questions
+    left, `merged` is what the shared sections should be. `answers` ({key: answer}) are applied."""
+    q = Questions(answers)
     by_id = {c["id"]: c for c in group}
     linked = [c for c in group if c.get("same_player") in by_id]
     main = (by_id[linked[0]["same_player"]] if linked else max(group, key=richness))
     merged = {k: main[k] for k in SHARED}
     merged["bio"] = story(main)
-    bio_differs, other = False, []
     for c in group:
         if c is main or c.get("same_player") == main["id"]:
             continue
+        ids = (main["id"], c["id"])
         bio = story(c)
         if bio and merged["bio"]:
             # One biography containing all of the other (pointer lines aside) agrees: keep the fuller.
             told = [[b for b in x if not POINTER.search(b)] for x in (merged["bio"], bio)]
             fuller = fuller_list(*told)
             if fuller is None:
-                bio_differs = True
+                answer = q.ask(f"{c['id']}|bio", "bio", "Biography",
+                               [option("a", "\n\n".join(merged["bio"]), main["id"]), option("b", "\n\n".join(bio), c["id"]),
+                                option("both", "Both: this card's text, then the other's")])
+                if answer == "b":
+                    merged["bio"] = bio
+                elif answer == "both":
+                    merged["bio"] = merged["bio"] + [p for p in told[1] if letters([p]) not in letters(told[0])]
             elif fuller is told[1] and fuller != told[0]:
                 merged["bio"] = bio
         elif bio:
             merged["bio"] = bio
-        sources, ok = merge_value(merged["sources"], c["sources"])
-        if ok:
-            merged["sources"] = sources
-        else:
-            bio_differs = True
-        career, why = merge_career(merged["career"], c["career"])
-        if why:
-            other.append(f"{c['id']}: {why}")
-        else:
+        merged["sources"] = {**c["sources"], **merged["sources"]}
+        career, _ = merge_career(merged["career"], c["career"], q, ids)
+        if career is not None:
             merged["career"] = career
         for k in ("representative", "honours"):
             fuller = fuller_list(merged[k], c[k])
             if fuller is None:
-                other.append(f"{c['id']}: {HEADINGS[k]}")
-            else:
+                answer = q.ask(f"{c['id']}|{k}", k, HEADINGS[k],
+                               [option("a", "\n".join(merged[k]), main["id"]), option("b", "\n".join(c[k]), c["id"]),
+                                option("both", "Both lists")])
+                if answer == "b":
+                    fuller = c[k]
+                elif answer == "both":
+                    fuller = merged[k] + [x for x in c[k] if letters([x]) not in letters(merged[k])]
+            if fuller is not None:
                 merged[k] = fuller
-    return main, merged, bio_differs, other
+    return main, merged, q.asked
 
 
 def letters(items):
     """A list's words and figures only: "1912/13" and "1912–13", or one line or two, read the same."""
-    return re.sub(r"[^a-z0-9]", "", " ".join(items).lower())
+    words = re.sub(r"\bapps?\b", lambda m: "appearance" + ("s" if m.group(0) == "apps" else ""), " ".join(items).lower())
+    return re.sub(r"[^a-z0-9]", "", words)
 
 
 def fuller_list(a, b):
@@ -467,9 +564,12 @@ def rewrite(path, replace, front=None):
     path.write_text(head + "\n" + "\n\n".join(t for _, t in out if t).rstrip() + "\n")
 
 
-def link(group):
-    """Write one agreeing player's details into the main card and link the others to it."""
-    main, merged, _, _ = compare(group)
+def link(group, answers=None):
+    """Write one player's details into the main card and link the others to it. Every difference
+    must be settled, by agreement or by `answers`."""
+    main, merged, questions = compare(group, answers)
+    if questions:
+        raise ValueError("unanswered: " + ", ".join(x["key"] for x in questions))
     cards_dir = content.CONTENT / "cards"
     changes = {}
     for k in SHARED:
@@ -487,20 +587,28 @@ def link(group):
 
 def pending(cards):
     """(agree, bio_only, other, different): unlinked players' groups, by outcome, each as
-    (group, main card, differences). `different` holds cards grouped by number and surname whose
-    careers share almost no clubs: probably two players, so they are not compared."""
+    (group, main card, questions). `different` holds cards grouped by number and surname whose
+    careers share almost no clubs: probably two players, so they are not compared (its third item
+    lists the pairs)."""
     agree, bio_only, other, different = [], [], [], []
     for g in groups(cards):
-        main, merged, bio_differs, diffs = compare(g)
+        main, merged, questions = compare(g)
         if all(c is main or c.get("same_player") == main["id"] for c in g):
             continue
         apart = [f"{x['id']} / {y['id']}" for n, x in enumerate(g) for y in g[n + 1:]
                  if not x.get("same_player") and not y.get("same_player") and different_players(x, y)]
         if apart:
             different.append((g, main, apart))
+        elif not questions:
+            agree.append((g, main, questions))
         else:
-            (other if diffs else bio_only if bio_differs else agree).append((g, main, diffs))
+            (bio_only if all(x["kind"] == "bio" for x in questions) else other).append((g, main, questions))
     return agree, bio_only, other, different
+
+
+def group_of(cards, card_id):
+    """The group of cards (one player) that card_id belongs to, or None."""
+    return next((g for g in groups(cards) if any(c["id"] == card_id for c in g)), None)
 
 
 def main():
