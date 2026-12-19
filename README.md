@@ -27,6 +27,13 @@ checking or fixing, with progress. Each item names:
 - a page, like `p344`, which links to the page index lower down. The index gives the original
   Publisher file (`page344.pub`) for checking against the book.
 
+**Players with several cards that disagree** have their own page,
+https://www.pinnacebios.co.uk/review.html (also linked from the maintainers page). Open a player,
+pick the right version of each difference (or type the right value), and press **Send my answers**.
+GitHub opens with the answers filled in as an issue: press **Submit new issue**. That's all: a
+pull request with the change is made automatically for the owner to check, and once it's merged the
+player drops off the list. Not sure about something? Leave it and write a note; the owner will see it.
+
 ### 3. Make an edit
 
 Each card, team and feature is a text file under `content/`. To change one:
@@ -167,6 +174,21 @@ unclosed quotes and repeated entries.
 Club colours come from the `colours:` line in each team file (`#primary, #secondary`). Teams left blank use
 the site's normal colours. The styles themselves are layers in `web/style.css` (search for "styles").
 Every page has a light/dark button; until a visitor uses it, the site follows their device setting.
+
+## Review page: answers to pull requests
+
+`review.html` (built by `review_page` in `tools/build.py` from `tools/review.py`) has a form for each
+player whose cards still differ: each difference from `tools/players.py` is a question with a stable
+key, e.g. `0033-dobson-2|apps|1919-1920 Barnsley`. Sending opens a GitHub issue whose text ends in a
+`<!-- review-answers {...} -->` block. `.github/workflows/review.yml` runs on issues from
+collaborators that contain such a block: `tools/review.py apply` combines the player's cards with the
+answers and the workflow opens a pull request (branch `review/issue-N`, "Closes #N"). Editing the
+issue re-runs it and updates the same pull request. If the cards changed after the page was built (a
+fingerprint of the card files is in the block) or a question is unanswered, nothing is changed and
+the workflow says why on the issue.
+
+One-time setting: Settings → Actions → General → Workflow permissions → tick "Allow GitHub Actions to
+create and approve pull requests".
 
 ## Maintainers page and checklist
 

@@ -105,13 +105,6 @@ def generated(cards, teams):
         [f"<details><summary>Only the biographies differ ({len(bio_only)})</summary>", ""]
         + [player_item(g, m) for g, m, _ in sorted(bio_only, key=lambda x: x[1]["number"])]
         + ["", "</details>"])
-    rows = []
-    for g, m, diffs in sorted(other, key=lambda x: x[1]["number"]):
-        bio = "; the biographies differ too" if players.compare(g)[2] else ""
-        who = (lambda d: d.split(": ", 1)[0] + ": ") if len(g) > 2 else (lambda d: "")
-        parts = [who(d) + short(x) for d in diffs for x in d.split(": ", 1)[1].split("; ")]
-        more = f"; and {len(parts) - 5} more" if len(parts) > 5 else ""
-        rows.append(player_item(g, m, ". Differs: " + "; ".join(parts[:5]) + more + bio))
     out["same-player-different"] = "\n".join(
         [f"<details><summary>Probably two different players ({len(different)})</summary>", ""]
         + [item(" and ".join(card_ref(c, teams) for c in sorted(g, key=page_order))
@@ -119,6 +112,12 @@ def generated(cards, teams):
                 "if they are different players, give each its own name (and number, if one is wrong)")
            for g, m, _ in sorted(different, key=lambda x: x[1]["number"])]
         + ["", "</details>"])
+    rows = []
+    for g, m, questions in sorted(other, key=lambda x: x[1]["number"]):
+        who = (lambda x: x["key"].split("|")[0] + ": ") if len(g) > 2 else (lambda x: "")
+        parts = [who(x) + short(players.describe(x)) for x in questions]
+        more = f"; and {len(parts) - 5} more" if len(parts) > 5 else ""
+        rows.append(player_item(g, m, ". Differs: " + "; ".join(parts[:5]) + more))
     out["same-player-other"] = "\n".join(
         [f"<details><summary>Career, Representative or Honours differ ({len(other)})</summary>", ""]
         + rows + ["", "</details>"])

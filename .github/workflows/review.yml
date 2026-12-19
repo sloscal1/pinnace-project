@@ -1,0 +1,67 @@
+name: Review answers to pull request
+
+# The review page (review.html) opens an issue holding a maintainer's answers for one player.
+# This applies them (tools/review.py) and opens a pull request for the site's owner to check.
+# Only collaborators' issues are acted on. Editing the issue re-runs it and updates the same PR.
+#
+# Needs: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: review-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  apply:
+    if: >-
+      contains(github.event.issue.body, '<!-- review-answers') &&
+      contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    env:
+      # Issue text reaches the scripts only through the environment, never pasted into a command.
+      ISSUE_BODY: ${{ github.event.issue.body }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      BRANCH: review/issue-${{ github.event.issue.number }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: apply
+        run: python tools/review.py apply
+      - run: python tools/check.py
+      - name: Open or update the pull request
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add content/cards
+          git commit -m "Combine cards from review answers (#$ISSUE_NUMBER)"
+          git push --force origin "$BRANCH"
+          title="$(python -c 'import os,re; print(re.sub(r"^Review: ", "Combine ", os.environ.get("ISSUE_TITLE","cards")))')"
+          if pr="$(gh pr list --head "$BRANCH" --json number --jq '.[0].number')" && [ -n "$pr" ]; then
+            gh pr edit "$pr" --body-file review-summary.md
+            gh issue comment "$ISSUE_NUMBER" --body "Answers updated: pull request #$pr now has the new version."
+          else
+            url="$(gh pr create --base main --head "$BRANCH" --title "$title" --body-file review-summary.md)"
+            gh issue comment "$ISSUE_NUMBER" --body "Thanks! The change is ready for review: $url"
+          fi
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+      - name: Explain what went wrong
+        if: failure()
+        run: |
+          if [ -f review-error.md ]; then msg="$(cat review-error.md)"; else
+            msg="Something went wrong turning these answers into a change. Details are in the Actions tab."; fi
+          gh issue comment "$ISSUE_NUMBER" --body "$msg"

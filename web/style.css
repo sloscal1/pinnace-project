@@ -383,3 +383,26 @@ footer.site { padding-bottom: 5rem; }
 .not-found { text-align: center; }
 .not-found img { width: 100%; max-width: 900px; margin: 0 auto 1rem; border-radius: 6px; }
 .not-found .lede { font-size: 1.15rem; }
+
+/* review page */
+.review-item { border: 1px solid var(--rule); border-radius: 6px; background: var(--card); margin: .5rem 0; padding: .4rem .8rem; font: 15px/1.5 var(--sans); }
+.review-item > summary { cursor: pointer; font-weight: 600; }
+.review-item > summary small { font-weight: normal; color: var(--muted); }
+.r-sent { font: 12px var(--sans); background: var(--have); color: #fff; border-radius: 3px; padding: 0 .35rem; }
+.r-cards { display: flex; flex-wrap: wrap; gap: .8rem; margin: .7rem 0; }
+.r-card { display: flex; gap: .5rem; align-items: center; text-decoration: none; }
+.r-card img { height: 90px; width: auto; border: 1px solid var(--rule); }
+.questions { padding-left: 1.4rem; }
+.q { margin: .9rem 0; }
+.q-label { margin: 0 0 .3rem; font-weight: 600; }
+.q-opt { display: block; padding: .15rem 0; }
+.q-opt small { color: var(--muted); }
+.q-other { font: inherit; width: 12rem; max-width: 60%; }
+.q-texts { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: .8rem; }
+.q-text { display: block; border: 1px solid var(--rule); border-radius: 4px; padding: .4rem .6rem; max-height: 22rem; overflow: auto; font-size: 14px; }
+.q-text p { margin: .4rem 0; }
+.q-pick { display: block; font-weight: 600; position: sticky; top: 0; background: var(--card); }
+.r-note { display: block; margin-top: .6rem; }
+.r-note textarea { display: block; width: 100%; font: inherit; margin-top: .2rem; }
+.r-send { font: inherit; padding: .35rem .9rem; cursor: pointer; }
+.r-status { color: var(--muted); }
