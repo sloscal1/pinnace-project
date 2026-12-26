@@ -14,14 +14,7 @@ died:
 image: card-1743-fitchford.jpg
 source_page: 688
 see_page: 680
+same_player: 0126-fitchford
 ---
-
-## Biography
-
-This player card is a duplicate of Card 126.
-
-Why it is included twice with two separate numbers, is unknown and can only be a Printing error.
-
-See Page 680 of this book for the biography.
 
 ## Collector notes
